@@ -19,9 +19,9 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "4a7faf7c6ceba65a7a962216b2564d1a",
+      "MD5-CAM-1.0.1" : "d2f0c60afe2247ea21b84841445d7e3e",
       "PARENT:MD5-CAM-1.0.1" : "D02DE57ACD4A04C1ADAE1F8B28197890",
-      "sem_ver" : "0.2.0",
+      "sem_ver" : "0.3.0",
       "build_uid" : ""
     },
     "details" : {
@@ -383,6 +383,7 @@
           "children" : [ {
             "@type" : "C_COMPLEX_OBJECT",
             "rmTypeName" : "ELEMENT",
+            "occurrences" : "0..0",
             "nodeId" : "at0068.1",
             "attributes" : [ {
               "@type" : "C_ATTRIBUTE",
