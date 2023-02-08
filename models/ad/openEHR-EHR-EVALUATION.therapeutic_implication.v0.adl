@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d4fff83df90803896ed0c3ec968a11de">
+		["MD5-CAM-1.0.1"] = <"06208d53e46e599db88629ac43301fd5">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -118,6 +118,11 @@ definition
 						}
 					}
 					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Interpretation
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Evidence
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -235,6 +240,10 @@ ontology
 					text = <"Guidance">
 					description = <"">
 				>
+				["at0025"] = <
+					text = <"Evidence">
+					description = <"">
+				>
 			>
 		>
 		["nb"] = <
@@ -310,6 +319,10 @@ ontology
 				>
 				["at0024"] = <
 					text = <"*Guidance (en)">
+					description = <"">
+				>
+				["at0025"] = <
+					text = <"*Evidence (en)">
 					description = <"">
 				>
 			>
