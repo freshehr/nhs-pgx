@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"06208d53e46e599db88629ac43301fd5">
+		["MD5-CAM-1.0.1"] = <"4c275c14d39c5591666b1a18320332d4">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -92,23 +92,8 @@ definition
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Tree
 				items cardinality matches {1..*; unordered} matches {
-					ELEMENT[at0002] occurrences matches {1..*} matches {    -- Intervention
+					ELEMENT[at0002] occurrences matches {1..*} matches {    -- Implicated intervention
 						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Status
-						value matches {
-							DV_CODED_TEXT matches {
-								defining_code matches {
-									[local::
-									at0015,    -- Suspected
-									at0016,    -- Likely
-									at0017,    -- Confirmed
-									at0018,    -- Resolved
-									at0019]    -- Refuted
-								}
-							}
 							DV_TEXT matches {*}
 						}
 					}
@@ -118,16 +103,6 @@ definition
 						}
 					}
 					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Interpretation
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Evidence
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					ELEMENT[at0013] occurrences matches {0..1} matches {    -- Category
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -146,6 +121,11 @@ definition
 					allow_archetype CLUSTER[at0020] occurrences matches {0..*} matches {    -- Extension
 						include
 							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Metaboliser phenotype
+						value matches {
+							DV_TEXT matches {*}
+						}
 					}
 					ELEMENT[at0024] occurrences matches {0..1} matches {    -- Guidance
 						value matches {
@@ -176,7 +156,7 @@ ontology
 					description = <"@ internal @">
 				>
 				["at0002"] = <
-					text = <"Intervention">
+					text = <"Implicated intervention">
 					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that should not be performed.">
 					comment = <"Coding of the identified 'Contraindicated intervention' with a terminology is desirable, where possible.">
 				>
@@ -196,36 +176,6 @@ ontology
 					text = <"Comment">
 					description = <"Additional narrative about the contraindication, not captured in other fields.">
 				>
-				["at0013"] = <
-					text = <"Category">
-					description = <"Category of the identified 'Contraindicated intervention'.">
-					comment = <"This data element has been included because it is currently being captured in some clinical systems. This information could be derived from the Intervention where coding systems are used, and is effectively redundant in that situation.">
-				>
-				["at0014"] = <
-					text = <"Status">
-					description = <"Assertion about the certainty or potential future risk, of the identified 'Contraindicated intervention'.">
-					comment = <"Decision support would typically raise alerts for 'Suspected', 'Likely', 'Confirmed', and ignore a 'Refuted' reaction. Clinical systems may choose not to display Contraindication entries with a 'Refuted' status in the Contraindication list. However, 'Refuted' may be useful for reconciliation of the Contraindication list or when communicating between systems . Some implementations may choose to make this field mandatory. 'Resolved' may be used variably across systems, depending on clinical use and context. The free text data type will allow for local variation by enabling other value sets to be applied to this data element in a template - in this situation it is recommended that values should be coded using a terminology.">
-				>
-				["at0015"] = <
-					text = <"Suspected">
-					description = <"A low level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.">
-				>
-				["at0016"] = <
-					text = <"Likely">
-					description = <"A reasonable level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.">
-				>
-				["at0017"] = <
-					text = <"Confirmed">
-					description = <"A high level of clinical certainty that carrying out the 'Contraindicated intervention' will cause harm to the individual or family member.">
-				>
-				["at0018"] = <
-					text = <"Resolved">
-					description = <"The previous assertion that the subject should not be exposed to the 'Contraindicated intervention' has been clinically reassessed and considered no longer to be an active risk.">
-				>
-				["at0019"] = <
-					text = <"Refuted">
-					description = <"The previous assertion that the subject should not be exposed to the 'Contraindicated intervention' has been clinically reassessed or has been disproved with a high level of clinical certainty by testing.">
-				>
 				["at0020"] = <
 					text = <"Extension">
 					description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
@@ -241,7 +191,7 @@ ontology
 					description = <"">
 				>
 				["at0025"] = <
-					text = <"Evidence">
+					text = <"Metaboliser phenotype">
 					description = <"">
 				>
 			>
@@ -276,36 +226,6 @@ ontology
 				["at0008"] = <
 					text = <"Kommentar">
 					description = <"Ytterligere informasjon om kontraindikasjonen, som ikke er fanget i andre felt.">
-				>
-				["at0013"] = <
-					text = <"Kategori">
-					description = <"Kategorisering av \"Kontraindisert intervensjon\".">
-					comment = <"Dette dataelementet er inkludert fordi det brukes i flere eksisterende kliniske systemer. Informasjonen kan avledes fra \"Kontraindisert intervensjon\" dersom hierarkiske kodesystemer er brukt, og vil i slike tilfeller være redundant.">
-				>
-				["at0014"] = <
-					text = <"Status">
-					description = <"Påstand om hvor sikkert det er at individet har en fremtidig skaderisiko på grunn \"Kontraindisert intervensjon\".">
-					comment = <"Beslutningsstøtte vil typisk utløse advarsler for \"Mistenkt\", \"Sannsynlig\", \"Bekreftet\", og ignorere \"Avkreftet\". Kliniske systemer kan velge å ikke vise registreringer av en kontraindikasjon med status \"Avkreftet\" i en liste over kontraindikasjoner. Likevel kan \"Avkreftet\" være nyttig for sammenstilling av ulike lister over kontraindikasjoner eller ved kommunikasjon mellom systemer. Noen systemer kan velge å gjøre dette elementet obligatorisk. \"Opphørt\" kan brukes ulikt i ulike systemer avhengig av klinisk bruk og kontekst. Fritekst-datatypen tillater lokal variasjon ved å gjøre det mulig å bruke andre verdisett for dette dataelementet i et templat. Det er i denne situasjonen anbefalt å kode verdiene med en terminologi.">
-				>
-				["at0015"] = <
-					text = <"Mistenkt">
-					description = <"En lav grad av klinisk sikkerhet om utførelse av \"Kontraindisert intervensjon\" vil påføre individet eller familiemedlemmet skade.">
-				>
-				["at0016"] = <
-					text = <"Sannsynlig">
-					description = <"En rimelig grad av klinisk sikkerhet at utførelse av \"Kontraindisert intervensjon\" vil påføre individet eller familiemedlemmet skade.">
-				>
-				["at0017"] = <
-					text = <"Bekreftet">
-					description = <"En stor grad av klinisk sikkerhet at utførelse av \"Kontraindisert intervensjon\" vil påføre individet eller familiemedlemmet skade.">
-				>
-				["at0018"] = <
-					text = <"Opphørt">
-					description = <"Den tidligere påstanden om at individet ikke bør eksponeres for \"Kontraindisert intervensjon\" er klinisk revurdert og er ikke lenger vurdert som en aktiv risiko.">
-				>
-				["at0019"] = <
-					text = <"Avkreftet">
-					description = <"Den tidligere påstanden om at individet ikke bør eksponeres for \"Kontraindisert intervensjon\" er avvist med høy grad av klinisk sikkerhet ved testing.">
 				>
 				["at0020"] = <
 					text = <"Tilleggsinformasjon">
