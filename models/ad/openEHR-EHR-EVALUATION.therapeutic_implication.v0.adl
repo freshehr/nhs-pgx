@@ -82,13 +82,13 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"1889cc38dee3b314a5eb14a578dee1f5">
+		["MD5-CAM-1.0.1"] = <"da7e48d1d53a0d1fcaa4d6f8b728c37b">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
 
 definition
-	EVALUATION[at0000] matches {    -- Therapeutic implication
+	EVALUATION[at0000] matches {    -- Genomic therapeutic implication
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Tree
 				items cardinality matches {1..*; unordered} matches {
@@ -97,17 +97,12 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Implication
+					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Genomic Implication
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
 					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Evidence
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					ELEMENT[at0021.1] occurrences matches {0..1} matches {    -- Element
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -137,7 +132,7 @@ definition
 						include
 							archetype_id/value matches {/.*/}
 					}
-					ELEMENT[at0024] occurrences matches {0..1} matches {    -- Guidance
+					ELEMENT[at0024] occurrences matches {0..1} matches {    -- Supporting guidance
 						value matches {
 							DV_URI matches {*}
 							DV_MULTIMEDIA matches {*}
@@ -158,7 +153,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Therapeutic implication">
+					text = <"Genomic therapeutic implication">
 					description = <"A clinical intervention (including, but not limited to, use of a treatment or performance of a test or procedure) that should not be carried out due to the likelihood, or possibility, of harm being caused to an individual.">
 				>
 				["at0001"] = <
@@ -188,12 +183,12 @@ ontology
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
 				>
 				["at0021"] = <
-					text = <"Implication">
+					text = <"Genomic Implication">
 					description = <"Identification of the clinical reason why the identified 'Contraindicated intervention' should not be used or performed.">
 					comment = <"In the context of this contraindication archetype, this 'Indication' data element represents the clinical reason why the identified Intervention should not be used or performed. Example: 'Pacemaker inserted' as indication to avoid performing an MRI Intervention. Coding of the 'Indication' with a terminology is desirable, where possible. Please note: an optional URI link to evidence within the health record is also permitted using Reference Model attributes. As this URI link may not be accessible from a message or by receiving clinical system it is desirable that a narrative description of the rationale should be explicitly recorded.">
 				>
 				["at0024"] = <
-					text = <"Guidance">
+					text = <"Supporting guidance">
 					description = <"">
 				>
 				["at0025"] = <
