@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "0.12.0",
+      "sem_ver" : "0.12.1",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "fc88883465aa7565e561eed02919cb0b",
+      "MD5-CAM-1.0.1" : "689fc24ff670fb5798d0a8a9b42cc3d5",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -6502,7 +6502,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "60451a161505aedd23559800717c0d66"
+        "PARENT:MD5-CAM-1.0.1" : "37e8941046edd3da02b8f5beb20a9a30"
       },
       "details" : {
         "nb" : {
@@ -6559,6 +6559,12 @@
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "items",
             "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "ELEMENT",
+              "nodeId" : "at0021.1",
+              "attributes" : [ ],
+              "attributeTuples" : [ ]
+            }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "nodeId" : "at0021.1",
