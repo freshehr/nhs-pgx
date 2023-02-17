@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"4c275c14d39c5591666b1a18320332d4">
+		["MD5-CAM-1.0.1"] = <"60451a161505aedd23559800717c0d66">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -102,6 +102,16 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
+					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Indication
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0021.1] occurrences matches {0..1} matches {    -- Element
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
 					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Interpretation
 						value matches {
 							DV_TEXT matches {*}
@@ -112,6 +122,10 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
+					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Indication detail
+						include
+							archetype_id/value matches {/.*/}
+					}
 				}
 			}
 		}
@@ -121,11 +135,6 @@ definition
 					allow_archetype CLUSTER[at0020] occurrences matches {0..*} matches {    -- Extension
 						include
 							archetype_id/value matches {/.*/}
-					}
-					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Metaboliser phenotype
-						value matches {
-							DV_TEXT matches {*}
-						}
 					}
 					ELEMENT[at0024] occurrences matches {0..1} matches {    -- Guidance
 						value matches {
@@ -191,7 +200,15 @@ ontology
 					description = <"">
 				>
 				["at0025"] = <
-					text = <"Metaboliser phenotype">
+					text = <"Indication">
+					description = <"">
+				>
+				["at0026"] = <
+					text = <"Indication detail">
+					description = <"">
+				>
+				["at0021.1"] = <
+					text = <"Element">
 					description = <"">
 				>
 			>
@@ -243,6 +260,14 @@ ontology
 				>
 				["at0025"] = <
 					text = <"*Evidence (en)">
+					description = <"">
+				>
+				["at0026"] = <
+					text = <"*CLUSTER_SLOT (en)">
+					description = <"">
+				>
+				["at0021.1"] = <
+					text = <"*Element (en)">
 					description = <"">
 				>
 			>
