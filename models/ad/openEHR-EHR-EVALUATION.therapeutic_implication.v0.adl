@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"60451a161505aedd23559800717c0d66">
+		["MD5-CAM-1.0.1"] = <"37e8941046edd3da02b8f5beb20a9a30">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -112,6 +112,16 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
+					ELEMENT[at0027] occurrences matches {0..1} matches {    -- Indication reference
+						value matches {
+							DV_EHR_URI matches {*}
+							DV_URI matches {*}
+						}
+					}
+					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Indication detail
+						include
+							archetype_id/value matches {/.*/}
+					}
 					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Interpretation
 						value matches {
 							DV_TEXT matches {*}
@@ -121,10 +131,6 @@ definition
 						value matches {
 							DV_TEXT matches {*}
 						}
-					}
-					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Indication detail
-						include
-							archetype_id/value matches {/.*/}
 					}
 				}
 			}
@@ -211,6 +217,10 @@ ontology
 					text = <"Element">
 					description = <"">
 				>
+				["at0027"] = <
+					text = <"Indication reference">
+					description = <"">
+				>
 			>
 		>
 		["nb"] = <
@@ -268,6 +278,10 @@ ontology
 				>
 				["at0021.1"] = <
 					text = <"*Element (en)">
+					description = <"">
+				>
+				["at0027"] = <
+					text = <"*ANY (en)">
 					description = <"">
 				>
 			>
