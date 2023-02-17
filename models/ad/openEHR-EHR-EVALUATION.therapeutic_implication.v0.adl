@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"37e8941046edd3da02b8f5beb20a9a30">
+		["MD5-CAM-1.0.1"] = <"1889cc38dee3b314a5eb14a578dee1f5">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -97,12 +97,12 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0021] occurrences matches {0..1} matches {    -- Predicted implication
+					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Implication
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Indication
+					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Evidence
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -112,20 +112,15 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0027] occurrences matches {0..1} matches {    -- Indication reference
+					ELEMENT[at0027] occurrences matches {0..1} matches {    -- Evidence reference
 						value matches {
 							DV_EHR_URI matches {*}
 							DV_URI matches {*}
 						}
 					}
-					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Indication detail
+					allow_archetype CLUSTER[at0026] occurrences matches {0..*} matches {    -- Evidence detail
 						include
 							archetype_id/value matches {/.*/}
-					}
-					ELEMENT[at0003] occurrences matches {0..1} matches {    -- Interpretation
-						value matches {
-							DV_TEXT matches {*}
-						}
 					}
 					ELEMENT[at0008] occurrences matches {0..1} matches {    -- Comment
 						value matches {
@@ -175,10 +170,6 @@ ontology
 					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that should not be performed.">
 					comment = <"Coding of the identified 'Contraindicated intervention' with a terminology is desirable, where possible.">
 				>
-				["at0003"] = <
-					text = <"Interpretation">
-					description = <"Narrative description explaining the relationship between the 'Indication' and the 'Contraindicated intervention'.">
-				>
 				["at0004"] = <
 					text = <"Last updated">
 					description = <"Date when the contraindication information was last updated.">
@@ -197,7 +188,7 @@ ontology
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
 				>
 				["at0021"] = <
-					text = <"Predicted implication">
+					text = <"Implication">
 					description = <"Identification of the clinical reason why the identified 'Contraindicated intervention' should not be used or performed.">
 					comment = <"In the context of this contraindication archetype, this 'Indication' data element represents the clinical reason why the identified Intervention should not be used or performed. Example: 'Pacemaker inserted' as indication to avoid performing an MRI Intervention. Coding of the 'Indication' with a terminology is desirable, where possible. Please note: an optional URI link to evidence within the health record is also permitted using Reference Model attributes. As this URI link may not be accessible from a message or by receiving clinical system it is desirable that a narrative description of the rationale should be explicitly recorded.">
 				>
@@ -206,11 +197,11 @@ ontology
 					description = <"">
 				>
 				["at0025"] = <
-					text = <"Indication">
+					text = <"Evidence">
 					description = <"">
 				>
 				["at0026"] = <
-					text = <"Indication detail">
+					text = <"Evidence detail">
 					description = <"">
 				>
 				["at0021.1"] = <
@@ -218,7 +209,7 @@ ontology
 					description = <"">
 				>
 				["at0027"] = <
-					text = <"Indication reference">
+					text = <"Evidence reference">
 					description = <"">
 				>
 			>
@@ -237,10 +228,6 @@ ontology
 					text = <"Kontraindisert intervensjon">
 					description = <"Navnet på den kliniske intervensjonen eller type tiltak som ikke bør utføres. For eksempel - men ikke begrenset til, en behandling, en prøve eller prosedyre.">
 					comment = <"Det er ønskelig at \"Kontraindisert intervensjon\" kodes med en terminologi dersom mulig.">
-				>
-				["at0003"] = <
-					text = <"Rasjonale">
-					description = <"Fritekstbeskrivelse som forklarer forholdet mellom \"Klinisk indikasjon\" og \"Kontraindisert intervensjon\".">
 				>
 				["at0004"] = <
 					text = <"Sist oppdatert">
