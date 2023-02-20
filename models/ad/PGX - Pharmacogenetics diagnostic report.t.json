@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "4.0.0",
+      "sem_ver" : "4.1.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "1b5e46b933bb319e01b2566597a12160",
+      "MD5-CAM-1.0.1" : "901243f697a4fa42efccbc04550b06ad",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -2504,48 +2504,21 @@
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0022.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_DATE_TIME",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0024.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_DATE_TIME",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
               "@type" : "C_COMPLEX_OBJECT",
               "rmTypeName" : "ELEMENT",
               "occurrences" : "0..0",
               "nodeId" : "at0009.1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "value",
-                "children" : [ {
-                  "@type" : "C_COMPLEX_OBJECT",
-                  "rmTypeName" : "DV_DATE_TIME",
-                  "attributes" : [ ],
-                  "attributeTuples" : [ ]
-                } ]
-              } ],
+              "attributes" : [ ],
               "attributeTuples" : [ ]
             }, {
               "@type" : "C_ARCHETYPE_ROOT",
@@ -4631,7 +4604,6 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
           "nodeId" : "at0001.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -7706,7 +7678,40 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "09EA89B3CD9789FFA9C8D61504F9620D"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Zur Beschreibung einer in einer Sequenz beobachteten Variante, bei dem der Variantentyp unbekannt ist, weil z.B. noch keine Annotation der Daten gemacht wurde, oder weil die spezifische Variante nicht von den spezialisierten Variantenarchetypen erfasst wird.",
+          "keywords" : [ "Variante", "Genetisch", "Genomisch", "Einfache genetische Variante", "Simple Variant" ],
+          "use" : "Dieser Archetyp soll im SLOT \"Variant\" des Archetyps \"Genetic variant\" verwendet werden.\n",
+          "misuse" : "Dieser Archetyp sollte nur für den Import von vcf-daten verwendet werden, wenn keine Annotation des Variantentyps (Instertion, Deletion usw.) verfügbar ist und daher die spezifischen Archetypen nicht ausgewählt werden können um die Variantenergebnisse zu speichern.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To describe a variant observed in a sequence, where the variant type is unknown, for example, because no annotation of the data has yet been made, or because the specific variant is not covered by the specialized variant archetypes.",
+          "keywords" : [ "variation", "genetic", "genomic", "variant", "simple generic variant" ],
+          "use" : "This archetype should be used inside the \"Variant\" SLOT of the \"Genetic variant\" archetype.",
+          "misuse" : "This archetype should only be used for import of vcf-data if no annotation of the variant type (substitution, insertion etc.) is available, and, therefore, the right specific archetypes cannot be picked to store the variant results.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.simple_variant.v0",
     "differential" : true,
@@ -7772,7 +7777,54 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "8D6BEB38EDABF7F358821E8EA5B84DB9"
       },
-      "details" : { }
+      "details" : {
+        "de" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "de"
+          },
+          "purpose" : "Wird verwendet, um Ergebnisse und Annotationen zu einer im Genom durch einen Sequenzierungstest gefundenen Variante zu berichten.",
+          "keywords" : [ "Variation", "VCF", "genetisch", "genomisch", "Variantebenennung", "Sequenz", "Mutation", "Allel", "Genotyp" ],
+          "use" : "Verwenden Sie diesen Archetyp, um über Befunde und Annotationen zu einer im Genom durch einen Sequenzierungstest gefundenen Variante zu berichten.\r\n\r\nDieser Archetyp ist für die Verwendung im SLOT \"Testergebnis\" des Archetyps OBSERVATION.laboratory_test_result vorgesehen. Es soll ein einheitlicher Rahmen für die Verschachtelung eines spezifischen CLUSTER-Archetyps einer genomischen Variante innerhalb des SLOTs \"Structured variant\" bereitgestellt werden.\r\n\r\nDieser Archetyp ermöglicht die Darstellung genomischer Varianten sowohl in der HGVS-Syntax in einem Inline-Parsable-Element als auch in einer atomar strukturierten Form durch Verwendung eines verschachtelten CLUSTER-Archetyps für bestimmte Variantentypen. Wenn beide Darstellungen gleichzeitig verwendet werden, müssen sie identische Daten darstellen.",
+          "misuse" : "Nicht zur Darstellung von Informationen über den Vergleich mehrerer Proben verwenden. Verwenden Sie zu diesem Zweck einen spezifischen Archetyp.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nb" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nb"
+          },
+          "purpose" : "For å registrere resultater og annoteringer relatert til en enkelt variant funnet i en genomisk sekvens.",
+          "keywords" : [ "allel", "aminosyre", "basepar", "baserekkefølge", "DNA", "DNA-sekvens", "framshift", "gen", "genetikk", "genetisk", "genfeil", "genom", "genotype", "hetrozygot", "homozygoy", "kopitall", "kromosom", "lesedybde", "leseramme", "mutasjon", "nukleinsyrer", "nukleotid", "polymorfisme", "proteinkjede", "proteinsekvens", "sekvens", "variant", "variasjon", "VCF" ],
+          "use" : "Brukes for å registrere resultater og annoteringer relatert til en enkelt variant funnet i en genomisk sekvens.\r\n\r\nDenne arketypen er ment å bli nøstet og brukt i elementet \"Testresultat\" SLOTet i arketypen \"OBSERVATION.laboratory_test_result (Laboratorieresultat)\".\r\nArketypen \"Genetisk variant resultat\" er ment å gi et konsistent rammeverk for å nøste enhver spesifikk genetisk variant CLUSTER-arketype i SLOTet \"Strukturert variantbeskrivelse\".\r\n\r\nDenne arketypen gjør det mulig å registrere genomiske varianter i en HGVS-syntaks både som et integrert strukturert element (inline parseable) og i en egen enkeltstående strukturert form ved bruk av en nøstet CLUSTER-arketype for den spesifikke varianttypen. Hvis man bruker begge disse metodene å registrere en varianttype på, må disse representere identiske data.",
+          "misuse" : "Brukes ikke for å registrere sammenlikninger av genetiske varianter fra flere prøver, bruk spesifikke arketyper for dette.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To report findings and annotations related to one variant found in the genome by a sequencing test.",
+          "keywords" : [ "variation, VCF,  variant, genetic, genomic, variant calling, sequence, mutation, allele, genotype" ],
+          "use" : "Use to report findings and annotations related to one variant found in the genome by a sequencing test. \r\n\r\nThis archetype has been designed to be nested in the 'Test result' SLOT within the OBSERVATION.laboratory_test_result archetype. It is intended to provide a consistent framework for nesting any specific genomic variant CLUSTER archetype within the 'Structured variant' SLOT.\r\n\r\nThis archetype allows the recording of genomic variants in both the HGVS syntax in an inline parsable element, and an atomic, structured form through the use of a nested CLUSTER archetype for specific variant types. If both of those representations are used simultaneously, they need to represent identical data.",
+          "misuse" : "Not to be used for recording information about the comparison of several samples. Use a specific archetype for this purpose.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.genomic_variant_result.v1",
     "differential" : true,
