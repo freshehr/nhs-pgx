@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"0837852bc44b8df802332912f4894508">
+		["MD5-CAM-1.0.1"] = <"45ef39dcfcfdf7dcb0325c4e3b2be57f">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -31,19 +31,6 @@ definition
 	CLUSTER[at0000] matches {    -- Pharmacogenetic metaboliser status
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
-				value matches {
-					DV_CODED_TEXT matches {
-						defining_code matches {
-							[local::
-							at0010,    -- CYP2C19
-							at0011,    -- SLCO1B1
-							at0012,    -- CYP3A5
-							at0013]    -- CYP2D6
-						}
-					}
-				}
-			}
-			ELEMENT[at0041] occurrences matches {0..*} matches {    -- Star allele calling
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -71,7 +58,7 @@ definition
 					}
 				}
 			}
-			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Mataboliser phenotype
+			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Metaboliser phenotype
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -79,6 +66,11 @@ definition
 			ELEMENT[at0006] occurrences matches {0..1} matches {    -- Activity score
 				value matches {
 					DV_QUANTITY matches {*}
+				}
+			}
+			ELEMENT[at0041] occurrences matches {0..*} matches {    -- Star allele calling
+				value matches {
+					DV_TEXT matches {*}
 				}
 			}
 		}
@@ -107,22 +99,6 @@ ontology
 				["at0006"] = <
 					text = <"Activity score">
 					description = <"">
-				>
-				["at0010"] = <
-					text = <"CYP2C19">
-					description = <"423556000 | Cytochrome p450 CYP2C19 enzyme (substance) |">
-				>
-				["at0011"] = <
-					text = <"SLCO1B1">
-					description = <"738760000 | Solute carrier organic anion transporter family member 1B1 poor function (finding) |">
-				>
-				["at0012"] = <
-					text = <"CYP3A5">
-					description = <"422557001 | Cytochrome p450 CYP3A5 enzyme (substance) |">
-				>
-				["at0013"] = <
-					text = <"CYP2D6">
-					description = <"425292000 | Cytochrome p450 CYP2D6 enzyme (substance) |">
 				>
 				["at0014"] = <
 					text = <"Normal metaboliser">
@@ -165,7 +141,7 @@ ontology
 					description = <"">
 				>
 				["at0043"] = <
-					text = <"Mataboliser phenotype">
+					text = <"Metaboliser phenotype">
 					description = <"">
 				>
 			>
