@@ -23,12 +23,12 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"9b4bbf6e3fcb258634fcec0c0d62a317">
+		["MD5-CAM-1.0.1"] = <"9719e684422b8508d2892c83ea89d017">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- diplotype
+	CLUSTER[at0000] matches {    -- Diplotype
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
@@ -70,7 +70,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"diplotype">
+					text = <"Diplotype">
 					description = <"Pharmacogenomic test result 2">
 				>
 				["at0003"] = <
