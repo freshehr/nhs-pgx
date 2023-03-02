@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"c8c39d5c879614566e503db9f893a992">
+		["MD5-CAM-1.0.1"] = <"bdb608ace6266d2a8758ce6a0eb9aaa5">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -56,6 +56,15 @@ definition
 			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Genetic phenotype
 				value matches {
 					DV_TEXT matches {*}
+				}
+			}
+			allow_archetype CLUSTER[at0044] occurrences matches {0..*} matches {    -- Variant
+				include
+					archetype_id/value matches {/.*/}
+			}
+			ELEMENT[at0045] occurrences matches {0..1} matches {    -- Variant evidence
+				value matches {
+					DV_EHR_URI matches {*}
 				}
 			}
 		}
@@ -99,6 +108,14 @@ ontology
 				>
 				["at0043"] = <
 					text = <"Genetic phenotype">
+					description = <"">
+				>
+				["at0044"] = <
+					text = <"Variant">
+					description = <"">
+				>
+				["at0045"] = <
+					text = <"Variant evidence">
 					description = <"">
 				>
 			>
