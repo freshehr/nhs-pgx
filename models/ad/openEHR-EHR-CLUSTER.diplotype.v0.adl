@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"4e391e5afd131df04c3a9e5cc50a5f9c">
+		["MD5-CAM-1.0.1"] = <"41fccaf222bf762ca5abd55260a9d4a3">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -32,7 +32,7 @@ definition
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
-					DV_CODED_TEXT matches {*}
+					DV_TEXT matches {*}
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Diplotype
