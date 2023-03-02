@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "10.0.1",
+      "sem_ver" : "0.1.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "85475cd1a972f8ca2475abcb317a5817",
+      "MD5-CAM-1.0.1" : "a45f09d4183fd5a039d535e47860978f",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -6506,7 +6506,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "9719e684422b8508d2892c83ea89d017"
+        "PARENT:MD5-CAM-1.0.1" : "41fccaf222bf762ca5abd55260a9d4a3"
       },
       "details" : {
         "en" : {
@@ -6590,7 +6590,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "9719e684422b8508d2892c83ea89d017"
+        "PARENT:MD5-CAM-1.0.1" : "41fccaf222bf762ca5abd55260a9d4a3"
       },
       "details" : {
         "en" : {
@@ -6656,7 +6656,20 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "20898779f3b7295baade18f7e82cc086"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-EVALUATION.pharmacogenetic_phenotype.v0",
     "differential" : true,
@@ -6728,9 +6741,22 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "9719e684422b8508d2892c83ea89d017"
+        "PARENT:MD5-CAM-1.0.1" : "41fccaf222bf762ca5abd55260a9d4a3"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.diplotype.v0",
     "differential" : true,
