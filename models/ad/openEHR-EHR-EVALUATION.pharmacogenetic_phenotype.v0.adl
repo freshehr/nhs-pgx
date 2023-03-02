@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2023-03-02">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2023-03-02">
 	>
 	lifecycle_state = <"unmanaged">
 	details = <
@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"20898779f3b7295baade18f7e82cc086">
+		["MD5-CAM-1.0.1"] = <"00265ad1e22bbf99afc1feebe3082b5b">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 	>
 
@@ -44,7 +44,7 @@ definition
 						include
 							archetype_id/value matches {/.*/}
 					}
-					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser state
+					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser/functional status
 						value matches {
 							DV_CODED_TEXT matches {
 								defining_code matches {
@@ -62,14 +62,14 @@ definition
 							}
 						}
 					}
-					ELEMENT[at0016] occurrences matches {0..1} matches {    -- Date assessed
-						value matches {
-							DV_DATE_TIME matches {*}
-						}
-					}
 					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Activity score
 						value matches {
 							DV_QUANTITY matches {*}
+						}
+					}
+					ELEMENT[at0016] occurrences matches {0..1} matches {    -- Date assessed
+						value matches {
+							DV_DATE_TIME matches {*}
 						}
 					}
 				}
@@ -108,7 +108,7 @@ ontology
 					description = <"">
 				>
 				["at0004"] = <
-					text = <"Metaboliser state">
+					text = <"Metaboliser/functional status">
 					description = <"">
 				>
 				["at0005"] = <
