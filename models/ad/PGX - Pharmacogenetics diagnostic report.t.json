@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "0.3.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "99c861cf5e849e4fcf02921573624372",
+      "MD5-CAM-1.0.1" : "6679b98360ca3240fdcf7408bd529b71",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -1325,7 +1325,7 @@
         "children" : [ {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "OBSERVATION",
-          "occurrences" : "0..1",
+          "occurrences" : "0..*",
           "nodeId" : "at0.9",
           "attributes" : [ ],
           "attributeTuples" : [ ],
@@ -1726,26 +1726,26 @@
       "@type" : "RESOURCE_ANNOTATIONS",
       "documentation" : {
         "ar-sy" : {
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0118]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0118]" : {
             "fhir_mapping" : "*DiagnosticReport.presentedForm(en)"
           },
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0100.1]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0100.1]" : {
             "fhir_mapping" : "*DiagnosticReport.requestDetail.clinicalNotes(en)"
           },
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0057.1]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0057.1]" : {
             "fhir_mapping" : "*DiagnosticReport.conclusion(en)"
           }
         },
         "en" : { },
         "nb" : { },
         "zh-cn" : {
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0118]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0118]" : {
             "fhir_mapping" : "*DiagnosticReport.presentedForm(en)"
           },
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0100.1]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0100.1]" : {
             "fhir_mapping" : "*DiagnosticReport.requestDetail.clinicalNotes(en)"
           },
-          "/data[at0001]/events[at0002]/data[at0003]/items[at0057.1]" : {
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0057.1]" : {
             "fhir_mapping" : "*DiagnosticReport.conclusion(en)"
           }
         },
@@ -1778,8 +1778,9 @@
             "rmAttributeName" : "events",
             "children" : [ {
               "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "EVENT",
-              "nodeId" : "at0002",
+              "rmTypeName" : "POINT_EVENT",
+              "occurrences" : "0..1",
+              "nodeId" : "at0002.1",
               "attributes" : [ {
                 "@type" : "C_ATTRIBUTE",
                 "rmAttributeName" : "data",
@@ -2037,6 +2038,12 @@
             "code" : "at0000.1",
             "text" : "PGX test result",
             "description" : "The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual."
+          },
+          "at0002.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0002.1",
+            "text" : "Point in time",
+            "description" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           }
         },
         "nb" : { },
