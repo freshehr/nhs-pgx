@@ -23,35 +23,21 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a152e602e7960a19c6fe6dcdf6195aa7">
+		["MD5-CAM-1.0.1"] = <"1df80fcd3ef2ed0421b92a8ecd7c399d">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- pharmacogenetic_phenotype
+	CLUSTER[at0000] matches {    -- Pharmacogenetic phenotype
 		items cardinality matches {1..*; unordered} matches {
-			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
-				value matches {
-					DV_CODED_TEXT matches {
-						defining_code matches {
-							[local::
-							at0010,    -- CYP2C19
-							at0011,    -- SLCO1B1
-							at0012,    -- CYP3A5
-							at0013]    -- CYP2D6
-						}
-					}
-				}
-			}
-			ELEMENT[at0041] occurrences matches {0..*} matches {    -- Star allele calling
+			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Phenotype
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Diplotype
-				value matches {
-					DV_TEXT matches {*}
-				}
+			allow_archetype CLUSTER[at0044] occurrences matches {0..*} matches {    -- Diplotype details
+				include
+					archetype_id/value matches {/.*/}
 			}
 			ELEMENT[at0005] occurrences matches {0..1} matches {    -- Metaboliser state
 				value matches {
@@ -71,11 +57,6 @@ definition
 					}
 				}
 			}
-			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Mataboliser phenotype
-				value matches {
-					DV_TEXT matches {*}
-				}
-			}
 			ELEMENT[at0006] occurrences matches {0..1} matches {    -- Activity score
 				value matches {
 					DV_QUANTITY matches {*}
@@ -89,16 +70,8 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"pharmacogenetic_phenotype">
+					text = <"Pharmacogenetic phenotype">
 					description = <"Pharmacogenomic test result 2">
-				>
-				["at0003"] = <
-					text = <"Gene name">
-					description = <"">
-				>
-				["at0004"] = <
-					text = <"Diplotype">
-					description = <"">
 				>
 				["at0005"] = <
 					text = <"Metaboliser state">
@@ -107,22 +80,6 @@ ontology
 				["at0006"] = <
 					text = <"Activity score">
 					description = <"">
-				>
-				["at0010"] = <
-					text = <"CYP2C19">
-					description = <"423556000 | Cytochrome p450 CYP2C19 enzyme (substance) |">
-				>
-				["at0011"] = <
-					text = <"SLCO1B1">
-					description = <"738760000 | Solute carrier organic anion transporter family member 1B1 poor function (finding) |">
-				>
-				["at0012"] = <
-					text = <"CYP3A5">
-					description = <"422557001 | Cytochrome p450 CYP3A5 enzyme (substance) |">
-				>
-				["at0013"] = <
-					text = <"CYP2D6">
-					description = <"425292000 | Cytochrome p450 CYP2D6 enzyme (substance) |">
 				>
 				["at0014"] = <
 					text = <"Normal metaboliser">
@@ -160,12 +117,12 @@ ontology
 					text = <"Poor function">
 					description = <"">
 				>
-				["at0041"] = <
-					text = <"Star allele calling">
+				["at0043"] = <
+					text = <"Phenotype">
 					description = <"">
 				>
-				["at0043"] = <
-					text = <"Mataboliser phenotype">
+				["at0044"] = <
+					text = <"Diplotype details">
 					description = <"">
 				>
 			>
