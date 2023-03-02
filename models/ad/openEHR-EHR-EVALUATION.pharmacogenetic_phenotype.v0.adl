@@ -1,0 +1,141 @@
+archetype (adl_version=1.4; uid=8d41fe9f-bc20-4791-9c79-556cb06dc92b)
+	openEHR-EHR-EVALUATION.pharmacogenetic_phenotype.v0
+
+concept
+	[at0000]
+
+language
+	original_language = <[ISO_639-1::en]>
+
+description
+	original_author = <
+		["name"] = <"Ian McNicoll">
+		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
+		["email"] = <"ian@freshehr.com">
+		["date"] = <"2023-03-02">
+	>
+	lifecycle_state = <"unmanaged">
+	details = <
+		["en"] = <
+			language = <[ISO_639-1::en]>
+		>
+	>
+	other_details = <
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"openEHR Foundation">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"c0176af525bbcc050df99c48bc810281">
+		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
+	>
+
+definition
+	EVALUATION[at0000] matches {    -- Pharmacogenetic phenotype
+		data matches {
+			ITEM_TREE[at0001] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0002] occurrences matches {0..1} matches {    -- Phenotype
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Diplotype details
+						include
+							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser state
+						value matches {
+							DV_CODED_TEXT matches {
+								defining_code matches {
+									[local::
+									at0005,    -- Normal metaboliser
+									at0006,    -- Rapid metaboliser
+									at0007,    -- Ultrarapid metaboliser
+									at0008,    -- Intermediate metaboliser
+									at0009,    -- Poor metaboliser
+									at0010,    -- Increased function
+									at0011,    -- Decreased function
+									at0012,    -- Normal function
+									at0013]    -- Poor function
+								}
+							}
+						}
+					}
+					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Activity score
+						value matches {
+							DV_QUANTITY matches {*}
+						}
+					}
+				}
+			}
+		}
+	}
+
+ontology
+	term_definitions = <
+		["en"] = <
+			items = <
+				["at0000"] = <
+					text = <"Pharmacogenetic phenotype">
+					description = <"Pharmacogenetic phenotype">
+				>
+				["at0001"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0002"] = <
+					text = <"Phenotype">
+					description = <"">
+				>
+				["at0003"] = <
+					text = <"Diplotype details">
+					description = <"">
+				>
+				["at0004"] = <
+					text = <"Metaboliser state">
+					description = <"">
+				>
+				["at0005"] = <
+					text = <"Normal metaboliser">
+					description = <"">
+				>
+				["at0006"] = <
+					text = <"Rapid metaboliser">
+					description = <"">
+				>
+				["at0007"] = <
+					text = <"Ultrarapid metaboliser">
+					description = <"">
+				>
+				["at0008"] = <
+					text = <"Intermediate metaboliser">
+					description = <"">
+				>
+				["at0009"] = <
+					text = <"Poor metaboliser">
+					description = <"">
+				>
+				["at0010"] = <
+					text = <"Increased function">
+					description = <"">
+				>
+				["at0011"] = <
+					text = <"Decreased function">
+					description = <"">
+				>
+				["at0012"] = <
+					text = <"Normal function">
+					description = <"">
+				>
+				["at0013"] = <
+					text = <"Poor function">
+					description = <"">
+				>
+				["at0014"] = <
+					text = <"Activity score">
+					description = <"">
+				>
+			>
+		>
+	>
