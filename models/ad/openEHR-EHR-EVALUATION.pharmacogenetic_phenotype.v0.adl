@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"c0176af525bbcc050df99c48bc810281">
+		["MD5-CAM-1.0.1"] = <"20898779f3b7295baade18f7e82cc086">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 	>
 
@@ -62,10 +62,25 @@ definition
 							}
 						}
 					}
+					ELEMENT[at0016] occurrences matches {0..1} matches {    -- Date assessed
+						value matches {
+							DV_DATE_TIME matches {*}
+						}
+					}
 					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Activity score
 						value matches {
 							DV_QUANTITY matches {*}
 						}
+					}
+				}
+			}
+		}
+		protocol matches {
+			ITEM_TREE[at0015] matches {    -- Item tree
+				items cardinality matches {0..*; unordered} matches {
+					allow_archetype CLUSTER[at0017] occurrences matches {0..*} matches {    -- Extension
+						include
+							archetype_id/value matches {/.*/}
 					}
 				}
 			}
@@ -134,6 +149,18 @@ ontology
 				>
 				["at0014"] = <
 					text = <"Activity score">
+					description = <"">
+				>
+				["at0015"] = <
+					text = <"Item tree">
+					description = <"@ internal @">
+				>
+				["at0016"] = <
+					text = <"Date assessed">
+					description = <"">
+				>
+				["at0017"] = <
+					text = <"Extension">
 					description = <"">
 				>
 			>
