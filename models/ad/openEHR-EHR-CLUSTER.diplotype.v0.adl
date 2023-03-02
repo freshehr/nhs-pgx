@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"41fccaf222bf762ca5abd55260a9d4a3">
+		["MD5-CAM-1.0.1"] = <"490b5bc90732f66df84b9a22d48a29b6">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -40,7 +40,7 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0041] occurrences matches {0..*} matches {    -- Star allele calling
+			ELEMENT[at0041] occurrences matches {0..1} matches {    -- Star allele calling
 				value matches {
 					DV_TEXT matches {*}
 				}
