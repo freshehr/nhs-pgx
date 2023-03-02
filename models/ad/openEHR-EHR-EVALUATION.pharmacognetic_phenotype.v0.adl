@@ -26,12 +26,12 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"8ee1366355b1c22eb2239ae03ef455cf">
+		["MD5-CAM-1.0.1"] = <"a0ff53527e82589e9b9f427b6b46b4f4">
 		["build_uid"] = <"23c6378e-99f6-3d13-b2ef-33d0a683ddb0">
 	>
 
 definition
-	EVALUATION[at0000] matches {    -- Pharmacognetic phenotype
+	EVALUATION[at0000] matches {    -- Pharmacogenetic phenotype
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Item tree
 				items cardinality matches {0..*; unordered} matches {
@@ -92,7 +92,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Pharmacognetic phenotype">
+					text = <"Pharmacogenetic phenotype">
 					description = <"Pharmacognetic phenotype">
 				>
 				["at0001"] = <
