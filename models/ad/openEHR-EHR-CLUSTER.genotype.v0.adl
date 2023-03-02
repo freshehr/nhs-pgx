@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"bdb608ace6266d2a8758ce6a0eb9aaa5">
+		["MD5-CAM-1.0.1"] = <"d8f41f70e27fb72574db791af00581c4">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -49,11 +49,6 @@ definition
 				}
 			}
 			ELEMENT[at0041] occurrences matches {0..*} matches {    -- Star allele calling
-				value matches {
-					DV_TEXT matches {*}
-				}
-			}
-			ELEMENT[at0043] occurrences matches {0..1} matches {    -- Genetic phenotype
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -104,10 +99,6 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Star allele calling">
-					description = <"">
-				>
-				["at0043"] = <
-					text = <"Genetic phenotype">
 					description = <"">
 				>
 				["at0044"] = <
