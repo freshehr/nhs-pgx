@@ -23,21 +23,31 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"f2ed69b04d7b770110701f0a945f7cf4">
+		["MD5-CAM-1.0.1"] = <"a779ee0cac29329bbe3233a7ed75e8d3">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- genotype
+	CLUSTER[at0000] matches {    -- Genotype
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Diplotype
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Genotype
 				value matches {
 					DV_TEXT matches {*}
+				}
+				name matches {
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0046,    -- Genotype
+							at0047,    -- Diplotype
+							at0048]    -- Activity score
+						}
+					}
 				}
 			}
 			ELEMENT[at0041] occurrences matches {0..1} matches {    -- Star allele calling
@@ -45,11 +55,11 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			allow_archetype CLUSTER[at0044] occurrences matches {0..*} matches {    -- Variant
+			allow_archetype CLUSTER[at0044] occurrences matches {0..*} matches {    -- Variant slot
 				include
 					archetype_id/value matches {/.*/}
 			}
-			ELEMENT[at0045] occurrences matches {0..1} matches {    -- Variant link
+			ELEMENT[at0045] occurrences matches {0..*} matches {    -- Variant link
 				value matches {
 					DV_EHR_URI matches {*}
 				}
@@ -62,7 +72,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"genotype">
+					text = <"Genotype">
 					description = <"Pharmacogenomic test result 2">
 				>
 				["at0003"] = <
@@ -70,7 +80,7 @@ ontology
 					description = <"">
 				>
 				["at0004"] = <
-					text = <"Diplotype">
+					text = <"Genotype">
 					description = <"">
 				>
 				["at0041"] = <
@@ -78,11 +88,23 @@ ontology
 					description = <"">
 				>
 				["at0044"] = <
-					text = <"Variant">
+					text = <"Variant slot">
 					description = <"">
 				>
 				["at0045"] = <
 					text = <"Variant link">
+					description = <"">
+				>
+				["at0046"] = <
+					text = <"Genotype">
+					description = <"">
+				>
+				["at0047"] = <
+					text = <"Diplotype">
+					description = <"">
+				>
+				["at0048"] = <
+					text = <"Activity score">
 					description = <"">
 				>
 			>
