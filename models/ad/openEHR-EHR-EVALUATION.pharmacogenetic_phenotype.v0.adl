@@ -26,7 +26,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"00265ad1e22bbf99afc1feebe3082b5b">
+		["MD5-CAM-1.0.1"] = <"06944319952138f1d192b30d7a2befbd">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 	>
 
@@ -40,11 +40,11 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Diplotype details
+					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Genotype details
 						include
 							archetype_id/value matches {/.*/}
 					}
-					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser/functional status
+					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser/activity status
 						value matches {
 							DV_CODED_TEXT matches {
 								defining_code matches {
@@ -104,11 +104,11 @@ ontology
 					description = <"">
 				>
 				["at0003"] = <
-					text = <"Diplotype details">
+					text = <"Genotype details">
 					description = <"">
 				>
 				["at0004"] = <
-					text = <"Metaboliser/functional status">
+					text = <"Metaboliser/activity status">
 					description = <"">
 				>
 				["at0005"] = <
