@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a779ee0cac29329bbe3233a7ed75e8d3">
+		["MD5-CAM-1.0.1"] = <"9f33aa8f19f587282fe5a1a5ab52bc2c">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -50,7 +50,7 @@ definition
 					}
 				}
 			}
-			ELEMENT[at0041] occurrences matches {0..1} matches {    -- Star allele calling
+			ELEMENT[at0041] occurrences matches {0..1} matches {    -- Alleles tested
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -84,7 +84,7 @@ ontology
 					description = <"">
 				>
 				["at0041"] = <
-					text = <"Star allele calling">
+					text = <"Alleles tested">
 					description = <"">
 				>
 				["at0044"] = <
