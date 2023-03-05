@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"b46581f52fd06cdad315146e095287b5">
+		["MD5-CAM-1.0.1"] = <"182661433fd6675b24565a29542b42f0">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -97,7 +97,7 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Phenotypic implication
+					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Predicted implication
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -193,7 +193,7 @@ ontology
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
 				>
 				["at0021"] = <
-					text = <"Phenotypic implication">
+					text = <"Predicted implication">
 					description = <"The ">
 					comment = <"e.g. \"Poor metaboliser' or 'toxicity'">
 				>
