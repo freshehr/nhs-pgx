@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"7532daf95587ba71fd9210b2c08928d3">
+		["MD5-CAM-1.0.1"] = <"567d1f804b92942355ece057978d2c64">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -194,7 +194,7 @@ ontology
 				>
 				["at0024"] = <
 					text = <"Knowledge link">
-					description = <"">
+					description = <"Links to any knowledge reference resources.">
 				>
 				["at0025"] = <
 					text = <"Genomic rationale">
@@ -210,7 +210,7 @@ ontology
 				>
 				["at0028"] = <
 					text = <"Intervention guidance">
-					description = <"">
+					description = <"Detailed guidance on the intervention such as alternative therapies or dose adjustment.">
 				>
 				["at0030"] = <
 					text = <"Other detail">
