@@ -82,13 +82,13 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"089188f1176929700b93fdda2e66543c">
+		["MD5-CAM-1.0.1"] = <"22eef6d61d012e7f79815cd15efd49be">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
 
 definition
-	EVALUATION[at0000] matches {    -- Therapeutic implication
+	EVALUATION[at0000] matches {    -- Genomic therapeutic implication
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Tree
 				items cardinality matches {1..*; unordered} matches {
@@ -158,7 +158,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Therapeutic implication">
+					text = <"Genomic therapeutic implication">
 					description = <"A clinical intervention (including, but not limited to, use of a treatment or performance of a test or procedure) that should not be carried out due to the likelihood, or possibility, of harm being caused to an individual.">
 				>
 				["at0001"] = <
