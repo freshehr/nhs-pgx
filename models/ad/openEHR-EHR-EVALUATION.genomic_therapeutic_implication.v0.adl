@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"40070f06aa7e813b06a6f55509532c6f">
+		["MD5-CAM-1.0.1"] = <"9858aaf03c7ba164178f3a3637101836">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -168,7 +168,7 @@ ontology
 				["at0002"] = <
 					text = <"Intervention name">
 					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that is implicated by the genomics finding">
-					comment = <"Coding of the identified 'Contraindicated intervention' with a terminology is desirable, where possible.">
+					comment = <"Coding of the identified intervention with a terminology is desirable, where possible.">
 				>
 				["at0004"] = <
 					text = <"Last updated">
