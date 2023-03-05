@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"9858aaf03c7ba164178f3a3637101836">
+		["MD5-CAM-1.0.1"] = <"58d7c8b6f8494aef1b038f0e420072e3">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -92,7 +92,7 @@ definition
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Tree
 				items cardinality matches {1..*; unordered} matches {
-					ELEMENT[at0002] occurrences matches {1..*} matches {    -- Intervention name
+					ELEMENT[at0002] occurrences matches {1..*} matches {    -- Therapy assessed
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -103,6 +103,11 @@ definition
 						}
 					}
 					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Genomic rationale
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0031] occurrences matches {0..1} matches {    -- Treatment context
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -166,7 +171,7 @@ ontology
 					description = <"@ internal @">
 				>
 				["at0002"] = <
-					text = <"Intervention name">
+					text = <"Therapy assessed">
 					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that is implicated by the genomics finding">
 					comment = <"Coding of the identified intervention with a terminology is desirable, where possible.">
 				>
@@ -215,6 +220,10 @@ ontology
 				["at0030"] = <
 					text = <"Other detail">
 					description = <"Further details of relevant intervention guidance or phenotypic / genotypic details.">
+				>
+				["at0031"] = <
+					text = <"Treatment context">
+					description = <"">
 				>
 			>
 		>
@@ -277,6 +286,10 @@ ontology
 				>
 				["at0030"] = <
 					text = <"*CLUSTER_SLOT (en)">
+					description = <"">
+				>
+				["at0031"] = <
+					text = <"*DV_TEXT (en)">
 					description = <"">
 				>
 			>
