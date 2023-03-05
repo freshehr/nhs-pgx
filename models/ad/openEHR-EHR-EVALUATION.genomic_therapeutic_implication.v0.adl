@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"567d1f804b92942355ece057978d2c64">
+		["MD5-CAM-1.0.1"] = <"40070f06aa7e813b06a6f55509532c6f">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -180,7 +180,7 @@ ontology
 				>
 				["at0008"] = <
 					text = <"Comment">
-					description = <"Additional narrative about the contraindication, not captured in other fields.">
+					description = <"Additional narrative about the implication, not captured in other fields.">
 				>
 				["at0020"] = <
 					text = <"Extension">
@@ -206,7 +206,7 @@ ontology
 				>
 				["at0027"] = <
 					text = <"Rationale link">
-					description = <"">
+					description = <"Links to the genotypic or phenotypic records which lead to the therapeutic implication.">
 				>
 				["at0028"] = <
 					text = <"Intervention guidance">
