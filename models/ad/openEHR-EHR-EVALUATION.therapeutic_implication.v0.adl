@@ -82,7 +82,7 @@ Not to be used to record personal preferences of the individual. Use specific ar
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"eea0a55c46962dac8067b955cfcb61ed">
+		["MD5-CAM-1.0.1"] = <"089188f1176929700b93fdda2e66543c">
 		["build_uid"] = <"00e0e6eb-6f7d-4f05-b63c-23eaafc8cfc6">
 		["revision"] = <"1.1.1">
 	>
@@ -97,21 +97,12 @@ definition
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Genomic implication
+					ELEMENT[at0021] occurrences matches {0..*} matches {    -- Phenotypic implication
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0028] occurrences matches {0..1} matches {    -- Intervention guidance
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					allow_archetype CLUSTER[at0030] occurrences matches {0..*} matches {    -- Other detail
-						include
-							archetype_id/value matches {/.*/}
-					}
-					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Rationale
+					ELEMENT[at0025] occurrences matches {0..*} matches {    -- Genomic rationale
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -120,6 +111,15 @@ definition
 						value matches {
 							DV_EHR_URI matches {*}
 							DV_URI matches {*}
+						}
+					}
+					allow_archetype CLUSTER[at0030] occurrences matches {0..*} matches {    -- Other detail
+						include
+							archetype_id/value matches {/.*/}
+					}
+					ELEMENT[at0028] occurrences matches {0..1} matches {    -- Intervention guidance
+						value matches {
+							DV_TEXT matches {*}
 						}
 					}
 					ELEMENT[at0008] occurrences matches {0..1} matches {    -- Comment
@@ -167,7 +167,7 @@ ontology
 				>
 				["at0002"] = <
 					text = <"Intervention name">
-					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that should not be performed.">
+					description = <"Identification, by name, of a clinical intervention or class of intervention including, but not limited to, a treatment, test or procedure that is implicated by the genomics finding">
 					comment = <"Coding of the identified 'Contraindicated intervention' with a terminology is desirable, where possible.">
 				>
 				["at0004"] = <
@@ -188,17 +188,17 @@ ontology
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents.">
 				>
 				["at0021"] = <
-					text = <"Genomic implication">
-					description = <"Identification of the clinical reason why the identified 'Contraindicated intervention' should not be used or performed.">
-					comment = <"In the context of this contraindication archetype, this 'Indication' data element represents the clinical reason why the identified Intervention should not be used or performed. Example: 'Pacemaker inserted' as indication to avoid performing an MRI Intervention. Coding of the 'Indication' with a terminology is desirable, where possible. Please note: an optional URI link to evidence within the health record is also permitted using Reference Model attributes. As this URI link may not be accessible from a message or by receiving clinical system it is desirable that a narrative description of the rationale should be explicitly recorded.">
+					text = <"Phenotypic implication">
+					description = <"The ">
+					comment = <"e.g. \"Poor metaboliser' or 'toxicity'">
 				>
 				["at0024"] = <
 					text = <"Knowledge link">
 					description = <"">
 				>
 				["at0025"] = <
-					text = <"Rationale">
-					description = <"">
+					text = <"Genomic rationale">
+					description = <"A text or coded text representation of the genotypic or phenotypic finding(s) which lead to the therapeutic implication.">
 				>
 				["at0021.1"] = <
 					text = <"Element">
@@ -214,7 +214,7 @@ ontology
 				>
 				["at0030"] = <
 					text = <"Other detail">
-					description = <"">
+					description = <"Further details of relevant intervention guidance or phenotypic / genotypic details.">
 				>
 			>
 		>
