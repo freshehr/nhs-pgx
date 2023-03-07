@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"9f33aa8f19f587282fe5a1a5ab52bc2c">
+		["MD5-CAM-1.0.1"] = <"fc61cd0a2db3ff89fe06c5a713ba7184">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -35,7 +35,7 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Genotype
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Genotype display name
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -55,10 +55,6 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			allow_archetype CLUSTER[at0044] occurrences matches {0..*} matches {    -- Variant slot
-				include
-					archetype_id/value matches {/.*/}
-			}
 			ELEMENT[at0045] occurrences matches {0..*} matches {    -- Variant link
 				value matches {
 					DV_EHR_URI matches {*}
@@ -73,27 +69,29 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Genotype">
-					description = <"Pharmacogenomic test result 2">
+					description = <"Details of an individual identified genotype.">
 				>
 				["at0003"] = <
 					text = <"Gene name">
-					description = <"">
+					description = <"A term which identifies the genome concerned. Normally coded with a recognised coding system such as Clinvar.">
 				>
 				["at0004"] = <
-					text = <"Genotype">
-					description = <"">
+					text = <"Genotype display name">
+					description = <"Text defining the genotype, normally as string of characters. Different formats can be designated using a specific name constraint as a genotype , diplotype or activity score representation.">
+					comment = <"For example:
+
+1.  Diplotype : *2/*2
+2. Genotype: rs9923231 C/T
+3. Activity Score:2">
 				>
 				["at0041"] = <
 					text = <"Alleles tested">
-					description = <"">
-				>
-				["at0044"] = <
-					text = <"Variant slot">
-					description = <"">
+					description = <"A textual representation of the alleleles tested">
+					comment = <"For example: '*6.*27.*80'">
 				>
 				["at0045"] = <
 					text = <"Variant link">
-					description = <"">
+					description = <"A link to more detailed information on the variant detection from which the genotype was derived.">
 				>
 				["at0046"] = <
 					text = <"Genotype">
