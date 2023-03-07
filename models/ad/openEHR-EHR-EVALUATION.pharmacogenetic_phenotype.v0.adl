@@ -39,8 +39,7 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
-** A Pharmacogenomics Clinical Decision Support Service Based on FHIR and CDS Hooks
-R.H. Dolin11 A. Boxwala1 J. Shalaby1 Methods Inf Med 2018;57:e115–e123.
+Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.
 ">
 		["revision"] = <"0.0.1">
 	>
