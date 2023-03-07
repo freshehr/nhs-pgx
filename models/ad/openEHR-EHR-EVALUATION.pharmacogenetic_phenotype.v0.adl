@@ -29,10 +29,10 @@ There is an argument that Precaution might be used to flag the presence of signi
 	>
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"openEHR Foundation">
-		["original_namespace"] = <"org.openehr">
-		["original_publisher"] = <"openEHR Foundation">
-		["custodian_namespace"] = <"org.openehr">
+		["custodian_organisation"] = <"Apperta Foundation">
+		["original_namespace"] = <"uk.org.apperta">
+		["original_publisher"] = <"Apperta Foundation">
+		["custodian_namespace"] = <"uk.org.appperta">
 		["MD5-CAM-1.0.1"] = <"dbc7cf861890d0a948b6150ef280f4e8">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
@@ -41,6 +41,7 @@ There is an argument that Precaution might be used to flag the presence of signi
 ** A Pharmacogenomics Clinical Decision Support Service Based on FHIR and CDS Hooks
 R.H. Dolin11 A. Boxwala1 J. Shalaby1 Methods Inf Med 2018;57:e115–e123.
 ">
+		["revision"] = <"0.0.1">
 	>
 
 definition
