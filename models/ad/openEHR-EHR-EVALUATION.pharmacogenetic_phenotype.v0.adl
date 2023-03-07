@@ -33,7 +33,7 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"62ea4da7a0a19dce98cbe9f309554ae5">
+		["MD5-CAM-1.0.1"] = <"2feede0a26b2da455ecf94f3b7ebcfbb">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
@@ -80,17 +80,17 @@ definition
 							DV_QUANTITY matches {*}
 						}
 					}
-					ELEMENT[at0016] occurrences matches {0..1} matches {    -- Date assessed
-						value matches {
-							DV_DATE_TIME matches {*}
-						}
-					}
 				}
 			}
 		}
 		protocol matches {
 			ITEM_TREE[at0015] matches {    -- Item tree
 				items cardinality matches {0..*; unordered} matches {
+					ELEMENT[at0016] occurrences matches {0..1} matches {    -- Date assessed
+						value matches {
+							DV_DATE_TIME matches {*}
+						}
+					}
 					allow_archetype CLUSTER[at0017] occurrences matches {0..*} matches {    -- Extension
 						include
 							archetype_id/value matches {/.*/}
