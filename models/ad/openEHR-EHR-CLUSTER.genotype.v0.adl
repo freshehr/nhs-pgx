@@ -28,7 +28,7 @@ description
 		["original_namespace"] = <"uk.apperta.org">
 		["original_publisher"] = <"Apperta Foundation">
 		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"b27a0dc912eda6501967c1d3fd4e239f">
+		["MD5-CAM-1.0.1"] = <"4bbd6bac8f75e4cc4a84926ee4234e32">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["references"] = <"	
 HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
@@ -84,6 +84,7 @@ ontology
 				["at0003"] = <
 					text = <"Gene name">
 					description = <"A term which identifies the genome concerned. Normally coded with a recognised coding system such as Clinvar.">
+					comment = <"For example: 'CYP2B6'">
 				>
 				["at0004"] = <
 					text = <"Genotype display name">
@@ -96,7 +97,7 @@ ontology
 				>
 				["at0041"] = <
 					text = <"Alleles tested">
-					description = <"A textual representation of the alleleles tested">
+					description = <"A textual representation of the alleles tested.">
 					comment = <"For example: '*6.*27.*80'">
 				>
 				["at0045"] = <
