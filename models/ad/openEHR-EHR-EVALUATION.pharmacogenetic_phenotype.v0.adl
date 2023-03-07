@@ -35,6 +35,12 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["custodian_namespace"] = <"org.openehr">
 		["MD5-CAM-1.0.1"] = <"62ea4da7a0a19dce98cbe9f309554ae5">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
+		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
+\"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
+
+** A Pharmacogenomics Clinical Decision Support Service Based on FHIR and CDS Hooks
+R.H. Dolin11 A. Boxwala1 J. Shalaby1 Methods Inf Med 2018;57:e115–e123.
+">
 	>
 
 definition
