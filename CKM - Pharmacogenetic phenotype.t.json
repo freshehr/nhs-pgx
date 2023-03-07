@@ -19,8 +19,10 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "e9122f43f04b143492da00fd8d20ee8e",
-      "PARENT:MD5-CAM-1.0.1" : "d9c7290ad42d0b28ff62bfe17f2a12c4"
+      "MD5-CAM-1.0.1" : "6d37d35e99b0605d5cf8385b0ea0876b",
+      "PARENT:MD5-CAM-1.0.1" : "70DE7D6A08DA0E7CEC7E6860EE6931FF",
+      "sem_ver" : "0.1.0",
+      "build_uid" : ""
     },
     "details" : {
       "en" : {
@@ -151,7 +153,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "0f731ffd22d48bf748596d2cdaaadf73"
+        "PARENT:MD5-CAM-1.0.1" : "5AC8919C82A385E204622E68AFD6B867"
       },
       "details" : {
         "en" : {
