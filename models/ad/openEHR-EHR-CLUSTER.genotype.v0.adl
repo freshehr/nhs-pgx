@@ -1,4 +1,4 @@
-archetype (adl_version=1.4; uid=f681638b-bb88-480c-bcbc-694a48df7d2b)
+archetype (adl_version=1.4; uid=e82217a5-74dc-4469-bdc6-c9cc49fffabe)
 	openEHR-EHR-CLUSTER.genotype.v0
 
 concept
@@ -14,33 +14,47 @@ description
 		["organisation"] = <"freshEHR Clinical Informatics ">
 		["email"] = <"ian@freshehr.com">
 	>
-	lifecycle_state = <"in_development">
+	lifecycle_state = <"unmanaged">
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record details of an individual identified genotype as a result of laboratory testing.">
 			keywords = <"genotype, gene, genetics, genomics.", ...>
-			copyright = <"© Apperta Foundation">
 		>
 	>
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Apperta UK">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"Apperta Foundation">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
 Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.">
-		["original_namespace"] = <"uk.org.clinicalmodels">
-		["original_publisher"] = <"Apperta UK">
-		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"5AC8919C82A385E204622E68AFD6B867">
-		["build_uid"] = <"d6096187-9bf9-44e3-86b0-9458c1588558">
-		["revision"] = <"0.0.1-alpha">
+		["original_namespace"] = <"uk.apperta.org">
+		["original_publisher"] = <"Apperta Foundation">
+		["custodian_namespace"] = <"uk.org.apperta">
+		["MD5-CAM-1.0.1"] = <"aa6ccf64727f12dbf8fc9314a537b914">
+		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
+		["revision"] = <"0.1.0">
 	>
 
 definition
 	CLUSTER[at0000] matches {    -- Genotype
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0049] occurrences matches {0..1} matches {    -- Star allele
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0050] occurrences matches {0..1} matches {    -- Genotype
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Copy number variants
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -115,6 +129,18 @@ ontology
 				["at0048"] = <
 					text = <"Activity score">
 					description = <"The genotype is represented as an activity score.">
+				>
+				["at0049"] = <
+					text = <"Star allele">
+					description = <"">
+				>
+				["at0050"] = <
+					text = <"Genotype">
+					description = <"">
+				>
+				["at0051"] = <
+					text = <"Copy number variants">
+					description = <"">
 				>
 			>
 		>
