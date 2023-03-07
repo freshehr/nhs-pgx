@@ -34,7 +34,7 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["original_namespace"] = <"uk.org.apperta">
 		["original_publisher"] = <"Apperta Foundation">
 		["custodian_namespace"] = <"uk.org.appperta">
-		["MD5-CAM-1.0.1"] = <"3da8d3f366e1996c43301630cee6ac65">
+		["MD5-CAM-1.0.1"] = <"d576a4ab4b7b6660fbece02d7af8423f">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
@@ -103,7 +103,7 @@ definition
 	}
 
 ontology
-	terminologies_available = <"SNOMED-CT", ...>
+	terminologies_available = <"SNOMED-CT","LOINC">
 	term_definitions = <
 		["en"] = <
 			items = <
@@ -196,6 +196,19 @@ ontology
 				["at0012"] = <[SNOMED-CT::3391000181104]>
 				["at0011"] = <[SNOMED-CT::3401000181101]>
 				["at0013"] = <[SNOMED-CT::3451000181100]>
+			>
+		>
+		["LOINC"] = <
+			items = <
+				["at0005"] = <[LOINC::LA25391-6]>
+				["at0006"] = <[LOINC::LA25390-8]>
+				["at0007"] = <[LOINC::LA10315-2]>
+				["at0008"] = <[LOINC::LA10317-8]>
+				["at0009"] = <[LOINC::LA9657-3]>
+				["at0010"] = <[LOINC::LA25392-4]>
+				["at0012"] = <[LOINC::LA25393-2]>
+				["at0011"] = <[LOINC::LA25395-7]>
+				["at0013"] = <[LOINC::LA25394-0]>
 			>
 		>
 	>
