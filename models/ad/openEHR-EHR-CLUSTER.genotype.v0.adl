@@ -28,7 +28,7 @@ description
 		["original_namespace"] = <"uk.apperta.org">
 		["original_publisher"] = <"Apperta Foundation">
 		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"719cd399cb2ee431c5e9dded76fe79a0">
+		["MD5-CAM-1.0.1"] = <"b27a0dc912eda6501967c1d3fd4e239f">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["references"] = <"	
 HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
@@ -105,15 +105,15 @@ ontology
 				>
 				["at0046"] = <
 					text = <"Genotype">
-					description = <"">
+					description = <"The genotype is represented in simple genotype format.">
 				>
 				["at0047"] = <
 					text = <"Diplotype">
-					description = <"">
+					description = <"The genotype is represented in star allele diplotype format.">
 				>
 				["at0048"] = <
 					text = <"Activity score">
-					description = <"">
+					description = <"The genotype is represented as an activity score.">
 				>
 			>
 		>
