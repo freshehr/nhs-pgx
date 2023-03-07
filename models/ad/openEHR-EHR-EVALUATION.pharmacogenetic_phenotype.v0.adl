@@ -34,13 +34,11 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["original_namespace"] = <"uk.org.apperta">
 		["original_publisher"] = <"Apperta Foundation">
 		["custodian_namespace"] = <"uk.org.appperta">
-		["MD5-CAM-1.0.1"] = <"d576a4ab4b7b6660fbece02d7af8423f">
+		["MD5-CAM-1.0.1"] = <"d9c7290ad42d0b28ff62bfe17f2a12c4">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
-		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
-\"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
+		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
-Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.
-">
+Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.">
 		["revision"] = <"0.0.1">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
@@ -163,7 +161,7 @@ ontology
 				>
 				["at0013"] = <
 					text = <"Poor function">
-					description = <"Functional activity is poor">
+					description = <"Functional activity is poor.">
 				>
 				["at0014"] = <
 					text = <"Activity score">
