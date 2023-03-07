@@ -33,7 +33,7 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"2feede0a26b2da455ecf94f3b7ebcfbb">
+		["MD5-CAM-1.0.1"] = <"dbc7cf861890d0a948b6150ef280f4e8">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1
 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
@@ -50,7 +50,7 @@ definition
 				items cardinality matches {0..*; unordered} matches {
 					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Genotype details
 						include
-							archetype_id/value matches {/.*/}
+							archetype_id/value matches {/.*|openEHR-EHR-CLUSTER\.genotype\.v0/}
 					}
 					ELEMENT[at0004] occurrences matches {0..1} matches {    -- Metaboliser/activity status
 						value matches {
@@ -114,15 +114,17 @@ ontology
 				>
 				["at0002"] = <
 					text = <"Phenotype term">
-					description = <"">
+					description = <"A single 'pre-coordinated' term which includes the gene/enzyme name and the metaboliser status">
+					comment = <"This may need to be pre-computed to support clinical systems which require pre-coordinated SNOMED-CT terms to support CDSS.">
 				>
 				["at0003"] = <
 					text = <"Genotype details">
-					description = <"">
+					description = <"Slot to include details of the genotype which relates to this phenotype.">
 				>
 				["at0004"] = <
 					text = <"Metaboliser/activity status">
-					description = <"">
+					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
+					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
 				>
 				["at0005"] = <
 					text = <"Normal metaboliser">
@@ -162,7 +164,7 @@ ontology
 				>
 				["at0014"] = <
 					text = <"Activity score">
-					description = <"">
+					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
 				>
 				["at0015"] = <
 					text = <"Item tree">
@@ -170,11 +172,11 @@ ontology
 				>
 				["at0016"] = <
 					text = <"Date assessed">
-					description = <"">
+					description = <"The date at which the phenotype was assessed.">
 				>
 				["at0017"] = <
 					text = <"Extension">
-					description = <"">
+					description = <"Additional information required to capture local content or to align with other reference models/formalisms.">
 				>
 			>
 		>
