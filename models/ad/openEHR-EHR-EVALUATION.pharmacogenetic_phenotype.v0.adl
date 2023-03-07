@@ -18,6 +18,13 @@ description
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
+			purpose = <"To record details of pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
+			keywords = <"pharmacogenetics, pharmacogenomics, decision support, contraindication, precaution", ...>
+			use = <"There is crossover in purpose with the Precaution archetype https://ckm.openehr.org/ckm/archetypes/1013.1.2593, but this is designed to record many different therapeutic precautions, and to report only adverse effects e.g poor efficacy or toxicity, whereas this archetype is intended to capture both positive and negative effects and normal metaboliser status. 
+
+In that respect this is perhaps closer to a a diagnosis then a risk factor or precaution.
+
+There is an argument that Precaution might be used to flag the presence of significant phenotypes, perhaps as a general statement such as 'Significant known metaboliser issues'  which reference the specific Phenotypic records.">
 		>
 	>
 	other_details = <
@@ -26,7 +33,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"cd3e8c10793912bb93b1629158b0173e">
+		["MD5-CAM-1.0.1"] = <"62ea4da7a0a19dce98cbe9f309554ae5">
 		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
 	>
 
@@ -93,7 +100,7 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Pharmacogenetic phenotype">
-					description = <"Pharmacogenetic phenotype">
+					description = <"Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
 				>
 				["at0001"] = <
 					text = <"Item tree">
