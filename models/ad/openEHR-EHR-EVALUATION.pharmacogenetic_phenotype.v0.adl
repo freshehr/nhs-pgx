@@ -1,4 +1,4 @@
-archetype (adl_version=1.4; uid=8d41fe9f-bc20-4791-9c79-556cb06dc92b)
+archetype (adl_version=1.4; uid=e4c8ebe7-412f-448b-ae0d-890b42556861)
 	openEHR-EHR-EVALUATION.pharmacogenetic_phenotype.v0
 
 concept
@@ -14,12 +14,13 @@ description
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
 	>
-	lifecycle_state = <"unmanaged">
+	lifecycle_state = <"in_development">
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record details of pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
 			keywords = <"pharmacogenetics, pharmacogenomics, decision support, contraindication, precaution", ...>
+			copyright = <"© Apperta Foundation">
 			use = <"There is crossover in purpose with the Precaution archetype https://ckm.openehr.org/ckm/archetypes/1013.1.2593, but this is designed to record many different therapeutic precautions, and to report only adverse effects e.g poor efficacy or toxicity, whereas this archetype is intended to capture both positive and negative effects and normal metaboliser status. 
 
 In that respect this is perhaps closer to a a diagnosis then a risk factor or precaution.
@@ -29,18 +30,18 @@ There is an argument that Precaution might be used to flag the presence of signi
 		>
 	>
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Apperta Foundation">
-		["original_namespace"] = <"uk.org.apperta">
-		["original_publisher"] = <"Apperta Foundation">
-		["custodian_namespace"] = <"uk.org.appperta">
-		["MD5-CAM-1.0.1"] = <"d9c7290ad42d0b28ff62bfe17f2a12c4">
-		["build_uid"] = <"ef6512a1-4d1c-36b0-a7d6-e37e99a7de4d">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"Apperta UK">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
 Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.">
-		["revision"] = <"0.0.1">
+		["original_namespace"] = <"uk.org.clinicalmodels">
+		["original_publisher"] = <"Apperta UK">
+		["custodian_namespace"] = <"uk.org.clinicalmodels">
+		["MD5-CAM-1.0.1"] = <"70DE7D6A08DA0E7CEC7E6860EE6931FF">
+		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
+		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
