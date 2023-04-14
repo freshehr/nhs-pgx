@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"581f2ee75433ea9b3b7f5d349007cdc7">
+		["MD5-CAM-1.0.1"] = <"57ea7bb7a4d9384cf77b514083080bf3">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -93,7 +93,7 @@ definition
 				include
 					archetype_id/value matches {/.*/}
 			}
-			ELEMENT[at0045] occurrences matches {0..1} matches {    -- Variant link
+			ELEMENT[at0045] occurrences matches {0..*} matches {    -- Variant link
 				value matches {
 					DV_EHR_URI matches {*}
 				}
