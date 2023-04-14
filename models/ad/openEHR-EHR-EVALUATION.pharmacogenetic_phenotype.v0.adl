@@ -38,7 +38,7 @@ Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics C
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"a0abea1a8defe81628fcd95c0957e389">
+		["MD5-CAM-1.0.1"] = <"5baab8a728951a5483fbbbae645b69e2">
 		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -51,7 +51,7 @@ definition
 				items cardinality matches {0..*; unordered} matches {
 					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Pharmacogenetic result
 						include
-							archetype_id/value matches {/.*/}
+							archetype_id/value matches {/.*|openEHR-EHR-CLUSTER\.pharmacogenetic_analyte_result\.v0/}
 					}
 				}
 			}
