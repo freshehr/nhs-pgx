@@ -23,24 +23,63 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"c8553f7066dc72237c548d4b35423daa">
+		["MD5-CAM-1.0.1"] = <"34b73acaab03368fb5fe54f3740b47fe">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- Diplotype
+	CLUSTER[at0000] matches {    -- Pharmacogenetic result
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Diplotype
+			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Genotype
 				value matches {
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0041] occurrences matches {0..1} matches {    -- Star allele calling
+			ELEMENT[at0048] occurrences matches {0..1} matches {    -- Gene changes
+				value matches {
+					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0050] occurrences matches {0..1} matches {    -- Activity score
+				value matches {
+					DV_QUANTITY matches {*}
+				}
+			}
+			ELEMENT[at0052] occurrences matches {0..1} matches {    -- Metaboliser status
+				value matches {
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0053,    -- Normal metaboliser
+							at0054,    -- Rapid metaboliser
+							at0055,    -- Ultrarapid metaboliser
+							at0056,    -- Intermediate metaboliser
+							at0057]    -- Poor metaboliser
+						}
+					}
+				}
+			}
+			ELEMENT[at0062] occurrences matches {0..1} matches {    -- Functional status
+				value matches {
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[local::
+							at0068,    -- Increased function
+							at0069,    -- Decreased function
+							at0070,    -- Normal function
+							at0071,    -- Poor function
+							at0072,    -- Negative
+							at0073]    -- Positive
+						}
+					}
+				}
+			}
+			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Alleles tested
 				value matches {
 					DV_TEXT matches {*}
 				}
@@ -62,7 +101,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Diplotype">
+					text = <"Pharmacogenetic result">
 					description = <"Pharmacogenomic test result 2">
 				>
 				["at0003"] = <
@@ -70,11 +109,7 @@ ontology
 					description = <"">
 				>
 				["at0004"] = <
-					text = <"Diplotype">
-					description = <"">
-				>
-				["at0041"] = <
-					text = <"Star allele calling">
+					text = <"Genotype">
 					description = <"">
 				>
 				["at0044"] = <
@@ -84,6 +119,73 @@ ontology
 				["at0045"] = <
 					text = <"Variant link">
 					description = <"">
+				>
+				["at0048"] = <
+					text = <"Gene changes">
+					description = <"">
+				>
+				["at0050"] = <
+					text = <"Activity score">
+					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+				>
+				["at0051"] = <
+					text = <"Alleles tested">
+					description = <"A textual representation of the alleles tested.">
+					comment = <"For example: '*6.*27.*80'">
+				>
+				["at0052"] = <
+					text = <"Metaboliser status">
+					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
+					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
+				>
+				["at0053"] = <
+					text = <"Normal metaboliser">
+					description = <"The metaboliser status is normal.">
+				>
+				["at0054"] = <
+					text = <"Rapid metaboliser">
+					description = <"The metaboliser status is rapid.">
+				>
+				["at0055"] = <
+					text = <"Ultrarapid metaboliser">
+					description = <"The metaboliser status is ultrarapid.">
+				>
+				["at0056"] = <
+					text = <"Intermediate metaboliser">
+					description = <"The metaboliser status is intermediate.">
+				>
+				["at0057"] = <
+					text = <"Poor metaboliser">
+					description = <"The metaboliser status is poor.">
+				>
+				["at0062"] = <
+					text = <"Functional status">
+					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
+					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
+				>
+				["at0068"] = <
+					text = <"Increased function">
+					description = <"Functional activity is increased.">
+				>
+				["at0069"] = <
+					text = <"Decreased function">
+					description = <"Functional activity is decreased.">
+				>
+				["at0070"] = <
+					text = <"Normal function">
+					description = <"Functional activity is normal.">
+				>
+				["at0071"] = <
+					text = <"Poor function">
+					description = <"Functional activity is poor.">
+				>
+				["at0072"] = <
+					text = <"Negative">
+					description = <"Negative test for risk alleles.">
+				>
+				["at0073"] = <
+					text = <"Positive">
+					description = <"Positive test for risk alleles.">
 				>
 			>
 		>
