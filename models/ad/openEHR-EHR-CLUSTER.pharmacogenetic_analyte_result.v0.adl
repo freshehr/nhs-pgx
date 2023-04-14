@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"36ea2d0ceaab1bdfdb9abca78055d1b1">
+		["MD5-CAM-1.0.1"] = <"581f2ee75433ea9b3b7f5d349007cdc7">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -77,6 +77,11 @@ definition
 							at0073]    -- Positive
 						}
 					}
+				}
+			}
+			ELEMENT[at0074] occurrences matches {0..1} matches {    -- Evidence strength
+				value matches {
+					DV_TEXT matches {*}
 				}
 			}
 			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Alleles tested
@@ -186,6 +191,10 @@ ontology
 				["at0073"] = <
 					text = <"Positive">
 					description = <"Positive test for risk alleles.">
+				>
+				["at0074"] = <
+					text = <"Evidence strength">
+					description = <"">
 				>
 			>
 		>
