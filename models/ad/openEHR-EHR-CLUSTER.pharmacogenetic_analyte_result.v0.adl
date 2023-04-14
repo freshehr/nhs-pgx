@@ -23,12 +23,12 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a9a700aa4c036c8babea1db0181bd4df">
+		["MD5-CAM-1.0.1"] = <"36ea2d0ceaab1bdfdb9abca78055d1b1">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- pharmacogenetic_analyte_result
+	CLUSTER[at0000] matches {    -- Pharmacogenetic analyte result
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
@@ -101,7 +101,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"pharmacogenetic_analyte_result">
+					text = <"Pharmacogenetic analyte result">
 					description = <"Pharmacogenomic test result 2">
 				>
 				["at0003"] = <
