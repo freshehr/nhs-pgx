@@ -19,7 +19,7 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "80097226059a133bc634f76878c9a8be",
+      "MD5-CAM-1.0.1" : "27d185ef7b86ddf5d4af40b47fb6d7c7",
       "PARENT:MD5-CAM-1.0.1" : "54134d0bb1d02d46d531f5e7a658da17",
       "sem_ver" : "1.0.0",
       "build_uid" : ""
@@ -103,9 +103,22 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "36ea2d0ceaab1bdfdb9abca78055d1b1"
+        "PARENT:MD5-CAM-1.0.1" : "57ea7bb7a4d9384cf77b514083080bf3"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_analyte_result.v0",
     "differential" : true,
