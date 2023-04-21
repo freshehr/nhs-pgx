@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"b549d7969ebfc7662e61e69c8f923462">
+		["MD5-CAM-1.0.1"] = <"04b634ffce31a14e8c0ef96095e2cd0c">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -69,6 +69,11 @@ definition
 					}
 				}
 			}
+			ELEMENT[at0080] occurrences matches {0..1} matches {    -- Overall Activity score
+				value matches {
+					DV_QUANTITY matches {*}
+				}
+			}
 			ELEMENT[at0074] occurrences matches {0..1} matches {    -- Evidence strength
 				value matches {
 					DV_TEXT matches {*}
@@ -77,11 +82,6 @@ definition
 			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Alleles tested
 				value matches {
 					DV_TEXT matches {*}
-				}
-			}
-			ELEMENT[at0080] occurrences matches {0..1} matches {    -- Overall Activity score
-				value matches {
-					DV_QUANTITY matches {*}
 				}
 			}
 			CLUSTER[at0075] occurrences matches {0..*} matches {    -- Allele
