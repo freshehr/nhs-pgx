@@ -19,9 +19,9 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "27d185ef7b86ddf5d4af40b47fb6d7c7",
+      "MD5-CAM-1.0.1" : "b4f262bf59e8a58038cc74415d9b527c",
       "PARENT:MD5-CAM-1.0.1" : "54134d0bb1d02d46d531f5e7a658da17",
-      "sem_ver" : "1.0.0",
+      "sem_ver" : "1.1.0",
       "build_uid" : ""
     },
     "details" : {
@@ -137,7 +137,14 @@
       "@type" : "ARCHETYPE_TERMINOLOGY",
       "conceptCode" : "at0000",
       "termDefinitions" : {
-        "en" : { }
+        "en" : {
+          "at0000.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0000.1",
+            "text" : "Cumulative result",
+            "description" : "Pharmacogenomic test result 2"
+          }
+        }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
