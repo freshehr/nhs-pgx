@@ -19,9 +19,9 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "b4f262bf59e8a58038cc74415d9b527c",
-      "PARENT:MD5-CAM-1.0.1" : "54134d0bb1d02d46d531f5e7a658da17",
-      "sem_ver" : "1.1.0",
+      "MD5-CAM-1.0.1" : "0fb167fe9a6ccd2195016fcd7d519a65",
+      "PARENT:MD5-CAM-1.0.1" : "9f4110ff6e03973638666bbea163cbc7",
+      "sem_ver" : "1.2.0",
       "build_uid" : ""
     },
     "details" : {
@@ -79,7 +79,14 @@
     "@type" : "ARCHETYPE_TERMINOLOGY",
     "conceptCode" : "at0000",
     "termDefinitions" : {
-      "en" : { }
+      "en" : {
+        "at0000.1" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0000.1",
+          "text" : "Pharmacogenetic profile",
+          "description" : "Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications."
+        }
+      }
     },
     "termBindings" : { },
     "terminologyExtracts" : { },
@@ -103,7 +110,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "57ea7bb7a4d9384cf77b514083080bf3"
+        "PARENT:MD5-CAM-1.0.1" : "04b634ffce31a14e8c0ef96095e2cd0c"
       },
       "details" : {
         "en" : {
