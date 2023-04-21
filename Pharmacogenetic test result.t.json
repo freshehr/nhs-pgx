@@ -19,8 +19,10 @@
       "original_namespace" : "org.openehr",
       "original_publisher" : "openEHR Foundation",
       "custodian_namespace" : "org.openehr",
-      "MD5-CAM-1.0.1" : "0195ed6c270ef479ed4868351c757376",
-      "PARENT:MD5-CAM-1.0.1" : "D02DE57ACD4A04C1ADAE1F8B28197890"
+      "MD5-CAM-1.0.1" : "5854754f0a33f908ed3f4b1d713c8d34",
+      "PARENT:MD5-CAM-1.0.1" : "D02DE57ACD4A04C1ADAE1F8B28197890",
+      "sem_ver" : "0.2.0",
+      "build_uid" : ""
     },
     "details" : {
       "de" : {
@@ -171,7 +173,7 @@
   "differential" : true,
   "archetypeId" : {
     "@type" : "ARCHETYPE_HRID",
-    "value" : "openEHR-EHR-OBSERVATION.pgxtest result (2).v1"
+    "value" : "openEHR-EHR-OBSERVATION.pgxtest_result_(2).v1"
   },
   "definition" : {
     "@type" : "C_COMPLEX_OBJECT",
@@ -481,7 +483,7 @@
         "at0000.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
-          "text" : "PGX test result (2)",
+          "text" : "Pharmacognetic test result",
           "description" : "The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual."
         },
         "at0002.1" : {
@@ -560,7 +562,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "bc37f60b-0fae-3853-bed8-cf92c181e3fa",
+  "buildUid" : "b9b9fd1b-d446-32f2-9b63-ed13fafc65af",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
