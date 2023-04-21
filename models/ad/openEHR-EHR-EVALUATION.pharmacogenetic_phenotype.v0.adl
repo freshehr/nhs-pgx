@@ -38,18 +38,18 @@ Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics C
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"54134d0bb1d02d46d531f5e7a658da17">
+		["MD5-CAM-1.0.1"] = <"d66ed9d64b427f441c0715ab7f8b9c37">
 		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	EVALUATION[at0000] matches {    -- Pharmacogenetic phenotype
+	EVALUATION[at0000] matches {    -- Pharmacogenetic gene profile
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Item tree
 				items cardinality matches {0..*; unordered} matches {
-					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Pharmacogenetic result
+					allow_archetype CLUSTER[at0003] occurrences matches {0..1} matches {    -- Pharmacogenetic profile
 						include
 							archetype_id/value matches {/.*|openEHR-EHR-CLUSTER\.pharmacogenetic_analyte_result\.v0/}
 					}
@@ -69,6 +69,7 @@ definition
 							DV_EHR_URI matches {*}
 						}
 					}
+					CLUSTER[at0031] occurrences matches {0..1} matches {*}    -- Original results
 					allow_archetype CLUSTER[at0017] occurrences matches {0..*} matches {    -- Extension
 						include
 							archetype_id/value matches {/.*/}
@@ -84,7 +85,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Pharmacogenetic phenotype">
+					text = <"Pharmacogenetic gene profile">
 					description = <"Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
 				>
 				["at0001"] = <
@@ -92,7 +93,7 @@ ontology
 					description = <"@ internal @">
 				>
 				["at0003"] = <
-					text = <"Pharmacogenetic result">
+					text = <"Pharmacogenetic profile">
 					description = <"Slot to include details of the genotype which relates to this phenotype.">
 				>
 				["at0015"] = <
@@ -110,6 +111,10 @@ ontology
 				["at0030"] = <
 					text = <"Original result">
 					description = <"Details of those people who helped me to complete this record.">
+				>
+				["at0031"] = <
+					text = <"Original results">
+					description = <"">
 				>
 			>
 		>
