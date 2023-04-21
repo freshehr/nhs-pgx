@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"5e763639b452fe2c05f6e10b6b40c46c">
+		["MD5-CAM-1.0.1"] = <"b549d7969ebfc7662e61e69c8f923462">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -77,6 +77,11 @@ definition
 			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Alleles tested
 				value matches {
 					DV_TEXT matches {*}
+				}
+			}
+			ELEMENT[at0080] occurrences matches {0..1} matches {    -- Overall Activity score
+				value matches {
+					DV_QUANTITY matches {*}
 				}
 			}
 			CLUSTER[at0075] occurrences matches {0..*} matches {    -- Allele
@@ -230,6 +235,10 @@ ontology
 				["at0079"] = <
 					text = <"Nucleotide change">
 					description = <"">
+				>
+				["at0080"] = <
+					text = <"Overall Activity score">
+					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
 				>
 			>
 		>
