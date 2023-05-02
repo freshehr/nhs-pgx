@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"7fbb99703676de23875e8d0546b20b46">
+		["MD5-CAM-1.0.1"] = <"d86014354c868744d5a105d0d3c36bc2">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -40,7 +40,7 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0052] occurrences matches {0..1} matches {    -- Metaboliser status
+			ELEMENT[at0052] occurrences matches {0..1} matches {    -- Phenotype
 				value matches {
 					DV_CODED_TEXT matches {
 						defining_code matches {
@@ -49,65 +49,71 @@ definition
 							at0054,    -- Rapid metaboliser
 							at0055,    -- Ultrarapid metaboliser
 							at0056,    -- Intermediate metaboliser
-							at0057]    -- Poor metaboliser
+							at0057,    -- Poor metaboliser
+							at0087,    -- Increased function
+							at0088,    -- Decreased function
+							at0089,    -- Normal function
+							at0090,    -- Poor function
+							at0091,    -- Negative
+							at0092,    -- Positive
+							at0093,    -- Normal risk of aminoglycoside-induced hearing loss
+							at0094,    -- Increased risk of aminoglycoside-induced hearing loss
+							at0095]    -- Uncertain risk of aminoglycoside-induced hearing loss
 						}
 					}
-				}
-			}
-			ELEMENT[at0062] occurrences matches {0..1} matches {    -- Functional status
-				value matches {
-					DV_CODED_TEXT matches {
-						defining_code matches {
-							[local::
-							at0068,    -- Increased function
-							at0069,    -- Decreased function
-							at0070,    -- Normal function
-							at0071,    -- Poor function
-							at0072,    -- Negative
-							at0073]    -- Positive
-						}
-					}
+					DV_TEXT matches {*}
 				}
 			}
 			ELEMENT[at0080] occurrences matches {0..1} matches {    -- Overall activity score
 				value matches {
-					DV_QUANTITY matches {*}
+					C_DV_QUANTITY <
+						property = <[openehr::380]>
+						list = <
+							["1"] = <
+								units = <"1">
+								magnitude = <|>=0.0|>
+							>
+						>
+					>
 				}
 			}
-			ELEMENT[at0051] occurrences matches {0..1} matches {    -- Alleles tested
-				value matches {
-					DV_TEXT matches {*}
-				}
-			}
-			ELEMENT[at0074] occurrences matches {0..1} matches {    -- Evidence strength
-				value matches {
-					DV_TEXT matches {*}
-				}
-			}
-			CLUSTER[at0075] occurrences matches {0..*} matches {    -- Per-allele
+			CLUSTER[at0084] occurrences matches {0..*} matches {    -- Individual activity value
 				items cardinality matches {1..*; unordered} matches {
-					ELEMENT[at0076] occurrences matches {0..1} matches {    -- Identifier
+					ELEMENT[at0086] occurrences matches {0..1} matches {    -- Allele
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0050] occurrences matches {0..1} matches {    -- Activity score
+					ELEMENT[at0085] occurrences matches {0..1} matches {    -- Activity value
 						value matches {
-							DV_QUANTITY matches {*}
+							C_DV_QUANTITY <
+								property = <[openehr::380]>
+								list = <
+									["1"] = <
+										units = <"1">
+										magnitude = <|>=0.0|>
+									>
+								>
+							>
 						}
 					}
-					CLUSTER[at0077] occurrences matches {0..*} matches {    -- Genetic change
-						items cardinality matches {1..*; unordered} matches {
-							ELEMENT[at0079] occurrences matches {0..1} matches {    -- Nucleotide change
-								value matches {
-									DV_TEXT matches {*}
-								}
-							}
-							ELEMENT[at0078] occurrences matches {0..1} matches {    -- rsNumber
-								value matches {
-									DV_TEXT matches {*}
-								}
-							}
+				}
+			}
+			CLUSTER[at0075] occurrences matches {0..*} matches {    -- Per-allele tested
+				items cardinality matches {1..*; unordered} matches {
+					ELEMENT[at0078] occurrences matches {0..1} matches {    -- rsNumber
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0082] occurrences matches {0..1} matches {    -- Detected diplotype
+						value matches {
+							DV_TEXT matches {*}
+						}
+					}
+					ELEMENT[at0083] occurrences matches {0..1} matches {    -- Reference diplotype
+						value matches {
+							DV_TEXT matches {*}
 						}
 					}
 				}
@@ -131,17 +137,8 @@ ontology
 					text = <"Genotype">
 					description = <"">
 				>
-				["at0050"] = <
-					text = <"Activity score">
-					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
-				>
-				["at0051"] = <
-					text = <"Alleles tested">
-					description = <"A textual representation of the alleles tested.">
-					comment = <"For example: '*6.*27.*80'">
-				>
 				["at0052"] = <
-					text = <"Metaboliser status">
+					text = <"Phenotype">
 					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
 					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
 				>
@@ -165,62 +162,73 @@ ontology
 					text = <"Poor metaboliser">
 					description = <"The metaboliser status is poor.">
 				>
-				["at0062"] = <
-					text = <"Functional status">
-					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
-					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
-				>
-				["at0068"] = <
-					text = <"Increased function">
-					description = <"Functional activity is increased.">
-				>
-				["at0069"] = <
-					text = <"Decreased function">
-					description = <"Functional activity is decreased.">
-				>
-				["at0070"] = <
-					text = <"Normal function">
-					description = <"Functional activity is normal.">
-				>
-				["at0071"] = <
-					text = <"Poor function">
-					description = <"Functional activity is poor.">
-				>
-				["at0072"] = <
-					text = <"Negative">
-					description = <"Negative test for risk alleles.">
-				>
-				["at0073"] = <
-					text = <"Positive">
-					description = <"Positive test for risk alleles.">
-				>
-				["at0074"] = <
-					text = <"Evidence strength">
-					description = <"">
-				>
 				["at0075"] = <
-					text = <"Per-allele">
-					description = <"">
-				>
-				["at0076"] = <
-					text = <"Identifier">
-					description = <"">
-				>
-				["at0077"] = <
-					text = <"Genetic change">
+					text = <"Per-allele tested">
 					description = <"">
 				>
 				["at0078"] = <
 					text = <"rsNumber">
 					description = <"">
 				>
-				["at0079"] = <
-					text = <"Nucleotide change">
-					description = <"">
-				>
 				["at0080"] = <
 					text = <"Overall activity score">
 					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+				>
+				["at0082"] = <
+					text = <"Detected diplotype">
+					description = <"">
+				>
+				["at0083"] = <
+					text = <"Reference diplotype">
+					description = <"">
+				>
+				["at0084"] = <
+					text = <"Individual activity value">
+					description = <"">
+				>
+				["at0085"] = <
+					text = <"Activity value">
+					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+				>
+				["at0086"] = <
+					text = <"Allele">
+					description = <"">
+				>
+				["at0087"] = <
+					text = <"Increased function">
+					description = <"Functional activity is increased.">
+				>
+				["at0088"] = <
+					text = <"Decreased function">
+					description = <"Functional activity is decreased.">
+				>
+				["at0089"] = <
+					text = <"Normal function">
+					description = <"Functional activity is normal.">
+				>
+				["at0090"] = <
+					text = <"Poor function">
+					description = <"Functional activity is poor.">
+				>
+				["at0091"] = <
+					text = <"Negative">
+					description = <"Negative test for risk alleles.">
+				>
+				["at0092"] = <
+					text = <"Positive">
+					description = <"Positive test for risk alleles.">
+				>
+				["at0093"] = <
+					text = <"Normal risk of aminoglycoside-induced hearing loss">
+					description = <"Normal risk of aminoglycoside-induced hearing loss.">
+				>
+				["at0094"] = <
+					text = <"Increased risk of aminoglycoside-induced hearing loss">
+					description = <"Increased risk of aminoglycoside-induced hearing loss.">
+				>
+				["at0095"] = <
+					text = <"Uncertain risk of aminoglycoside-induced hearing loss">
+					description = <"Uncertain risk of aminoglycoside-induced hearing loss">
 				>
 			>
 		>
