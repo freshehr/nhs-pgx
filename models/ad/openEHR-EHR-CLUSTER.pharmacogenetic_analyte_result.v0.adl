@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d86014354c868744d5a105d0d3c36bc2">
+		["MD5-CAM-1.0.1"] = <"363ffb4510c40f67eea190c0a8660cc7">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -76,6 +76,10 @@ definition
 						>
 					>
 				}
+			}
+			allow_archetype CLUSTER[at0096] occurrences matches {0..*} matches {    -- Variant detail
+				include
+					archetype_id/value matches {/.*/}
 			}
 			CLUSTER[at0084] occurrences matches {0..*} matches {    -- Individual activity value
 				items cardinality matches {1..*; unordered} matches {
@@ -229,6 +233,10 @@ ontology
 				["at0095"] = <
 					text = <"Uncertain risk of aminoglycoside-induced hearing loss">
 					description = <"Uncertain risk of aminoglycoside-induced hearing loss">
+				>
+				["at0096"] = <
+					text = <"Variant detail">
+					description = <"">
 				>
 			>
 		>
