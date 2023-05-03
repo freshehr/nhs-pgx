@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0",
+      "sem_ver" : "2.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "b38b13fad99556e8fd1b11049c4fefbd",
+      "MD5-CAM-1.0.1" : "80bcd162ab072a885579a5b52e23e06c",
       "PARENT:MD5-CAM-1.0.1" : "a7f6319545dbf927ba11b0eb2bb849b5"
     },
     "details" : {
@@ -161,10 +161,15 @@
                   "rmTypeName" : "TERMINOLOGY_CODE",
                   "occurrences" : "1..1",
                   "terminologyId" : {
-                    "value" : "NCDHC Arrangement Of Fetus"
+                    "value" : "local_terms"
                   },
-                  "constraint" : [ "ac0.1" ],
-                  "selectedTerminologies" : [ "NCDHC Arrangement Of Fetus" ]
+                  "constraint" : [ ],
+                  "selectedTerminologies" : [ "local_terms" ],
+                  "includedExternalTerminologyCodes" : [ {
+                    "terminologyId" : "local_terms",
+                    "code" : "12313",
+                    "value" : "123123"
+                  } ]
                 } ]
               } ],
               "attributeTuples" : [ ]
@@ -193,11 +198,7 @@
           }
         }
       },
-      "termBindings" : {
-        "NCDHC Arrangement Of Fetus" : {
-          "ac0.1" : "terminology://fhir.hl7.org/ValueSet/$expand?url=https://healthterminologies.gov.au/fhir/ValueSet/ncdhc-arrangement-of-fetus-1"
-        }
-      },
+      "termBindings" : { },
       "terminologyExtracts" : { },
       "valueSets" : {
         "ac0.2" : {
