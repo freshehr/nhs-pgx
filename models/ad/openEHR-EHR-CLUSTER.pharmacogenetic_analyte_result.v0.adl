@@ -21,8 +21,12 @@ description
 
 Typically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn. 
 
-Although some laboratory reports incorporate those therapeutic recommendations, these are explicitly intended to be carried in separate Genomic Therapeutic implication archetype. The principal reason is that the implications will ">
-			misuse = <"Thisarchetype not intend">
+Although some laboratory reports incorporate those therapeutic recommendations, these are explicitly intended to be carried in separate Genomic Therapeutic implication archetype. The principal reason is that those implications will change over time as new research emerges.
+
+A further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done.  Discussion is ongoing at to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record, probably as an Evaluation archetype, and updated as new individual results are obtained.
+
+">
+			misuse = <"This archetype is not intended to support other types of genomic analysis, beyond pharmacognetics, such as molecular pathology reporting to support cancer care or rare disease.">
 		>
 	>
 	other_details = <
