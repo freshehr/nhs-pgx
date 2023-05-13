@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"2474c36f43187aa55369c3dcd03cca8f">
+		["MD5-CAM-1.0.1"] = <"db7807cb6b86db8e7b5677c15d8fb373">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -108,12 +108,12 @@ definition
 				items cardinality matches {1..*; unordered} matches {
 					ELEMENT[at0078] occurrences matches {0..1} matches {    -- SNP rsNumber
 						value matches {
-							DV_TEXT matches {*}
+							DV_CODED_TEXT matches {*}
 						}
 					}
 					ELEMENT[at0083] occurrences matches {0..1} matches {    -- Reference allele
 						value matches {
-							DV_TEXT matches {*}
+							DV_CODED_TEXT matches {*}
 						}
 					}
 					ELEMENT[at0082] occurrences matches {0..1} matches {    -- Detected allele
@@ -131,7 +131,7 @@ definition
 	}
 
 ontology
-	terminologies_available = <"HGNC Gene names", ...>
+	terminologies_available = <"HGNC Gene names","dbSNP">
 	term_definitions = <
 		["en"] = <
 			items = <
@@ -211,7 +211,7 @@ or
 http://terminology.hl7.org/NamingSystem/v3-dbSNP">
 					comment = <"For example:
 
-http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |">
+'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |'">
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
@@ -279,6 +279,16 @@ http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |">
 				>
 				["at0096"] = <
 					text = <"Variant detail">
+					description = <"Details of variant findings">
+				>
+			>
+		>
+	>
+	constraint_definitions = <
+		["en"] = <
+			items = <
+				["ac0000"] = <
+					text = <"HGNC">
 					description = <"">
 				>
 			>
