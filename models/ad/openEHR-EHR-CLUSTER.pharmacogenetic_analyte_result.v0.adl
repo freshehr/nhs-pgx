@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"5a534437eda0278d1427e8baa38a03cc">
+		["MD5-CAM-1.0.1"] = <"c6d270ec28145396c254d33fd47a13d2">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -172,6 +172,8 @@ local::at0057 | Poor metaboliser |
 
 or
 
+\"\"
+
 
 
 
@@ -208,7 +210,7 @@ or
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
-					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+					description = <"An associated derived activity score, based on known association with specific genotypes and individual allele activity values, which is required to assess metaboliser status for some phenotypes.">
 				>
 				["at0082"] = <
 					text = <"Detected diplotype">
