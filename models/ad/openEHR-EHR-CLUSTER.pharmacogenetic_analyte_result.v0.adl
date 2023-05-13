@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"c6d270ec28145396c254d33fd47a13d2">
+		["MD5-CAM-1.0.1"] = <"44dffd641daddf96e741b32c7e41cde3">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -230,7 +230,8 @@ or
 				>
 				["at0086"] = <
 					text = <"Allele">
-					description = <"">
+					description = <"The allele descriptor associated with the activity value.">
+					comment = <"For example: *36">
 				>
 				["at0087"] = <
 					text = <"Increased function">
