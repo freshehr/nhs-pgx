@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"1bcd18920941a727548c6829602198d0">
+		["MD5-CAM-1.0.1"] = <"15c9225fb1cac71d6136c55e3cdfd2dd">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -33,6 +33,11 @@ definition
 			ELEMENT[at0003] occurrences matches {0..1} matches {    -- Gene name
 				value matches {
 					DV_TEXT matches {*}
+					DV_CODED_TEXT matches {
+						defining_code matches {
+							[ac0000]
+						}
+					}
 				}
 			}
 			ELEMENT[at0004] occurrences matches {0..1} matches {    -- Genotype
@@ -126,6 +131,7 @@ definition
 	}
 
 ontology
+	terminologies_available = <"HGNC Gene names", ...>
 	term_definitions = <
 		["en"] = <
 			items = <
@@ -135,8 +141,14 @@ ontology
 				>
 				["at0003"] = <
 					text = <"Gene name">
-					description = <"A term which identifies the gene concerned.  Preferably this should be taken from the HGNC nomenclature (HUGO Gene Nomenclature Committee).">
-					comment = <"For example: ">
+					description = <"A term which identifies the gene concerned.  Preferably this should be coded with terms from the HGNC nomenclature (HUGO Gene Nomenclature Committee).">
+					comment = <"For example: 
+http://www.genenames.org::CYP2C9 | CYP2C9 |
+
+See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html
+
+
+">
 				>
 				["at0004"] = <
 					text = <"Genotype">
@@ -239,6 +251,13 @@ ontology
 					text = <"Variant detail">
 					description = <"">
 				>
+			>
+		>
+	>
+	constraint_binding = <
+		["HGNC Gene names"] = <
+			items = <
+				["ac0000"] = <erminology://fhir.hl7.org/CodeSystem/url=http://www.genenames.org>
 			>
 		>
 	>
