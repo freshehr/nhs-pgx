@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"829a195b989fbe56a79404a1a9f728f8">
+		["MD5-CAM-1.0.1"] = <"1bcd18920941a727548c6829602198d0">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -135,7 +135,8 @@ ontology
 				>
 				["at0003"] = <
 					text = <"Gene name">
-					description = <"">
+					description = <"A term which identifies the gene concerned.  Preferably this should be taken from the HGNC nomenclature (HUGO Gene Nomenclature Committee).">
+					comment = <"For example: ">
 				>
 				["at0004"] = <
 					text = <"Genotype">
