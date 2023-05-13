@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"f20223ee970b4c29df993fab79415078">
+		["MD5-CAM-1.0.1"] = <"5a534437eda0278d1427e8baa38a03cc">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -160,8 +160,23 @@ Star allelles: *1/*36">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
-					description = <"The estimated metaboliser status or functional activity level derived from knowledge of the impact of the detected genotype.">
-					comment = <"For example: local information requirements or additional metadata to align with FHIR or equivalents.">
+					description = <"The estimated pharmacological impact of the identified genotype. The internal terms are based on CPIC phenotypes https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/
+
+These terms are bound to SNOMED CT and LOINC equivalents.
+
+The list is left open as other terms may be required. 
+">
+					comment = <"For example: 
+
+local::at0057 | Poor metaboliser |
+
+or
+
+
+
+
+
+">
 				>
 				["at0053"] = <
 					text = <"Normal metaboliser">
