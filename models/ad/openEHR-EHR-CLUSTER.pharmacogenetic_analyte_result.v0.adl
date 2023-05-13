@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"db7807cb6b86db8e7b5677c15d8fb373">
+		["MD5-CAM-1.0.1"] = <"3d2a7665329048d7d0a00f81af1aeb8a">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -108,12 +108,16 @@ definition
 				items cardinality matches {1..*; unordered} matches {
 					ELEMENT[at0078] occurrences matches {0..1} matches {    -- SNP rsNumber
 						value matches {
-							DV_CODED_TEXT matches {*}
+							DV_CODED_TEXT matches {
+								defining_code matches {
+									[ac0480]
+								}
+							}
 						}
 					}
 					ELEMENT[at0083] occurrences matches {0..1} matches {    -- Reference allele
 						value matches {
-							DV_CODED_TEXT matches {*}
+							DV_TEXT matches {*}
 						}
 					}
 					ELEMENT[at0082] occurrences matches {0..1} matches {    -- Detected allele
@@ -291,6 +295,10 @@ http://terminology.hl7.org/NamingSystem/v3-dbSNP">
 					text = <"HGNC">
 					description = <"">
 				>
+				["ac0480"] = <
+					text = <"dbSNP">
+					description = <"">
+				>
 			>
 		>
 	>
@@ -298,6 +306,11 @@ http://terminology.hl7.org/NamingSystem/v3-dbSNP">
 		["HGNC Gene names"] = <
 			items = <
 				["ac0000"] = <erminology://fhir.hl7.org/CodeSystem/url=http://www.genenames.org>
+			>
+		>
+		["dbSNP"] = <
+			items = <
+				["ac0480"] = <terminology:http://terminology.hl7.org/NamingSystem/v3-dbSNP>
 			>
 		>
 	>
