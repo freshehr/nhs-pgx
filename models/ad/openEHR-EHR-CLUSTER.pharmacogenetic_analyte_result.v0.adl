@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"6e95ad60c450b9048cda8e96a833bffe">
+		["MD5-CAM-1.0.1"] = <"2474c36f43187aa55369c3dcd03cca8f">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -106,17 +106,17 @@ definition
 			}
 			CLUSTER[at0075] occurrences matches {0..*} matches {    -- Per-allele tested
 				items cardinality matches {1..*; unordered} matches {
-					ELEMENT[at0078] occurrences matches {0..1} matches {    -- rsNumber
+					ELEMENT[at0078] occurrences matches {0..1} matches {    -- SNP rsNumber
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0083] occurrences matches {0..1} matches {    -- Reference diplotype
+					ELEMENT[at0083] occurrences matches {0..1} matches {    -- Reference allele
 						value matches {
 							DV_TEXT matches {*}
 						}
 					}
-					ELEMENT[at0082] occurrences matches {0..1} matches {    -- Detected diplotype
+					ELEMENT[at0082] occurrences matches {0..1} matches {    -- Detected allele
 						value matches {
 							DV_TEXT matches {*}
 						}
@@ -205,20 +205,27 @@ or
 					description = <"A list of the specific alleles tested by this pharmacogenetic test, as the specific alleles may vary between tests.">
 				>
 				["at0078"] = <
-					text = <"rsNumber">
-					description = <"The rsNumber of the allele tested">
+					text = <"SNP rsNumber">
+					description = <"The rsNumber (rs ID) of the allele tested ,based on the the dbSNP identifier using terminologyiD 
+
+http://terminology.hl7.org/NamingSystem/v3-dbSNP">
+					comment = <"For example:
+
+http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |">
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
 					description = <"An associated derived activity score, based on known association with specific genotypes and individual allele activity values, which is required to assess metaboliser status for some phenotypes.">
 				>
 				["at0082"] = <
-					text = <"Detected diplotype">
-					description = <"">
+					text = <"Detected allele">
+					description = <"A text descriptor of the detected content of the tested allele.">
+					comment = <"For example: 'A/G'">
 				>
 				["at0083"] = <
-					text = <"Reference diplotype">
-					description = <"">
+					text = <"Reference allele">
+					description = <"A text descriptor of the expected reference content of the tested allele">
+					comment = <"For example: 'A/A'">
 				>
 				["at0084"] = <
 					text = <"Individual activity value">
