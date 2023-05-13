@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"44dffd641daddf96e741b32c7e41cde3">
+		["MD5-CAM-1.0.1"] = <"30897aaaee70d750120b3f51675a47a7">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -202,7 +202,7 @@ or
 				>
 				["at0075"] = <
 					text = <"Per-allele tested">
-					description = <"">
+					description = <"A listo f the specifc alleles tested">
 				>
 				["at0078"] = <
 					text = <"rsNumber">
@@ -222,11 +222,12 @@ or
 				>
 				["at0084"] = <
 					text = <"Individual activity value">
-					description = <"">
+					description = <"A list of enzyme activity values each associated with a specific allele , which are used to derive the Overall activity score.">
 				>
 				["at0085"] = <
 					text = <"Activity value">
 					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+					comment = <"For example: 0.5">
 				>
 				["at0086"] = <
 					text = <"Allele">
