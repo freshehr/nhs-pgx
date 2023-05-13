@@ -23,7 +23,7 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"15c9225fb1cac71d6136c55e3cdfd2dd">
+		["MD5-CAM-1.0.1"] = <"f20223ee970b4c29df993fab79415078">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 	>
 
@@ -152,7 +152,11 @@ See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html
 				>
 				["at0004"] = <
 					text = <"Genotype">
-					description = <"">
+					description = <"Text defining the genotype, normally as string of characters, commonly as gene change descriptors or star allele diplotypes.">
+					comment = <"For example:
+
+Gene changes: g.94938683A>G 
+Star allelles: *1/*36">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
