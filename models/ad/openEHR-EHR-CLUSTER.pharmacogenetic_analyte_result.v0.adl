@@ -35,8 +35,9 @@ A further issue is that each individual result may only cover a partial set of a
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"22b72861bf76ca9fbb33daec2e18ac53">
+		["MD5-CAM-1.0.1"] = <"0f76ed42c922419f1cbaa4ed0598b83f">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
 
 definition
@@ -223,8 +224,7 @@ or
 				["at0078"] = <
 					text = <"SNP rsNumber">
 					description = <"The rsNumber (rs ID) of the allele tested ,based on the the dbSNP identifier using terminologyiD 
-
-http://terminology.hl7.org/NamingSystem/v3-dbSNP">
+'http://terminology.hl7.org/NamingSystem/v3-dbSNP'">
 					comment = <"For example:
 
 'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |'">
