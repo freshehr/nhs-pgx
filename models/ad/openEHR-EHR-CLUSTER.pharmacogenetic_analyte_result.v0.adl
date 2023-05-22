@@ -29,8 +29,7 @@ Although some laboratory reports incorporate those therapeutic recommendations, 
 
 A further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done.  Discussion is ongoing at to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record, probably as an Evaluation archetype, and updated as new individual results are obtained.
 
-The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC(http://cpicpgx.org/) guidance on reporting and terminology bindings.
-">
+The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC(http://cpicpgx.org/) guidance on reporting and terminology bindings.">
 			misuse = <"This archetype is not intended to support other types of genomic analysis / beyond pharmacogenetics, such as molecular pathology reporting.">
 		>
 	>
@@ -41,12 +40,11 @@ The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementat
 
 Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.
 
-Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf. Accessed 22 May 2023.
-">
+Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf. Accessed 22 May 2023.">
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"3fd2935eade8ea27e058d50608411708">
+		["MD5-CAM-1.0.1"] = <"b56c7286378f0190d5507c506635c5fb">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
@@ -193,7 +191,7 @@ See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html
 					text = <"Phenotype">
 					description = <"The estimated pharmacological impact of the identified genotype. The internal terms are based on CPIC phenotype recommendations see https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/ . 
 These terms are bound to SNOMED CT and LOINC equivalents.
-The list is left open as other terms may be required. ">
+The list is left open as other terms may be required.">
 					comment = <"For example: 
 'local::at0057 | Poor metaboliser |'
 
@@ -294,11 +292,11 @@ The list is left open as other terms may be required. ">
 				>
 				["at0095"] = <
 					text = <"Uncertain risk of aminoglycoside-induced hearing loss">
-					description = <"Uncertain risk of aminoglycoside-induced hearing loss">
+					description = <"Uncertain risk of aminoglycoside-induced hearing loss.">
 				>
 				["at0096"] = <
 					text = <"Variant detail">
-					description = <"Details of variant findings">
+					description = <"Details of variant findings.">
 				>
 			>
 		>
