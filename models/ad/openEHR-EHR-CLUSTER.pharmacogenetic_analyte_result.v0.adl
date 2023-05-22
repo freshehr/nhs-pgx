@@ -35,7 +35,7 @@ A further issue is that each individual result may only cover a partial set of a
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"aae6675da82be1b0e33899d3b0b581e1">
+		["MD5-CAM-1.0.1"] = <"7c2b476c8fb49a064d7b05a116f2dcf3">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
@@ -148,7 +148,7 @@ definition
 	}
 
 ontology
-	terminologies_available = <"HGNC Gene names","dbSNP">
+	terminologies_available = <"SNOMED-CT","HGNC Gene names","dbSNP">
 	term_definitions = <
 		["en"] = <
 			items = <
@@ -311,6 +311,23 @@ local::at0057 | Poor metaboliser |
 					text = <"dbSNP">
 					description = <"">
 				>
+			>
+		>
+	>
+	term_binding = <
+		["SNOMED-CT"] = <
+			items = <
+				["at0053"] = <[SNOMED-CT::3351000181105]>
+				["at0054"] = <[SNOMED-CT::3341000181107]>
+				["at0055"] = <[SNOMED-CT::3331000181100]>
+				["at0056"] = <[SNOMED-CT::3361000181108]>
+				["at0057"] = <[SNOMED-CT::3371000181103]>
+				["at0087"] = <[SNOMED-CT::3381000181101]>
+				["at0088"] = <[SNOMED-CT::3401000181101]>
+				["at0089"] = <[SNOMED-CT::3391000181104]>
+				["at0090"] = <[SNOMED-CT::3451000181100]>
+				["at0091"] = <[SNOMED-CT::260385009]>
+				["at0092"] = <[SNOMED-CT::10828004]>
 			>
 		>
 	>
