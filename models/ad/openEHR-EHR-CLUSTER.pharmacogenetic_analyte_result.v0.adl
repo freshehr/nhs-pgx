@@ -20,8 +20,8 @@ description
 		["en"] = <
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the details of the result of pharmacogenetic testing against a single gene, including the detected genotype, pharmacognetic phenotype, activity score to support prescribing decision support.">
-			keywords = <"pharmacogenetics, laboratory, enzyme, medication", ...>
-			use = <"The key use of this archetype is to record the results of pharmacogenetic testing to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results.
+			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, recommendation, genomics", ...>
+			use = <"The key use of this archetype is to record the results of pharmacogenetic testing to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results. It would commonly be carried inside the OBSERVATION.laboratory_test_result archetype, replacing , or perhaps alongside the CLUSTER.laboratory_analyte_result archetype, depending on exact laboratory reporting practice.
 
 Typically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn. 
 
@@ -29,6 +29,7 @@ Although some laboratory reports incorporate those therapeutic recommendations, 
 
 A further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done.  Discussion is ongoing at to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record, probably as an Evaluation archetype, and updated as new individual results are obtained.
 
+The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC guidance on reporting and terminology use
 ">
 			misuse = <"This archetype is not intended to support other types of genomic analysis / beyond pharmacogenetics, such as molecular pathology reporting.">
 		>
