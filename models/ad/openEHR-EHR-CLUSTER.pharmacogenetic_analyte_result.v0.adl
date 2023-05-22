@@ -1,4 +1,4 @@
-archetype (adl_version=1.4; uid=fba238d7-89f5-4d5b-b291-212ed0a00976)
+archetype (adl_version=1.4; uid=f4b4e33d-068c-4ab9-ac1d-2b22be15c647)
 	openEHR-EHR-CLUSTER.pharmacogenetic_analyte_result.v0
 
 concept
@@ -21,6 +21,7 @@ description
 			language = <[ISO_639-1::en]>
 			purpose = <"To record the details of the result of pharmacogenetic testing against a single gene, including the detected genotype, pharmacognetic phenotype, activity score to support prescribing decision support.">
 			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, recommendation, genomics", ...>
+			copyright = <"© Apperta Foundation">
 			use = <"The key use of this archetype is to record the results of pharmacogenetic testing to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results. It would commonly be carried inside the OBSERVATION.laboratory_test_result archetype, replacing , or perhaps alongside the CLUSTER.laboratory_analyte_result archetype, depending on exact laboratory reporting practice.
 
 Typically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn. 
@@ -34,20 +35,21 @@ The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementat
 		>
 	>
 	other_details = <
-		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
-		["custodian_organisation"] = <"Apperta Foundation">
+		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
+		["custodian_organisation"] = <"Apperta UK">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
 Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.
 
 Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf. Accessed 22 May 2023.">
-		["original_namespace"] = <"org.openehr">
-		["original_publisher"] = <"openEHR Foundation">
-		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"b56c7286378f0190d5507c506635c5fb">
-		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
-		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
+		["original_namespace"] = <"uk.org.clinicalmodels">
+		["original_publisher"] = <"Apperta UK">
+		["custodian_namespace"] = <"uk.org.clinicalmodels">
+		["MD5-CAM-1.0.1"] = <"519D2711315EA1DC92B375259FA1F934">
+		["build_uid"] = <"1448de4c-c859-41a8-babf-c979a55a8741">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
+		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
