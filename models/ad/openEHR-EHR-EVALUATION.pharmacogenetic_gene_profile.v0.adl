@@ -18,15 +18,19 @@ description
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
-			purpose = <"To record details of pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
-			keywords = <"pharmacogenetics, pharmacogenomics, decision support, contraindication, precaution", ...>
+			purpose = <"To record details of pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.
+
+As individual pharmacogenetic tests may provide only incomplete allele testing, this archetype is intended to act as an overall cumulative representation of tall individual tests, from which therapeutic recommendations should be derived.">
+			keywords = <"pharmacogenetics, pharmacogenomics, decision support, contraindication, precaution, pgx.", ...>
 			copyright = <"© Apperta Foundation">
 			use = <"There is crossover in purpose with the Precaution archetype https://ckm.openehr.org/ckm/archetypes/1013.1.2593, but this is designed to record many different therapeutic precautions, and to report only adverse effects e.g poor efficacy or toxicity, whereas this archetype is intended to capture both positive and negative effects and normal metaboliser status. 
 
 In that respect this is perhaps closer to a a diagnosis then a risk factor or precaution.
 
-There is an argument that Precaution might be used to flag the presence of significant phenotypes, perhaps as a general statement such as 'Significant known metaboliser issues'  which reference the specific Phenotypic records.">
-			misuse = <"Not to be used to record genomic phenotypes which are unrelated to pharmacogenetics.">
+There is an argument that Precaution might be used to flag the presence of significant phenotypes, perhaps as a general statement such as 'Significant known metaboliser issues'  which reference the specific Phenotypic records.
+
+The main content is intended to be carried in a slotted CLUSTER Pharmacogenetics analyte result archetype=, but in this context to record the cumulative results and not that of a single test.">
+			misuse = <"Not to be used to record genomic phenotypes which are unrelated to pharmacogenetics, such as molecular genomics reports to support cancer care.">
 		>
 	>
 	other_details = <
@@ -34,11 +38,13 @@ There is an argument that Precaution might be used to flag the presence of signi
 		["custodian_organisation"] = <"Apperta UK">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
-Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.">
+Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.
+
+Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf. Accessed 22 May 2023.">
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"c8286ac431fe80c05767635c2cbbb229">
+		["MD5-CAM-1.0.1"] = <"3d7d71292b2553d02c90db5c9acea8b8">
 		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -85,7 +91,9 @@ ontology
 			items = <
 				["at0000"] = <
 					text = <"Pharmacogenetic gene profile">
-					description = <"Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
+					description = <"Details of cumulative pharmacogenetic phenotype findings relating to a single gene, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.
+
+As individual pharmacogenetic tests may provide only incomplete allele testing, this archetype is intended to act as an overall cumulative representation of tall individual tests, from which therapeutic recommendations should be derived.">
 				>
 				["at0001"] = <
 					text = <"Item tree">
