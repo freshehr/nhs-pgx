@@ -29,7 +29,7 @@ Although some laboratory reports incorporate those therapeutic recommendations, 
 
 A further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done.  Discussion is ongoing at to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record, probably as an Evaluation archetype, and updated as new individual results are obtained.
 
-The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC guidance on reporting and terminology use
+The design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC(http://cpicpgx.org/) guidance on reporting and terminology bindings.
 ">
 			misuse = <"This archetype is not intended to support other types of genomic analysis / beyond pharmacogenetics, such as molecular pathology reporting.">
 		>
@@ -46,7 +46,7 @@ Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"c188656cd4a5ab52e055082e604dd5da">
+		["MD5-CAM-1.0.1"] = <"99f0b619bd3319bda8ae4162c7f8d5ea">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
@@ -170,7 +170,9 @@ ontology
 				>
 				["at0003"] = <
 					text = <"Gene name">
-					description = <"A term which identifies the gene concerned.  Preferably this should be coded with terms from the HGNC nomenclature (HUGO Gene Nomenclature Committee).">
+					description = <"A term which identifies the gene concerned.  Preferably this should be coded with terms from the HGNC nomenclature (HUGO Gene Nomenclature Committee).
+Note that CPIC currently recommends the use of LOINC-based  \"Phenotypic interpretation\" terms and not the Genes names e.g. \"TPMT Gene Product 
+Metabolic Activity Interpretation\".">
 					comment = <"For example: 
 http://www.genenames.org::CYP2C9 | CYP2C9 |
 
