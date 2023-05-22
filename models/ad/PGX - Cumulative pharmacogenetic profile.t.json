@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "0.1.0",
+      "sem_ver" : "0.2.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "63cbf30c31aa424a4a12c3b30b0e9013",
+      "MD5-CAM-1.0.1" : "afd181b8bb8a2da9a58a91e8662de0ae",
       "PARENT:MD5-CAM-1.0.1" : "6fa1e45ade159701d43b327756f9dc9b"
     },
     "details" : {
@@ -87,7 +87,7 @@
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1",
           "text" : "Cumulative pharmacogenetic profile",
-          "description" : "Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications."
+          "description" : "Details of a cumulative pharmacogenetic phenotype findings relating to a single gene, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications."
         }
       }
     },
