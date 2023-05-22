@@ -38,14 +38,14 @@ Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics C
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"6fa1e45ade159701d43b327756f9dc9b">
+		["MD5-CAM-1.0.1"] = <"c8286ac431fe80c05767635c2cbbb229">
 		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	EVALUATION[at0000] matches {    -- pharmacogenetic_gene_profile
+	EVALUATION[at0000] matches {    -- Pharmacogenetic gene profile
 		data matches {
 			ITEM_TREE[at0001] matches {    -- Item tree
 				items cardinality matches {0..*; unordered} matches {
@@ -84,7 +84,7 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"pharmacogenetic_gene_profile">
+					text = <"Pharmacogenetic gene profile">
 					description = <"Details of Pharmacogenetic phenotype findings relating to a single genotype, in particular to record metaboliser status / functional activity against an enzyme known to impact the effectiveness/ toxicity of one or more medications.">
 				>
 				["at0001"] = <
