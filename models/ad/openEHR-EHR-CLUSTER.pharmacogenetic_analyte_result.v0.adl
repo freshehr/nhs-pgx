@@ -46,7 +46,7 @@ Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"uk.org.apperta">
-		["MD5-CAM-1.0.1"] = <"99f0b619bd3319bda8ae4162c7f8d5ea">
+		["MD5-CAM-1.0.1"] = <"d7776ce80412252e30f6b33f08a0b3c9">
 		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
@@ -152,7 +152,7 @@ definition
 					}
 					allow_archetype CLUSTER[at0096] occurrences matches {0..*} matches {    -- Variant detail
 						include
-							archetype_id/value matches {/.*/}
+							archetype_id/value matches {/.*|openEHR-EHR-CLUSTER\.simple_variant\.v0/}
 					}
 				}
 			}
@@ -191,7 +191,7 @@ Star allelles: *1/*36">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
-					description = <"The estimated pharmacological impact of the identified genotype. The internal terms are based on CPIC phenotypes https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/
+					description = <"The estimated pharmacological impact of the identified genotype. The internal terms are based on CPIC phenotype recommendations see https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/
 
 These terms are bound to SNOMED CT and LOINC equivalents.
 
@@ -237,11 +237,11 @@ local::at0057 | Poor metaboliser |
 				>
 				["at0078"] = <
 					text = <"SNP rsNumber">
-					description = <"The rsNumber (rs ID) of the allele tested ,based on the the dbSNP identifier using terminologyiD 
+					description = <"The rsNumber (rs ID) of the allele tested ,based on the the dbSNP identifier using terminology ID 
 'http://terminology.hl7.org/NamingSystem/v3-dbSNP'">
 					comment = <"For example:
 
-'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | s3918290 |'">
+'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | rs3918290 |'">
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
@@ -254,7 +254,7 @@ local::at0057 | Poor metaboliser |
 				>
 				["at0083"] = <
 					text = <"Reference allele">
-					description = <"A text descriptor of the expected reference content of the tested allele">
+					description = <"A text descriptor of the expected reference content of the tested allele.">
 					comment = <"For example: 'A/A'">
 				>
 				["at0084"] = <
