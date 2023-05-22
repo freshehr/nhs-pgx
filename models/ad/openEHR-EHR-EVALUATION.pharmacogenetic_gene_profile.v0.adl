@@ -1,4 +1,4 @@
-archetype (adl_version=1.4; uid=b3d346ca-ce8e-440e-9166-fd23f420e404)
+archetype (adl_version=1.4; uid=97aeebde-01b4-4282-b489-7a597457efe7)
 	openEHR-EHR-EVALUATION.pharmacogenetic_gene_profile.v0
 
 concept
@@ -44,8 +44,8 @@ Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Stand
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"3d7d71292b2553d02c90db5c9acea8b8">
-		["build_uid"] = <"0f8c80a1-60dc-4559-9861-7a9c01deff0f">
+		["MD5-CAM-1.0.1"] = <"95CD3DBC77EDD075406BFDAE4C631DD8">
+		["build_uid"] = <"6fb24d75-6464-4dee-bc32-16e76b85e62d">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
 	>
