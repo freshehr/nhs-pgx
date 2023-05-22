@@ -25,7 +25,7 @@
       "sem_ver" : "0.2.0",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "3d7d71292b2553d02c90db5c9acea8b8",
-      "MD5-CAM-1.0.1" : "c512aeba8141ae4b442346eab0dfe7d2"
+      "MD5-CAM-1.0.1" : "249be9ae3b790790e49e2dcec905f4db"
     },
     "details" : {
       "en" : {
@@ -113,9 +113,25 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "3fd2935eade8ea27e058d50608411708"
+        "PARENT:MD5-CAM-1.0.1" : "b56c7286378f0190d5507c506635c5fb"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record the details of the result of pharmacogenetic testing against a single gene, including the detected genotype, pharmacognetic phenotype, activity score to support prescribing decision support.",
+          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, recommendation, genomics" ],
+          "use" : "The key use of this archetype is to record the results of pharmacogenetic testing to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results. It would commonly be carried inside the OBSERVATION.laboratory_test_result archetype, replacing , or perhaps alongside the CLUSTER.laboratory_analyte_result archetype, depending on exact laboratory reporting practice.\n\nTypically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn. \n\nAlthough some laboratory reports incorporate those therapeutic recommendations, these are explicitly intended to be carried in separate Genomic Therapeutic implication archetype. The principal reason is that those implications will change over time as new research emerges.\n\nA further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done.  Discussion is ongoing at to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record, probably as an Evaluation archetype, and updated as new individual results are obtained.\n\nThe design was heavily influenced by the HL7 FHIR Genomics Reporting Implementation Guide and CPIC(http://cpicpgx.org/) guidance on reporting and terminology bindings.",
+          "misuse" : "This archetype is not intended to support other types of genomic analysis / beyond pharmacogenetics, such as molecular pathology reporting.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_analyte_result.v0",
     "differential" : true,
