@@ -32,15 +32,15 @@ A further issue is that each individual result may only cover a partial set of a
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"openEHR Foundation">
-		["original_namespace"] = <"org.openehr">
-		["original_publisher"] = <"openEHR Foundation">
-		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"967d597644844dfb901e4e2761a57add">
-		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
-		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["references"] = <"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR v4.0.1 \"HL7.FHIR.UV.GENOMICS-REPORTING\\Genomics Background - FHIR V4.0.1\". Build.Fhir.Org, 2023, http://build.fhir.org/ig/HL7/genomics-reporting/background.html. Accessed 7 Mar 2023.
 
 Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics Clinical Decision Support Service Based On FHIR And CDS Hooks\". Methods Of Information In Medicine, vol 57, no. S 02, 2018, pp. e115-e123. Georg Thieme Verlag KG, doi:10.1055/s-0038-1676466. Accessed 7 Mar 2023.">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR Foundation">
+		["custodian_namespace"] = <"org.openehr">
+		["MD5-CAM-1.0.1"] = <"c188656cd4a5ab52e055082e604dd5da">
+		["build_uid"] = <"5aa903c8-0ebd-3a7c-af72-ec30a5ebd0c1">
+		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 	>
 
 definition
@@ -338,14 +338,14 @@ local::at0057 | Poor metaboliser |
 				["at0053"] = <[LOINC::LA25391-6]>
 				["at0054"] = <[LOINC::LA25390-8]>
 				["at0055"] = <[LOINC::LA10315-2]>
-				["at0056"] = <[SNOMED-CT::3361000181108]>
-				["at0057"] = <[SNOMED-CT::3371000181103]>
-				["at0087"] = <[SNOMED-CT::3381000181101]>
-				["at0088"] = <[SNOMED-CT::3401000181101]>
-				["at0089"] = <[SNOMED-CT::3391000181104]>
-				["at0090"] = <[SNOMED-CT::3451000181100]>
-				["at0091"] = <[SNOMED-CT::260385009]>
-				["at0092"] = <[SNOMED-CT::10828004]>
+				["at0056"] = <[LOINC::LA10317-8]>
+				["at0057"] = <[LOINC::LA9657-3]>
+				["at0087"] = <[LOINC::LA25392-4]>
+				["at0088"] = <[LOINC::LA25395-7]>
+				["at0089"] = <[LOINC::LA25393-2]>
+				["at0090"] = <[LOINC::LA25394-0]>
+				["at0091"] = <[LOINC::LA6576-8]>
+				["at0092"] = <[LOINC::LA6577-6]>
 			>
 		>
 	>
