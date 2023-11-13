@@ -46,7 +46,7 @@ Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Stand
 		["original_namespace"] = <"uk.org.clinicalmodels">
 		["original_publisher"] = <"Apperta UK">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"d9e72eb6ae66de318374ae6d73fe4d59">
+		["MD5-CAM-1.0.1"] = <"730f50433ed71ae139488109d541f20d">
 		["build_uid"] = <"1448de4c-c859-41a8-babf-c979a55a8741">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -170,37 +170,33 @@ ontology
 				>
 				["at0003"] = <
 					text = <"Gene name">
-					description = <"A term which identifies the gene concerned.  Preferably this should be coded with terms from the HGNC nomenclature (HUGO Gene Nomenclature Committee).
-Note that CPIC currently recommends the use of LOINC-based  \"Phenotypic interpretation\" terms and not the Genes names e.g. \"TPMT Gene Product 
-Metabolic Activity Interpretation\".">
-					comment = <"For example: 
-http://www.genenames.org::CYP2C9 | CYP2C9 |
+					description = <"A term which identifies the gene concerned.">
+					comment = <"Preferably this should be coded with terms from the HGNC nomenclature (HUGO Gene Nomenclature Committee).
 
-See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html
+Note that CPIC currently recommends the use of LOINC-based  \"Phenotypic interpretation\" terms and not the Genes names, e.g. \"TPMT Gene Product 
+Metabolic Activity Interpretation\".
 
+For example:
+'http://www.genenames.org::CYP2C9 | CYP2C9 |'
 
-">
+See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html">
 				>
 				["at0004"] = <
 					text = <"Diplotype">
 					description = <"A textual representation of the diplotype, normally as string of characters, either as as gene change descriptors or star allele diplotypes.">
-					comment = <"For example:
-
+					comment = <"For example: 
 'g.94938683A>G' (Gene changes)
 '*1/*36' (Star allele diplotype)">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
-					description = <"The estimated pharmacological impact of the identified genotype. The internal terms are based on CPIC phenotype recommendations see https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/ . 
-These terms are bound to SNOMED CT and LOINC equivalents.
-The list is left open as other terms may be required.">
-					comment = <"For example: 
-'local::at0057 | Poor metaboliser |'
+					description = <"The estimated pharmacological impact of the identified genotype.">
+					comment = <"The internal terms are based on CPIC phenotype recommendations - see https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/ . 
 
+These terms are bound to SNOMED CT and LOINC equivalents. The list is left open as other terms may be required.
 
-
-
-">
+For example:
+'local::at0057 | Poor metaboliser |'">
 				>
 				["at0053"] = <
 					text = <"Normal metaboliser">
@@ -228,7 +224,7 @@ The list is left open as other terms may be required.">
 				>
 				["at0078"] = <
 					text = <"SNP rsNumber">
-					description = <"The rsNumber (rs ID) of the allele tested ,based on the the dbSNP identifier using terminology ID 
+					description = <"The rsNumber (rs ID) of the allele tested, based on the the dbSNP identifier using terminology ID 
 'http://terminology.hl7.org/NamingSystem/v3-dbSNP'.">
 					comment = <"For example: 'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | rs3918290 |'">
 				>
@@ -248,17 +244,17 @@ The list is left open as other terms may be required.">
 				>
 				["at0084"] = <
 					text = <"Individual activity value">
-					description = <"A list of enzyme activity values each associated with a specific allele , which are used to derive the Overall activity score.">
+					description = <"A list of enzyme activity values each associated with a specific allele, which are used to derive the Overall activity score.">
 				>
 				["at0085"] = <
 					text = <"Activity value">
 					description = <"An associated derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
-					comment = <"For example: 0.5">
+					comment = <"For example: '0.5'">
 				>
 				["at0086"] = <
 					text = <"Allele">
 					description = <"The allele descriptor associated with the activity value.">
-					comment = <"For example: *36">
+					comment = <"For example: '*36'">
 				>
 				["at0087"] = <
 					text = <"Increased function">
