@@ -24,8 +24,8 @@
       "custodian_namespace" : "",
       "sem_ver" : "0.2.0",
       "build_uid" : "",
-      "PARENT:MD5-CAM-1.0.1" : "95CD3DBC77EDD075406BFDAE4C631DD8",
-      "MD5-CAM-1.0.1" : "964a33cd0cda49d7210d0ae5047feb63"
+      "PARENT:MD5-CAM-1.0.1" : "26e2e4b4bb416ff16e1845bdb622039f",
+      "MD5-CAM-1.0.1" : "3522b1f4ae7b49b7ec4d8af517578cc3"
     },
     "details" : {
       "en" : {
@@ -113,7 +113,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "1E7484D153AC6B29FD09548D70307AE2"
+        "PARENT:MD5-CAM-1.0.1" : "3A006A158FDD5B208A9CBCE5E1BF0280"
       },
       "details" : {
         "en" : {
