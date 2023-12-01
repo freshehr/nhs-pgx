@@ -43,10 +43,10 @@ Dolin, R., Boxwala, A. and Shalaby, J. Dolin, R.H. et al. \"A Pharmacogenomics C
 
 Cpicpgx.Org, 2023, http://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf. Accessed 22 May 2023.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
-		["original_namespace"] = <"uk.org.clinicalmodels">
-		["original_publisher"] = <"Apperta UK">
+		["original_namespace"] = <"org.openehr">
+		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"9c016dceaa17743983af3fe9824ea2ef">
+		["MD5-CAM-1.0.1"] = <"2ebe02150566456b069b7047d88931fa">
 		["build_uid"] = <"1448de4c-c859-41a8-babf-c979a55a8741">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -169,15 +169,14 @@ For example:
 
 See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html
 
-Note that CPIC currently recommends the use of LOINC-based  \"Phenotypic interpretation\" terms and not the Gene names, e.g. \"TPMT Gene Product Metabolic Activity Interpretation\".
-">
+Note that CPIC currently recommends the use of LOINC-based  \"Phenotypic interpretation\" terms and not the Gene names, e.g. \"TPMT Gene Product Metabolic Activity Interpretation\".">
 				>
 				["at0004"] = <
 					text = <"Diplotype">
 					description = <"A textual representation of the diplotype, normally as string of characters, either as as gene change descriptors or star allele diplotypes.">
 					comment = <"For example: 
 'g.94938683A>G' (Gene changes)
-'*1/*36' (Star allele diplotype)">
+'*1/*36' (Star allele diplotype).">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
@@ -217,7 +216,7 @@ These terms are bound to SNOMED CT and LOINC equivalents. The list is left open 
 					text = <"SNP rsNumber">
 					description = <"The rsNumber (rs ID) of the allele tested, based on the the dbSNP identifier using terminology ID 
 'http://terminology.hl7.org/NamingSystem/v3-dbSNP'.">
-					comment = <"For example: 'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | rs3918290 |'">
+					comment = <"For example: 'http://terminology.hl7.org/NamingSystem/v3-dbSNP::rs3918290 | rs3918290 |'.">
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
