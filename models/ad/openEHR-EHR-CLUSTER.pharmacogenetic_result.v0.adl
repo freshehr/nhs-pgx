@@ -47,7 +47,13 @@ Pharmacogenetic reporting is generally recognised to be more clinically focused 
 
 Dolin RH, Boxwala A, Shalaby J. A Pharmacogenomics Clinical Decision Support Service Based on FHIR and CDS Hooks. Methods Inf Med. 2018 Dec;57(S 02):e115-e123. doi: 10.1055/s-0038-1676466. Epub 2019 Jan 3. PubMed PMID: 30605914.
 
-Freimuth RR. CPIC Term Standardization: LOINC Codes. [Internet]. CPIC; 2015 December. Available from: https://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf.">
+Freimuth RR. CPIC Term Standardization: LOINC Codes. [Internet]. CPIC; 2015 December. Available from: https://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf.
+
+McDermott JH, Wright S, Sharma V, Newman WG, Payne K, Wilson P. Characterizing pharmacogenetic programs using the consolidated framework for implementation research: A structured scoping review. Front Med (Lausanne). 2022;9:945352. doi: 10.3389/fmed.2022.945352. eCollection 2022. PubMed PMID: 36059837; PubMed Central PMCID: PMC9433561.
+
+Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data standards in the implementation of pharmacogenomics systems: a scoping review. Pharmacogenomics. 2020 Nov;21(16):1191-1202. doi: 10.2217/pgs-2020-0066. Epub 2020 Oct 30. Review. PubMed PMID: 33124487.
+
+Global Alliance for Genomics and Health. Variation Representation (VRS). [Internet]. Global Alliance for Genomics and Health; 2024. Available from: https://www.ga4gh.org/product/variation-representation/.">
 		["current_contact"] = <"Ian McNicoll (ian@freshehr.com>">
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
