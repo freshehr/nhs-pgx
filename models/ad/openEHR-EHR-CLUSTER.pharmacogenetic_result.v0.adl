@@ -37,7 +37,7 @@ The design was heavily influenced by CPIC (http://cpicpgx.org/) guidance on repo
 Pharmacogenetic laboratory reporting and messaging is highly variable, but we have taken account of emerging work in this field from the HL7 FHIR Genomics Reporting Implementation Guide.
 
 Pharmacogenetic reporting is generally recognised to be more clinically focused than other areas, such as cancer genomics, which are covered by the openEHR Genomics project archetypes. Through discussions with the primary authors of these archetypes, we have attempted to ensure maximal alignment and identified the appropriate use in the pharmacogenetic context.">
-			misuse = <"Not to be used for recording information about genomic variants beyond the scope of interactions between an identified gene and a medication.">
+			misuse = <"Not to be used for recording information about genomic variants beyond the scope of interactions between an identified gene and a medication. Use specific genomics archetypes for purposes other than pharmacogenetics.">
 		>
 	>
 	other_details = <
@@ -58,7 +58,7 @@ Global Alliance for Genomics and Health. Variation Representation (VRS). [Intern
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"8fc0ff9bef749f75ef8a5ea823a71e67">
+		["MD5-CAM-1.0.1"] = <"84d25babd023ba0e4742ee3bd8f102f1">
 		["build_uid"] = <"453cafe2-bf46-43d1-b980-6bdd688ed7ab">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -136,9 +136,17 @@ definition
 					}
 				}
 			}
-			allow_archetype CLUSTER[at0096] occurrences matches {0..*} matches {    -- Variant detail
+			allow_archetype CLUSTER[at0096] occurrences matches {0..1} matches {    -- Variant detail
 				include
 					archetype_id/value matches {/openEHR-EHR-CLUSTER\.genomic_variant_result\.v1/}
+			}
+			CLUSTER[at0097] occurrences matches {0..1} matches {    -- Per-allele tested
+				items cardinality matches {1..*; unordered} matches {
+					allow_archetype CLUSTER[at0102] occurrences matches {0..*} matches {    -- Allele details
+						include
+							archetype_id/value matches {/.*/}
+					}
+				}
 			}
 		}
 	}
@@ -157,11 +165,9 @@ ontology
 					description = <"The official gene symbol approved by the HGNC, which is a short abbreviated form of the gene name.">
 					comment = <"Coding with an external terminology is preferred, where possible.
 
-Preferably this should be coded with terms from the HGNC (HUGO Gene Nomenclature Committee) nomenclature.
+Preferably this should be coded with terms from the HGNC (HUGO Gene Nomenclature Committee) nomenclature, using 'http://www.genenames.org' as the terminology identifier.
 
-For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.
-
-See https://terminology.hl7.org/CodeSystem-v3-hgnc.json.html .">
+For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 				>
 				["at0004"] = <
 					text = <"Diplotype">
@@ -253,6 +259,15 @@ It is possible to add other coded text values when they are required.">
 				["at0096"] = <
 					text = <"Variant detail">
 					description = <"Details of variant findings.">
+					comment = <"Use Genomic ">
+				>
+				["at0097"] = <
+					text = <"Per-allele tested">
+					description = <"A list of the specific alleles tested by this pharmacogenetic test, as the specific alleles may vary between tests.">
+				>
+				["at0102"] = <
+					text = <"Allele details">
+					description = <"">
 				>
 			>
 		>
