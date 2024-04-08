@@ -25,7 +25,7 @@
       "sem_ver" : "1.0.0-alpha.1",
       "build_uid" : "",
       "PARENT:MD5-CAM-1.0.1" : "5770759C24BACD3D3F49506A5F774BC2",
-      "MD5-CAM-1.0.1" : "614202261586fa145762596067fee3c2"
+      "MD5-CAM-1.0.1" : "35f042c1d6fd754cbeba41ac7ac5abc2"
     },
     "details" : {
       "en" : {
@@ -166,7 +166,14 @@
       "@type" : "ARCHETYPE_TERMINOLOGY",
       "conceptCode" : "at0000",
       "termDefinitions" : {
-        "en" : { }
+        "en" : {
+          "at0000.1" : {
+            "@type" : "ARCHETYPE_TERM",
+            "code" : "at0000.1",
+            "text" : "Cumulative pharmacogenetic result",
+            "description" : "Findings on pharmacogenetic testing for a single gene."
+          }
+        }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -385,7 +392,8 @@
         }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "CLUSTER",
-          "nodeId" : "at0008",
+          "occurrences" : "0..0",
+          "nodeId" : "at0008.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
             "rmAttributeName" : "items",
