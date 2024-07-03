@@ -21,7 +21,7 @@ description
         ["original_namespace"] = <"">
         ["original_publisher"] = <"">
         ["custodian_namespace"] = <"">
-        ["MD5-CAM-1.0.1"] = <"0ab2ea7a3d842295bc61ba7b127b6388">
+        ["MD5-CAM-1.0.1"] = <"8178fb66ba1fae4020069f66d251bb6d">
         ["PARENT:MD5-CAM-1.0.1"] = <"FCB72DE957EA4A694775C316C704BDA1">
     >
     details = <
@@ -55,20 +55,98 @@ specialize
     openEHR-EHR-EVALUATION.therapeutic_implication.v1
 
 definition
-    EVALUATION[id1.1]     -- Genomic therapeutic implication
+    EVALUATION[id1.1] matches {    -- PGX implication
+        data matches {
+            ITEM_TREE[id2] matches {
+                items matches {
+                    ELEMENT[id22.1]     -- Phenotypic implication
+                    ELEMENT[id26.1]     -- Rationale
+                    ELEMENT[id28.1] occurrences matches {0}     -- Rationale link
+                    ELEMENT[id29.1] occurrences matches {0}     -- Intervention guidance
+                    ELEMENT[id9.1] occurrences matches {0}     -- Comment
+                }
+            }
+        }
+        protocol matches {
+            ITEM_TREE[id7] matches {
+                items matches {
+                    ELEMENT[id25.1] occurrences matches {0}     -- Knowledge link
+                    ELEMENT[id5.1] occurrences matches {0}     -- Last updated
+                }
+            }
+        }
+    }
 
 terminology
     term_definitions = <
         ["en"] = <
             ["id1.1"] = <
-                text = <"Genomic therapeutic implication">
+                text = <"PGX implication">
                 description = <"A clinical intervention (including, but not limited to, use of a treatment or performance of a test or procedure) that should not be carried out due to the likelihood, or possibility, of harm being caused to an individual.">
+            >
+            ["id22.1"] = <
+                text = <"Phenotypic implication">
+                description = <"The ">
+                comment = <"e.g. \"Poor metaboliser' or 'toxicity'">
+            >
+            ["id28.1"] = <
+                text = <"Rationale link">
+                description = <"">
+            >
+            ["id29.1"] = <
+                text = <"Intervention guidance">
+                description = <"">
+            >
+            ["id9.1"] = <
+                text = <"Comment">
+                description = <"Additional narrative about the contraindication, not captured in other fields.">
+            >
+            ["id25.1"] = <
+                text = <"Knowledge link">
+                description = <"">
+            >
+            ["id5.1"] = <
+                text = <"Last updated">
+                description = <"Date when the contraindication information was last updated.">
+            >
+            ["id26.1"] = <
+                text = <"Rationale">
+                description = <"A text or coded text representation of the genotypic or phenotypic finding(s) which lead to the therapeutic implication.">
             >
         >
         ["nb"] = <
             ["id1.1"] = <
                 text = <"therapeutic_implication">
                 description = <"Et klinisk tiltak (for eksempel - men ikke begrenset til, en behandling, en prøve eller prosedyre) som ikke må utføres på pasienten på grunn av sannsynlighet eller mulighet for at individet kan påføres skade.">
+            >
+            ["id22.1"] = <
+                text = <"Klinisk indikasjon">
+                description = <"Den kliniske årsaken til at den identifiserte \"Kontraindisert intervensjon\" ikke skal benyttes eller utføres.">
+                comment = <"I denne arketypen vil dataelementet \"Klinisk indikasjon\" representere den kliniske årsaken til at den identifiserte intervensjonen ikke skal utføres. For eksempel \"Implantert pacemaker\" som indikasjon for å hindre undersøkelse med MR. Koding av \"Indikasjon\" med en terminologi er ønskelig, der det er mulig. Merk: en valgfri URI lenke til dokumentasjon i pasientjournalen er også tillatt ved å benytte attributter fra referansemodellen. Siden denne URI-lenken kan være utilgjengelig i en melding eller av mottakende system, bør en beskrivelse i fritekst med rasjonale være registrert.">
+            >
+            ["id28.1"] = <
+                text = <"*ANY (en)">
+                description = <"">
+            >
+            ["id29.1"] = <
+                text = <"*DV_TEXT (en)">
+                description = <"">
+            >
+            ["id9.1"] = <
+                text = <"Kommentar">
+                description = <"Ytterligere informasjon om kontraindikasjonen, som ikke er fanget i andre felt.">
+            >
+            ["id25.1"] = <
+                text = <"*Guidance (en)">
+                description = <"">
+            >
+            ["id5.1"] = <
+                text = <"Sist oppdatert">
+                description = <"Dato da kontraindikasjonen sist ble oppdatert.">
+            >
+            ["id26.1"] = <
+                text = <"*Evidence (en)">
+                description = <"">
             >
         >
     >
