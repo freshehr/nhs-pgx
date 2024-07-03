@@ -21,7 +21,7 @@ description
         ["original_namespace"] = <"">
         ["original_publisher"] = <"">
         ["custodian_namespace"] = <"">
-        ["MD5-CAM-1.0.1"] = <"0423b453d83e8d508461b4511a412faf">
+        ["MD5-CAM-1.0.1"] = <"0ab2ea7a3d842295bc61ba7b127b6388">
         ["PARENT:MD5-CAM-1.0.1"] = <"FCB72DE957EA4A694775C316C704BDA1">
     >
     details = <
@@ -31,7 +31,11 @@ description
     >
 
 definition
-    COMPOSITION[id1.1]     -- Root node adl2
+    COMPOSITION[id1.1] matches {    -- Root node adl2
+        content cardinality matches {1..*; unordered} matches {
+            use_archetype EVALUATION[id0.2, openEHR-EHR-EVALUATION.ovl-therapeutic_implication-001.v1.1.1] occurrences matches {0..1} 
+        }
+    }
 
 terminology
     term_definitions = <
@@ -39,6 +43,32 @@ terminology
             ["id1.1"] = <
                 text = <"Root node adl2">
                 description = <"Persistent data relating to issues that may influence or preclude the administration of one or more therapies or interventions.">
+            >
+        >
+    >
+
+------------------------------------------------------------------------
+template_overlay
+    openEHR-EHR-EVALUATION.ovl-therapeutic_implication-001.v1.1.1
+
+specialize
+    openEHR-EHR-EVALUATION.therapeutic_implication.v1
+
+definition
+    EVALUATION[id1.1]     -- Genomic therapeutic implication
+
+terminology
+    term_definitions = <
+        ["en"] = <
+            ["id1.1"] = <
+                text = <"Genomic therapeutic implication">
+                description = <"A clinical intervention (including, but not limited to, use of a treatment or performance of a test or procedure) that should not be carried out due to the likelihood, or possibility, of harm being caused to an individual.">
+            >
+        >
+        ["nb"] = <
+            ["id1.1"] = <
+                text = <"therapeutic_implication">
+                description = <"Et klinisk tiltak (for eksempel - men ikke begrenset til, en behandling, en prøve eller prosedyre) som ikke må utføres på pasienten på grunn av sannsynlighet eller mulighet for at individet kan påføres skade.">
             >
         >
     >
