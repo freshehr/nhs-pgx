@@ -24,7 +24,7 @@
       "custodian_namespace" : "",
       "sem_ver" : "1.0.0-alpha.3",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "774af2e7516e322abbc7ead932e1b7b9",
+      "MD5-CAM-1.0.1" : "d89bc532ed29f9a27837c3399475d7bd",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -3665,7 +3665,7 @@
             "@type" : "ARCHETYPE_TERM",
             "code" : "at0000.1",
             "text" : "Pharmacogenetic laboratory test",
-            "description" : "The result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual."
+            "description" : "The result, including findings and the laboratory's interpretation, of Pharmacogenetics investigation performed on specimens collected from an individual."
           },
           "at0002.1" : {
             "@type" : "ARCHETYPE_TERM",
