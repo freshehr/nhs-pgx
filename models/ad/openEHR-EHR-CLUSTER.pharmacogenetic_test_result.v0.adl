@@ -63,7 +63,7 @@ Global Alliance for Genomics and Health. Variation Representation (VRS). [Intern
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"884e2b5f92710052eca4b585454fa136">
+		["MD5-CAM-1.0.1"] = <"9345d5769dfcf640ccae5ba5399d55b4">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -273,17 +273,17 @@ The free text choice permits use of other local text/coded text value sets, as r
 				["at0096"] = <
 					text = <"Variant finding detail">
 					description = <"Details of a single variant finding.">
-					comment = <"The Genomic Variant Result archetype is suggested as the main container for detailed variant information, possibly making use of other structured variant archetypes or as an attached file in a recognised standard format such as the GA4GH VRS format.">
+					comment = <"It is recommended to use the openEHR-EHR-CLUSTER.genomic_variant_result.v1 archetype as the main container for detailed variant information, possibly making use of other structured variant archetypes or as an attached file in a recognised standard format such as the GA4GH VRS format.">
 				>
 				["at0097"] = <
 					text = <"Genomic region studied">
-					description = <"A list of the genomic region(s) studied by this pharmacogenetic test.  Typically this would be a list of SNP rsNumbers but other variant or genomic region identifiers can be used.">
+					description = <"A list of the genomic region(s) studied by this pharmacogenetic test. Typically, this would be a list of SNP rsNumbers but other variant or genomic region identifiers can be used.">
 					comment = <"This element is significant to interpretation of the test, as individual pharmacogenetic tests may differ in their coverage of significant alleles.">
 				>
 				["at0102"] = <
 					text = <"Genomic region">
 					description = <"An identifier or descriptor of a genomic region studied, typically an allele, but also a variant or other genomic region.">
-					comment = <"It is recommended to use the openEHR-EHR-CLUSTER.knowledge_base_reference.v1 archetype to carry the SNP rsNumber or other genomic region identifier
+					comment = <"It is recommended to use the openEHR-EHR-CLUSTER.knowledge_base_reference.v1 archetype to carry the SNP rsNumber or other genomic region identifier.
 
 For example:
 
