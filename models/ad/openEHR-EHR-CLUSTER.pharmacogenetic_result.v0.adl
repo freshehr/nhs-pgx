@@ -19,7 +19,7 @@ description
 	details = <
 		["en"] = <
 			language = <[ISO_639-1::en]>
-			purpose = <"To record findings on pharmacogenetic testing for a single gene.">
+			purpose = <"To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.">
 			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
 			copyright = <"© openEHR Foundation">
 			use = <"Use to record findings on pharmacogenetic testing for a single gene. 
@@ -43,11 +43,16 @@ Pharmacogenetic reporting is generally recognised to be more clinically focused 
 	other_details = <
 		["licence"] = <"This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.">
 		["custodian_organisation"] = <"Apperta UK">
-		["references"] = <"HL7 FHIR. Genomic Background. [Internet]. HL7 FHIR; 2024. Available from: http://build.fhir.org/ig/HL7/genomics-reporting/background.html.
+		["references"] = <"Genomics Reporting Implementation Guide [Internet]. Health Level 7 International; 2024 Apr 09. Genomics background; [cited 2024 May 09]. Available from: http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting.
 
 Dolin RH, Boxwala A, Shalaby J. A Pharmacogenomics Clinical Decision Support Service Based on FHIR and CDS Hooks. Methods Inf Med. 2018 Dec;57(S 02):e115-e123. doi: 10.1055/s-0038-1676466. Epub 2019 Jan 3. PubMed PMID: 30605914.
 
 Freimuth RR. CPIC Term Standardization: LOINC Codes. [Internet]. CPIC; 2015 December. Available from: https://cpicpgx.org/wp-content/uploads/2016/02/CPIC-Term-Standardization-and-LOINC-151203.pdf.
+https://cpicpgx.org/guidelines/
+
+https://europepmc.org/article/pmc/9782714
+
+https://theprsb.org/wp-content/uploads/2020/11/Pharmacogenomics-Report_V1.0.pdf
 
 McDermott JH, Wright S, Sharma V, Newman WG, Payne K, Wilson P. Characterizing pharmacogenetic programs using the consolidated framework for implementation research: A structured scoping review. Front Med (Lausanne). 2022;9:945352. doi: 10.3389/fmed.2022.945352. eCollection 2022. PubMed PMID: 36059837; PubMed Central PMCID: PMC9433561.
 
@@ -58,14 +63,14 @@ Global Alliance for Genomics and Health. Variation Representation (VRS). [Intern
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"112688B395B83DBD5A9FFD327ACB5FA7">
+		["MD5-CAM-1.0.1"] = <"e85b61d625a3e27c5c078d450122a42e">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
 	>
 
 definition
-	CLUSTER[at0000] matches {    -- Pharmacogenetic result
+	CLUSTER[at0000] matches {    -- Pharmacogenetic test result
 		items cardinality matches {1..*; unordered} matches {
 			ELEMENT[at0003] matches {    -- Gene symbol
 				value matches {
@@ -157,8 +162,8 @@ ontology
 		["en"] = <
 			items = <
 				["at0000"] = <
-					text = <"Pharmacogenetic result">
-					description = <"Findings on pharmacogenetic testing for a single gene.">
+					text = <"Pharmacogenetic test result">
+					description = <"Findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.">
 				>
 				["at0003"] = <
 					text = <"Gene symbol">
