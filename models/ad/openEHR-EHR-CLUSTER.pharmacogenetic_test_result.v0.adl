@@ -22,22 +22,12 @@ description
 			purpose = <"To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.">
 			keywords = <"pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype", ...>
 			copyright = <"© openEHR Foundation">
-			use = <"Use to record findings on pharmacogenetic testing for a single gene. 
+			use = <"Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.
 
-The primary intended use of this archetype is to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results. It would normally be carried within the CLUSTER.laboratory_analyte_result archetype.
+This archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype to be consistent with the existing approach to laboratory modelling.">
+			misuse = <"Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.
 
-Typically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn.
-
-Although some laboratory reports incorporate those therapeutic recommendations, these are explicitly intended to be carried in separate Genomic therapeutic implication archetype. The principal reason is that those implications will change over time as new research emerges.
-
-A further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done. Discussion is ongoing as to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record.
-
-The design was heavily influenced by CPIC (http://cpicpgx.org/) guidance on reporting and terminology bindings.
-
-Pharmacogenetic laboratory reporting and messaging is highly variable, but we have taken account of emerging work in this field from the HL7 FHIR Genomics Reporting Implementation Guide.
-
-Pharmacogenetic reporting is generally recognised to be more clinically focused than other areas, such as cancer genomics, which are covered by the openEHR Genomics project archetypes. Through discussions with the primary authors of these archetypes, we have attempted to ensure maximal alignment and identified the appropriate use in the pharmacogenetic context.">
-			misuse = <"Not to be used for recording information about genomic variants beyond the scope of interactions between an identified gene and a medication. Use specific genomics archetypes for purposes other than pharmacogenetics.">
+Not to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.">
 		>
 	>
 	other_details = <
@@ -63,7 +53,7 @@ Global Alliance for Genomics and Health. Variation Representation (VRS). [Intern
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"9345d5769dfcf640ccae5ba5399d55b4">
+		["MD5-CAM-1.0.1"] = <"deccdcdf1b727d1bbeccdc7b0dadde34">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
