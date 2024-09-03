@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"deccdcdf1b727d1bbeccdc7b0dadde34">
+		["MD5-CAM-1.0.1"] = <"d1c78e81b74b779e66a1c415a2136358">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -92,6 +92,10 @@ definition
 					}
 					DV_TEXT matches {*}
 				}
+			}
+			allow_archetype CLUSTER[at0103] occurrences matches {0..*} matches {    -- Additional details
+				include
+					archetype_id/value matches {/.*/}
 			}
 			CLUSTER[at0084] occurrences matches {0..*} matches {    -- Individual activity value
 				items cardinality matches {1..*; unordered} matches {
@@ -277,6 +281,10 @@ For example:
 Knowledge base name: 'http://terminology.hl7.org/NamingSystem/v3-dbSNP'.
 
 Item name: 'rs3918290'.">
+				>
+				["at0103"] = <
+					text = <"Additional details">
+					description = <"Structured details or questions about the pharmacogenetic test result.">
 				>
 			>
 		>
