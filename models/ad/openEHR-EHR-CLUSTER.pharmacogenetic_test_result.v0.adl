@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"e99754559a0f8c92a29280a8ec5ed30f">
+		["MD5-CAM-1.0.1"] = <"5d29044b8186db71217f1b9e71f862c2">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -207,8 +207,8 @@ The free text choice permits use of other local text/coded text value sets, as r
 				>
 				["at0080"] = <
 					text = <"Overall activity score">
-					description = <"An associated derived activity score, based on known association with specific genotypes and individual allele activity values, which is required to assess metaboliser status for some phenotypes.">
-					comment = <"For example: '0.5'.">
+					description = <"The overall activity score for this test result, derived from the total of each allele activity value.">
+					comment = <"For example: '1.5'.">
 				>
 				["at0084"] = <
 					text = <"Individual activity value">
