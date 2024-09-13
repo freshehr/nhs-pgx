@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "2.0.0-alpha.5",
+      "sem_ver" : "1.0.0-alpha.5",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "f7c1e63b9e2030b915776f0ee7b94cae",
+      "MD5-CAM-1.0.1" : "420346e3fcfa3e3b583c2322bdfc2baa",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -2102,172 +2102,6 @@
     } ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
-    "uid" : "bf54f987-b644-4076-a8fb-a118a09ca769",
-    "description" : {
-      "@type" : "RESOURCE_DESCRIPTION",
-      "originalAuthor" : { },
-      "otherContributors" : [ ],
-      "ipAcknowledgements" : { },
-      "references" : { },
-      "conversionDetails" : { },
-      "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "112688B395B83DBD5A9FFD327ACB5FA7",
-        "ip_acknowledgements" : "This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org."
-      },
-      "details" : {
-        "en" : {
-          "@type" : "RESOURCE_DESCRIPTION_ITEM",
-          "language" : {
-            "terminologyId" : {
-              "value" : "ISO_639-1"
-            },
-            "codeString" : "en"
-          },
-          "purpose" : "To record findings on pharmacogenetic testing for a single gene.",
-          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype" ],
-          "use" : "Use to record findings on pharmacogenetic testing for a single gene. \n\nThe primary intended use of this archetype is to support clinical decision making, including digital prescribing decision support, commonly as part of a panel of similar results. It would normally be carried within the CLUSTER.laboratory_analyte_result archetype.\n\nTypically this testing is performed by testing for specific allele variations at a specific gene location, adding derived phenotypic information such as metaboliser status and activity score from which specific therapeutic implications may be drawn.\n\nAlthough some laboratory reports incorporate those therapeutic recommendations, these are explicitly intended to be carried in separate Genomic therapeutic implication archetype. The principal reason is that those implications will change over time as new research emerges.\n\nA further issue is that each individual result may only cover a partial set of all known testable alleles for a specific gene, which means that the the full genotype and related pharmacogenetic phenotype may need to updated as further testing is done. Discussion is ongoing as to whether that 'cumulative result' is best derived dynamically from existing results , or whether a specific 'cumulative result' should be maintained as a separate record.\n\nThe design was heavily influenced by CPIC (http://cpicpgx.org/) guidance on reporting and terminology bindings.\n\nPharmacogenetic laboratory reporting and messaging is highly variable, but we have taken account of emerging work in this field from the HL7 FHIR Genomics Reporting Implementation Guide.\n\nPharmacogenetic reporting is generally recognised to be more clinically focused than other areas, such as cancer genomics, which are covered by the openEHR Genomics project archetypes. Through discussions with the primary authors of these archetypes, we have attempted to ensure maximal alignment and identified the appropriate use in the pharmacogenetic context.",
-          "misuse" : "Not to be used for recording information about genomic variants beyond the scope of interactions between an identified gene and a medication. Use specific genomics archetypes for purposes other than pharmacogenetics.",
-          "copyright" : "© openEHR Foundation",
-          "originalResourceUri" : { },
-          "otherDetails" : { }
-        }
-      }
-    },
-    "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_result.v0",
-    "differential" : true,
-    "archetypeId" : {
-      "@type" : "ARCHETYPE_HRID",
-      "value" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_result-001.v0"
-    },
-    "definition" : {
-      "@type" : "C_COMPLEX_OBJECT",
-      "rmTypeName" : "CLUSTER",
-      "nodeId" : "at0000.1",
-      "attributes" : [ {
-        "@type" : "C_ATTRIBUTE",
-        "rmAttributeName" : "items",
-        "children" : [ {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0052.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "TERMINOLOGY_CODE",
-                  "occurrences" : "1..1",
-                  "terminologyId" : {
-                    "value" : "local"
-                  },
-                  "constraint" : [ "ac0.2" ],
-                  "selectedTerminologies" : [ ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            }, {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_TEXT",
-              "attributes" : [ ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..0",
-          "nodeId" : "at0084.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..0",
-          "nodeId" : "at0097.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "items",
-            "children" : [ {
-              "@type" : "C_ARCHETYPE_ROOT",
-              "rmTypeName" : "CLUSTER",
-              "occurrences" : "0..1",
-              "nodeId" : "at0102.1",
-              "attributes" : [ ],
-              "attributeTuples" : [ ],
-              "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-knowledge_base_reference-001.v1",
-              "referenceType" : "archetypeOverlay"
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_ARCHETYPE_ROOT",
-          "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..0",
-          "nodeId" : "at0096.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-genomic_variant_result-001.v1",
-          "referenceType" : "archetypeOverlay"
-        } ]
-      } ],
-      "attributeTuples" : [ ]
-    },
-    "terminology" : {
-      "@type" : "ARCHETYPE_TERMINOLOGY",
-      "conceptCode" : "at0000",
-      "termDefinitions" : {
-        "en" : {
-          "at0000.1" : {
-            "@type" : "ARCHETYPE_TERM",
-            "code" : "at0000.1",
-            "text" : "Pharmacogenetic test result",
-            "description" : "Findings on pharmacogenetic testing for a single gene."
-          },
-          "ac0.2" : {
-            "@type" : "ARCHETYPE_TERM",
-            "text" : "(Synthesized)",
-            "code" : "ac0.2",
-            "description" : ""
-          }
-        }
-      },
-      "termBindings" : { },
-      "terminologyExtracts" : { },
-      "valueSets" : {
-        "ac0.1" : {
-          "@type" : "VALUE_SET",
-          "id" : "ac0.1",
-          "members" : [ "at0053", "at0054", "at0055", "at0056", "at0057", "at0087", "at0088", "at0089", "at0090", "at0091", "at0092", "at0093", "at0094", "at0095" ]
-        },
-        "ac0.2" : {
-          "@type" : "VALUE_SET",
-          "id" : "ac0.2",
-          "members" : [ "at0053", "at0054", "at0055", "at0056", "at0057", "at0087", "at0088", "at0089", "at0090", "at0091", "at0092", "at0093", "at0094", "at0095" ]
-        }
-      }
-    },
-    "adlVersion" : "1.4",
-    "buildUid" : "453cafe2-bf46-43d1-b980-6bdd688ed7ab",
-    "rmName" : "openehr",
-    "rmRelease" : "1.1.0",
-    "generated" : true,
-    "otherMetaData" : { },
-    "originalLanguage" : {
-      "terminologyId" : {
-        "value" : "ISO_639-1"
-      },
-      "codeString" : "en"
-    },
-    "translations" : [ ]
-  }, {
-    "@type" : "TEMPLATE_OVERLAY",
     "uid" : "d4acd9ba-192d-4fdd-b1ae-205631e62126",
     "description" : {
       "@type" : "RESOURCE_DESCRIPTION",
@@ -2399,6 +2233,21 @@
           "keywords" : [ "laboratori", "patologia", "analit", "component", "resultat" ],
           "use" : "S'utilitza per registrar un resultat de laboratori d'un analit de valor únic, normalment de proves de patologia clínica, com ara bioquímica mèdica, hematologia, immunologia i medicina transfusional. També es pot trobar en informes d'anatomia patològica com a 'proves auxiliars'.\r\n\r\nUna o més instàncies d'aquest arquetip poden estar niades dins del SLOT 'Resultat de la prova', dins OBSERVATION.laboratory_test_result.\r\n\r\nEn algunes circumstàncies, aquest arquetip pot incloure's dins d'un arquetip CLUSTER.laboratory_test_panel, juntament amb altres analits que normalment s'analitzen i/o informen com a part d'una sèrie, panell o perfil.\r\n\r\nAquest arquetip es pot utilitzar per a informes de laboratori/patologia més complexos, com ara informes d'anatomia patològica, on els resultats quantitatius, com els estudis de citometria de flux, sovint s'informen juntament amb els informes macroscòpics i microscòpics convencionals.",
           "misuse" : "No s'ha d'utilitzar per registrar troballes macroscòpiques/microscòpiques d'anatomia patològica, excepte per a proves addicionals com a estudis de citometria de flux.\r\n\r\nNo s'ha de fer servir per registrar resultats de cultius microbiològics.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "zh-cn" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "zh-cn"
+          },
+          "purpose" : "旨在用于记录单值型的实验室检验结果，常见于医学生物化学、血液学、免疫学和输血医学等临床病理学/检验医学检测当中。",
+          "keywords" : [ "实验室", "病理学", "检验医学", "检验", "分析物", "检验项目", "检验结果", "化验结果", "构成要素" ],
+          "use" : "旨在用于记录单值型的实验室检验结果，常见于医学生物化学、血液学、免疫学和输血医学等临床病理学/检验医学检测当中。在解剖病理学报告当中，也可能会以“辅助检查”的形式出现。\r\n\r\n实验室检验结果原始型 OBSERVATION.laboratory_test_result 的“测试结果” 槽位之中可能会嵌套本原始型的一个或多个实例。\r\n\r\n在某些情况下，本原始型可能与通常作为组套（组合或套餐）的组成部分而进行检测和/或报告的其他检验结果一起存在于实验室检验项目组合原始型 CLUSTER.laboratory_test_panel 当中。\r\n\r\n这种原始型可以用于更复杂的实验室/病理学报告，如解剖病理学报告〔其中，定量结果（如流式细胞检查）常常会与传统的大体和显微镜检报告一起报告〕。",
+          "misuse" : "并非旨在用于记录解剖病理学大体和显微镜检所见，除非用于流式细胞检查之类的其他检测。\r\n\r\n并非旨在用于记录微生物培养所见方面的结果。",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -2670,11 +2519,11 @@
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..*",
-          "nodeId" : "at0014.1",
+          "occurrences" : "0..1",
+          "nodeId" : "at0014.2",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_result-001.v0",
+          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v0",
           "referenceType" : "archetypeOverlay"
         } ]
       } ],
@@ -2698,7 +2547,8 @@
         "nl" : { },
         "sv" : { },
         "es" : { },
-        "ca" : { }
+        "ca" : { },
+        "zh-cn" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -2814,6 +2664,20 @@
         "name" : "Julio de Sosa",
         "organisation" : "Servei Català de la Salut",
         "email" : "juliodesosa@catsalut.cat"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "zh-cn"
+      },
+      "author" : {
+        "name" : "Lin Zhang",
+        "organisation" : "Freelancer",
+        "email" : "linforest@163.com"
       },
       "otherDetails" : { }
     } ]
@@ -2938,6 +2802,36 @@
           "use" : "Use to record the details of a medical device used in the provision of healthcare.\r\n\r\nUse of the term 'medical device' varies depending on context. Within the Standards world, the term device tends to refer to mechanical or electronic devices that support healthcare and require rigorous documentation regarding location tracking, maintenance, calibration, software versions etc.  Within the terminology context the use of device is very broad, including any medical device that can be used in direct or indirect provision of clinical care, as long as it does not act in a way that exerts a direct pharmacological, metabolic or  immunological effect.\r\n\r\nExamples of medical devices range from simple devices such as urinary catheters, tongue depressors, contact lenses, artificial joint implants, breast implants and plain dressings through to advanced devices such as artificial hearts, syringe drivers, spirometers, mobile phone applications and computerised devices that capture point-of-care medical measurements. \r\n\r\nIn the complex situation where a surgically implanted device is used as the means to deliver therapeutic agents such as chemotherapy directly into the body, this archetype will be used to record only the details about the medical device itself and the order for medication and details about the actual administration of the therapeutic agent will be recorded using specific medication-related INSTRUCTION and ACTION archetypes.\r\n\r\nThis archetype is designed to provide the framework for structured representation of any medical device and the data elements that are contained here are not specific for any one type of device. Single use devices will commonly require data elements such as Lot Number and Date of Expiry. In contrast these are usually not relevant for durable devices which will often have a set of identifiers, including a UID, Serial Number, Model etc.\r\n\r\nFurther, different types of devices will require specific information relevant to their purpose. This data can be recorded using specific CLUSTER archetypes inserted into the 'Specific properties' SLOT. For example: use of a urinary catheter may require additional details about the diameter and length of catheter, material composition, number of lumens etc.\r\n\r\nIf the medical device has a number of components that require recording of details, each individual component should be recorded explicitly by using an additional CLUSTER.device archetype inserted into the 'Components' SLOT.\r\n\r\nThe data field 'Software Version' allows for only a single version to be recorded. This is primarily applicable for a device which is a software application. If the device has multiple software or hardware components that need to be specified, this should be done by using an addition CLUSTER.device inserted into the 'Components' SLOT.\r\n\r\nTo record additional details for durable or persistent devices that relate to ownership, physical location tracking, maintenance schedules etc, use CLUSTER.device_details archetype inserted into the 'Asset management' SLOT in this archetype.\r\n\r\nThis archetype has been designed for generic use within other archetypes that need to describe a device. Examples include: OBSERVATION.blood_pressure for the sphygmomanometer; OBSERVATION.ecg for the ECG machine; OBSERVATION.urinalysis for the reactent strips and the device used for testing; ACTION.procedure; and CLUSTER.exam_tympanic_membrane to detail the otoscope used.",
           "misuse" : "Not to be used to record data about medicinal products that exert a direct pharmacological, metabolic or immunologic effect. For example: a medicine impregnated dressing that requires a prescription should be recorded using the  INSTRUCTION.medication_order archetype, focused on the active ingredients, dosage etc.",
           "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "fr" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fr"
+          },
+          "purpose" : "Enregistrer les détails d'un dispositif médical utilisé dans la prestation de soins de santé.",
+          "keywords" : [ "appareil", "machine", "implant", "appareil", "cathéter", "prothèse", "aide", "biomédical", "instrument", "équipement", "compteur", "moniteur", "logiciel" ],
+          "use" : "À utiliser pour enregistrer les détails d'un dispositif médical utilisé dans la prestation de soins de santé.\r\n\r\nL'utilisation du terme \"dispositif médical\" varie en fonction du contexte. Dans le monde de la normalisation, le terme \"dispositif\" fait généralement référence à des appareils mécaniques ou électroniques qui contribuent aux soins de santé et nécessitent une documentation rigoureuse concernant le suivi de l'emplacement, l'entretien, l'étalonnage, les versions logicielles, etc. Dans le contexte de la terminologie, l'utilisation du terme \"dispositif\" est très large, incluant tout dispositif médical pouvant être utilisé dans la fourniture directe ou indirecte de soins cliniques, tant qu'il n'agit pas d'une manière qui exerce un effet pharmacologique, métabolique ou immunologique direct.\r\n\r\nLes exemples de dispositifs médicaux vont de dispositifs simples tels que les sondes urinaires, les abaisse-langue, les lentilles de contact, les implants articulaires artificiels, les implants mammaires et les pansements simples à des dispositifs avancés tels que les cœurs artificiels, les pousse-seringues, les spiromètres, les applications de téléphonie mobile et les dispositifs informatisés qui enregistrent des mesures médicales au point de soins. \r\n\r\nDans la situation complexe où un dispositif implanté chirurgicalement est utilisé comme moyen d'administrer des agents thérapeutiques tels que la chimiothérapie directement dans le corps, cet archétype sera utilisé pour enregistrer uniquement les détails concernant le dispositif médical lui-même et la commande de médicaments ainsi que les détails concernant l'administration effective de l'agent thérapeutique seront enregistrés à l'aide des archétypes INSTRUCTION et ACTION spécifiques liés à la médication.\r\n\r\nCet archétype est conçu pour fournir le cadre d'une représentation structurée de tout dispositif médical et les éléments de données qu'il contient ne sont pas spécifiques à un type de dispositif. Les dispositifs à usage unique nécessitent généralement des éléments de données tels que le numéro de lot et la date d'expiration. En revanche, ces éléments ne sont généralement pas pertinents pour les dispositifs durables, qui disposent souvent d'un ensemble d'identifiants, notamment un numéro d'identification unique, un numéro de série, un modèle, etc.\r\n\r\nEn outre, les différents types de dispositifs nécessiteront des informations spécifiques en fonction de leur utilisation. Ces données peuvent être enregistrées à l'aide d'archétypes CLUSTER spécifiques insérés dans le SLOT \"Propriétés spécifiques\". Par exemple, l'utilisation d'une sonde urinaire peut nécessiter des détails supplémentaires sur le diamètre et la longueur de la sonde, la composition du matériau, le nombre de lumières, etc.\r\n\r\nSi le dispositif médical comporte un certain nombre de composants nécessitant l'enregistrement de détails, chaque composant individuel doit être enregistré explicitement en utilisant un archétype CLUSTER.device supplémentaire inséré dans le SLOT \"Composants\".\r\n\r\nLe champ de données \"Version du logiciel\" ne permet d'enregistrer qu'une seule version. Cela s'applique principalement à un dispositif qui est une application logicielle. Si le dispositif comporte plusieurs composants logiciels ou matériels qui doivent être spécifiés, il convient d'utiliser un CLUSTER.device supplémentaire inséré dans le SLOT \"Components\".\r\n\r\nPour enregistrer des détails supplémentaires sur les dispositifs durables ou persistants concernant la propriété, le suivi de l'emplacement physique, les programmes de maintenance, etc., utilisez l'archétype CLUSTER.device_details inséré dans le SLOT \"Asset management\" de cet archétype.\r\n\r\nCet archétype a été conçu pour une utilisation générique dans d'autres archétypes qui ont besoin de décrire un dispositif. En voici quelques exemples : OBSERVATION.blood_pressure pour le sphygmomanomètre ; OBSERVATION.ecg pour l'appareil ECG ; OBSERVATION.urinalysis pour les bandelettes réactives et le dispositif utilisé pour le test ; ACTION.procedure ; et CLUSTER.exam_tympanic_membrane pour détailler l'otoscope utilisé.",
+          "misuse" : "Ne doit pas être utilisé pour enregistrer des données sur les médicaments qui exercent un effet pharmacologique, métabolique ou immunologique direct. Par exemple : un pansement imprégné de médicaments nécessitant une ordonnance devrait être enregistré en utilisant l'archétype INSTRUCTION.medication_order, axé sur les principes actifs, la posologie, etc.",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        },
+        "nl" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "nl"
+          },
+          "purpose" : "Om de gegevens vast te leggen van een medisch hulpmiddel dat wordt gebruikt bij het verlenen van gezondheidszorg.",
+          "keywords" : [ "apparaat", "hulpmiddel", "machine", "implantaat", "toestel", "katheter", "prothese", "hulp", "biomedisch", "instrument", "apparatuur", "meter", "monitor", "software" ],
+          "use" : "Gebruiken om de details vast te leggen van een medisch hulpmiddel dat wordt gebruikt bij het verlenen van gezondheidszorg.\r\n\r\nHet gebruik van de term 'medisch hulpmiddel' varieert afhankelijk van de context. Binnen de normenwereld verwijst de term hulpmiddel meestal naar mechanische of elektronische hulpmiddel die de gezondheidszorg ondersteunen en die strikte documentatie vereisen met betrekking tot locatietracering, onderhoud, kalibratie, softwareversies enz. Binnen de terminologiecontext is het gebruik van hulpmiddel erg breed, inclusief elk medisch hulpmiddel dat direct of indirect kan worden gebruikt bij het verlenen van klinische zorg, zolang het niet werkt op een manier die een direct farmacologisch, metabolisch of immunologisch effect uitoefent.\r\n\r\nVoorbeelden van medische hulpmiddelen variëren van eenvoudige hulpmiddelen zoals urinekatheters, tongspatels, contactlenzen, kunstmatige gewrichtsimplantaten, borstimplantaten en gewone verbandmiddelen tot geavanceerde hulpmiddelen zoals kunstharten, spuitpompen, spirometers, apps voor mobiele telefoons en geautomatiseerde hulpmiddelen die medische metingen op het zorgpunt.\r\n\r\nIn de complexe situatie waarin een chirurgisch geïmplanteerd hulpmiddel wordt gebruikt als middel om therapeutische middelen zoals chemotherapie rechtstreeks in het lichaam af te geven, zal dit archetype worden gebruikt om alleen de details vast te leggen over het medische hulpmiddel zelf en het voorschrijven van medicatie en details over de daadwerkelijke toediening van het therapeutische middel zal worden geregistreerd met behulp van specifieke medicatiegerelateerde INSTRUCTION- en ACTION-archetypen.\r\n\r\nDit archetype is ontworpen om het raamwerk te bieden voor een gestructureerde beschrijving van elk medisch hulpmiddel en de gegevenselementen die hier zijn opgenomen, zijn niet specifiek voor een bepaald type hulpmiddel. Hulpmiddelen voor eenmalig gebruik vereisen gewoonlijk gegevenselementen zoals het partijnummer en de vervaldatum. Deze zijn daarentegen meestal niet relevant voor duurzame hulpmiddelen die vaak een reeks identificatiegegevens hebben, waaronder een UID, serienummer, model enz.\r\n\r\nVerder zullen verschillende soorten hulpmiddelen specifieke informatie nodig hebben die relevant is voor hun doel. Deze gegevens kunnen worden vastgelegd met behulp van specifieke CLUSTER-archetypen die zijn ingevoegd in het SLOT 'Eigenschappen'. Bijvoorbeeld: het gebruik van een urinekatheter kan aanvullende details vereisen over de diameter en lengte van de katheter, materiaalsamenstelling, aantal lumen etc.\r\n\r\nAls het medische hulpmiddel een aantal componenten heeft waarvoor details moeten worden vastgelegd, moet elk afzonderlijk component expliciet worden geregistreerd door een extra CLUSTER.device-archetype te gebruiken dat is ingevoegd in het 'Componenten'-slot.\r\n\r\nIn het gegevensveld 'Softwareversie' kan slechts één versie worden vastgelegd. Dit is in de eerste plaats van toepassing op een hulpmiddel dat een softwareapplicatie is. Als het hulpmiddel meerdere software- of hardwarecomponenten heeft die moeten worden gespecificeerd, moet dit worden gedaan door een toevoeging CLUSTER.device te gebruiken die is ingevoegd in de 'Componenten'-slot.\r\n\r\nGebruik het archetype CLUSTER.device_details ingevoegd in de slot 'Assetmanagement' in dit archetype om aanvullende details vast te leggen voor duurzame of blijvende hulpmiddelen die betrekking hebben op eigendom, het volgen van fysieke locaties, onderhoudsschema's, enzovoort.\r\n\r\nDit archetype is ontworpen voor generiek gebruik binnen andere archetypen die een hulpmiddel moeten beschrijven. Voorbeelden zijn: OBSERVATION.blood_pressure voor de bloeddrukmeter; OBSERVATION.ecg voor het ECG-apparaat; OBSERVATION.urinalysis voor de reagensstrips en het apparaat waarmee getest wordt; ACTION.procedure; en CLUSTER.exam_tympanic_membrane om de gebruikte otoscoop te beschrijven.",
+          "misuse" : "Niet gebruiken voor het vastleggen van gegevens over geneesmiddelen die een directe farmacologische, metabolische of immunologische werking hebben. Bijvoorbeeld: een met medicijnen geïmpregneerd verband waarvoor een recept nodig is, moet worden geregistreerd met behulp van het archetype INSTRUCTION.medication_order, gericht op de actieve ingrediënten, dosering etc.",
           "originalResourceUri" : { },
           "otherDetails" : { }
         }
@@ -3067,7 +2961,9 @@
         "pt-br" : { },
         "nb" : { },
         "de" : { },
-        "sv" : { }
+        "sv" : { },
+        "nl" : { },
+        "fr" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -3165,6 +3061,33 @@
       },
       "author" : {
         "name" : "Mona Saleh"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fr"
+      },
+      "author" : {
+        "name" : "Vanessa Pereira",
+        "organisation" : "Luxembourg Institute of Health (LIH)",
+        "email" : "vanessapereira@protonmail.com"
+      },
+      "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "nl"
+      },
+      "author" : {
+        "name" : "Pieter Bos, Jelte Zeilstra",
+        "organisation" : "Nedap"
       },
       "otherDetails" : { }
     } ]
@@ -3466,13 +3389,13 @@
                     }, {
                       "@type" : "C_COMPLEX_OBJECT",
                       "rmTypeName" : "ELEMENT",
+                      "occurrences" : "0..0",
                       "nodeId" : "at0057.1",
                       "attributes" : [ ],
                       "attributeTuples" : [ ]
                     }, {
                       "@type" : "C_COMPLEX_OBJECT",
                       "rmTypeName" : "ELEMENT",
-                      "occurrences" : "0..0",
                       "nodeId" : "at0098.1",
                       "attributes" : [ ],
                       "attributeTuples" : [ ]
@@ -3864,6 +3787,75 @@
       },
       "otherDetails" : { }
     } ]
+  }, {
+    "@type" : "TEMPLATE_OVERLAY",
+    "uid" : "23c0e755-25e5-4a5d-bb70-6420b60ba1a7",
+    "description" : {
+      "@type" : "RESOURCE_DESCRIPTION",
+      "originalAuthor" : { },
+      "otherContributors" : [ ],
+      "ipAcknowledgements" : { },
+      "references" : { },
+      "conversionDetails" : { },
+      "otherDetails" : {
+        "PARENT:MD5-CAM-1.0.1" : "5d29044b8186db71217f1b9e71f862c2"
+      },
+      "details" : { }
+    },
+    "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v0",
+    "differential" : true,
+    "archetypeId" : {
+      "@type" : "ARCHETYPE_HRID",
+      "value" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v0"
+    },
+    "definition" : {
+      "@type" : "C_COMPLEX_OBJECT",
+      "rmTypeName" : "CLUSTER",
+      "nodeId" : "at0000.1",
+      "attributes" : [ {
+        "@type" : "C_ATTRIBUTE",
+        "rmAttributeName" : "items",
+        "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "CLUSTER",
+          "occurrences" : "0..0",
+          "nodeId" : "at0084.1",
+          "attributes" : [ ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "CLUSTER",
+          "occurrences" : "0..0",
+          "nodeId" : "at0097.1",
+          "attributes" : [ ],
+          "attributeTuples" : [ ]
+        } ]
+      } ],
+      "attributeTuples" : [ ]
+    },
+    "terminology" : {
+      "@type" : "ARCHETYPE_TERMINOLOGY",
+      "conceptCode" : "at0000",
+      "termDefinitions" : {
+        "en" : { }
+      },
+      "termBindings" : { },
+      "terminologyExtracts" : { },
+      "valueSets" : { }
+    },
+    "adlVersion" : "1.4",
+    "buildUid" : "9b8f4de3-aeab-4a6d-895b-81db6934534c",
+    "rmName" : "openehr",
+    "rmRelease" : "1.1.0",
+    "generated" : true,
+    "otherMetaData" : { },
+    "originalLanguage" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "en"
+    },
+    "translations" : [ ]
   } ],
   "originalLanguage" : {
     "terminologyId" : {
