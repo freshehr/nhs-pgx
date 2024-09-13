@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"f23186e1e504c0b32947f47e2ccce6ed">
+		["MD5-CAM-1.0.1"] = <"b8a088042db8fe54cc68ff2cb0d6b6ff">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -173,13 +173,7 @@ For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 				["at0004"] = <
 					text = <"Diplotype">
 					description = <"A representation of the diplotype as a coded term or text string, commonly including the gene symbol, gene change descriptors or star allele diplotypes.">
-					comment = <"Currently there is no definitive standardised method of representing all diplotypes.  
-
-ClinVar VariationIds can be used in some cases, for example: 'http://www.ncbi.nlm.nih.gov/clinvar::634222 | CYP2C19*1/*9 |'.
-
-Examples of common textual representation, as used in HL7 FHIR Genomics, include: 'TPMT (rs1142345, rs1800460)' or 'TPMT *3B/*3C'.
-
-">
+					comment = <"Currently there is no definitive standardised method of representing all diplotypes. ">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
