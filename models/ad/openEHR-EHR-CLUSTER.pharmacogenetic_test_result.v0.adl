@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"a8fa149c64670187a1b427da0ecb7aad">
+		["MD5-CAM-1.0.1"] = <"2e1b980e98e1aec99c9469fd8d067495">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -130,14 +130,14 @@ definition
 			}
 			CLUSTER[at0097] occurrences matches {0..*} matches {    -- Genomic region studied
 				items cardinality matches {1..*; unordered} matches {
-					ELEMENT[at0104] occurrences matches {0..1} matches {    -- Allele covered
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
 					allow_archetype CLUSTER[at0102] occurrences matches {0..1} matches {    -- Genomic region
 						include
 							archetype_id/value matches {/openEHR-EHR-CLUSTER\.knowledge_base_reference\.v1/}
+					}
+					ELEMENT[at0105] occurrences matches {0..1} matches {    -- Allele covered
+						value matches {
+							DV_TEXT matches {*}
+						}
 					}
 				}
 			}
@@ -273,7 +273,9 @@ The free text choice permits use of other local text/coded text value sets, as r
 				>
 				["at0097"] = <
 					text = <"Genomic region studied">
-					description = <"A list of the genomic region(s) studied by this pharmacogenetic test. Typically, this would be a list of SNP rsNumbers but other variant or genomic region identifiers can be used.">
+					description = <"A list of the genomic region(s) studied by this pharmacogenetic test. Typically, this would be a list of SNP rsNumbers but other variant or genomic region identifiers can be used.
+
+This may also be represented as including a list of alleles, usually as 'star alleles', which is common practice in pharmacogenetic reporting.">
 					comment = <"This element is significant to interpretation of the test, as individual pharmacogenetic tests may differ in their coverage of significant alleles.">
 				>
 				["at0102"] = <
@@ -291,9 +293,10 @@ Item name: 'rs3918290'.">
 					text = <"Additional details">
 					description = <"Structured details or questions about the pharmacogenetic test result.">
 				>
-				["at0104"] = <
+				["at0105"] = <
 					text = <"Allele covered">
-					description = <"">
+					description = <"The allele haplotype descriptor of an allele covered by the test.">
+					comment = <"For example: '*3'.">
 				>
 			>
 		>
