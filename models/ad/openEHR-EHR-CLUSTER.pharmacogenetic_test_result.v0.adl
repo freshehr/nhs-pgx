@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"5d29044b8186db71217f1b9e71f862c2">
+		["MD5-CAM-1.0.1"] = <"20d19376821e4827d956011f1e73dfaa">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -289,8 +289,7 @@ Item name: 'rs3918290'.">
 				>
 				["at0105"] = <
 					text = <"Allele covered">
-					description = <"The haplotype descriptor of an allele covered by the test. 
-">
+					description = <"The haplotype description of an allele covered by the test.">
 					comment = <"In pharmacogenetic test results, allele coverage is commonly described as a list of alleles, usually as 'star alleles'. 
 For example: '*3'.">
 				>
