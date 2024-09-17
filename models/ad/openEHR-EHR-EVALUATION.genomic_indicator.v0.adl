@@ -9,10 +9,10 @@ language
 
 description
 	original_author = <
+		["date"] = <"2024-09-17">
 		["name"] = <"Ian McNicoll">
 		["organisation"] = <"freshEHR Clinical Informatics Ltd.">
 		["email"] = <"ian@freshehr.com">
-		["date"] = <"2024-09-17">
 	>
 	lifecycle_state = <"unmanaged">
 	details = <
@@ -26,8 +26,8 @@ description
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"d288e98b2bca111fbb3c7b044839615a">
 		["build_uid"] = <"2ce72e57-0856-364e-b1c6-d0d34bad1704">
+		["MD5-CAM-1.0.1"] = <"6389c8549ab08a587b7176c209ad51ce">
 	>
 
 definition
@@ -84,11 +84,6 @@ definition
 						}
 					}
 					ELEMENT[at0014] occurrences matches {0..1} matches {    -- Update notes
-						value matches {
-							DV_TEXT matches {*}
-						}
-					}
-					ELEMENT[at0021.1] occurrences matches {0..1} matches {    -- Element
 						value matches {
 							DV_TEXT matches {*}
 						}
