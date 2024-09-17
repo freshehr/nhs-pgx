@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.5",
+      "sem_ver" : "1.0.0-alpha.6",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "420346e3fcfa3e3b583c2322bdfc2baa",
+      "MD5-CAM-1.0.1" : "7850e9e76e105444653b75aef0d7ca2f",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -3798,9 +3798,26 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "5d29044b8186db71217f1b9e71f862c2"
+        "PARENT:MD5-CAM-1.0.1" : "6a088e4f3d88109b6bed86328f503b55"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.",
+          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype" ],
+          "use" : "Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.\n\nThis archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype to be consistent with the existing approach to laboratory modelling.",
+          "misuse" : "Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.\n\nNot to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v0",
     "differential" : true,
