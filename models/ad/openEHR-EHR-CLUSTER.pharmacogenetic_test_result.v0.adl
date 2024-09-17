@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"111e25c6949cd8d675354643871fccf8">
+		["MD5-CAM-1.0.1"] = <"6a088e4f3d88109b6bed86328f503b55">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -173,7 +173,7 @@ For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 				["at0004"] = <
 					text = <"Diplotype">
 					description = <"A representation of the diplotype as a coded term or text string, commonly including the gene symbol, gene change descriptors or star allele diplotypes.">
-					comment = <"Currently there is no definitive standardised method of representing all diplotypes. ">
+					comment = <"Currently there is no definitive standardised method of representing all diplotypes.">
 				>
 				["at0052"] = <
 					text = <"Phenotype">
@@ -182,8 +182,7 @@ For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 
 It is recognised that this valueset may need extension in the future, or to allow local variation.
 
-The free text choice permits use of other local text/coded text value sets, as required.
-">
+The free text choice permits use of other local text/coded text value sets, as required.">
 				>
 				["at0053"] = <
 					text = <"Normal metaboliser">
@@ -213,11 +212,10 @@ The free text choice permits use of other local text/coded text value sets, as r
 				["at0084"] = <
 					text = <"Individual activity value">
 					description = <"A list of enzyme activity values each associated with a specific allele, which are used to derive the Overall activity score.">
-					comment = <"For example: 1.5">
 				>
 				["at0085"] = <
 					text = <"Activity value">
-					description = <"An associated, derived activity score, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
+					description = <"An associated, derived activity value, based on known association with specific genotypes, which is required to assess metaboliser status for some phenotypes.">
 					comment = <"For example: '0.5'.">
 				>
 				["at0086"] = <
@@ -268,8 +266,7 @@ The free text choice permits use of other local text/coded text value sets, as r
 				>
 				["at0097"] = <
 					text = <"Genomic regions studied">
-					description = <"An expression of the genomic region(s) studied by this pharmacogenetic test. Typically this would be list of one of more star alleles covered by the test , but SNP rsNumbers or other variant or genomic region identifiers can be used.
-">
+					description = <"An expression of the genomic region(s) studied by this pharmacogenetic test. Typically this would be list of one of more star alleles covered by the test , but SNP rsNumbers or other variant or genomic region identifiers can be used.">
 					comment = <"This element is significant to interpretation of the test, as individual pharmacogenetic tests may differ in their coverage of significant alleles/variants.">
 				>
 				["at0102"] = <
