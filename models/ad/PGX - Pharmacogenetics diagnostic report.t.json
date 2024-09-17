@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.1.0-alpha.7",
+      "sem_ver" : "1.0.0-alpha.1",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "20b5d068edbe0b1d1f2faf192af08e83",
+      "MD5-CAM-1.0.1" : "ca53975afe6d27f6fb4e9b2f22b11a3f",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -298,7 +298,7 @@
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
-          "text" : "Minimal Pharmacogenetics diagnostic report",
+          "text" : "Pharmacogenetics diagnostic report",
           "description" : "Document to communicate information to others about the result of a test or assessment."
         }
       },
