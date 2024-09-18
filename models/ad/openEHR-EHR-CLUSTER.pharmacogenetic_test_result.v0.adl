@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"09e2e458c12670161d87fb0d3299ff21">
+		["MD5-CAM-1.0.1"] = <"360d5f629083b76b909a271b32124faf">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -141,13 +141,13 @@ definition
 					}
 				}
 			}
-			allow_archetype CLUSTER[at0103] occurrences matches {0..*} matches {    -- Additional details
-				include
-					archetype_id/value matches {/.*/}
-			}
 			allow_archetype CLUSTER[at0096] occurrences matches {0..*} matches {    -- Variant finding detail
 				include
 					archetype_id/value matches {/openEHR-EHR-CLUSTER\.genomic_variant_result\.v1/}
+			}
+			allow_archetype CLUSTER[at0103] occurrences matches {0..*} matches {    -- Additional details
+				include
+					archetype_id/value matches {/.*/}
 			}
 		}
 	}
@@ -264,7 +264,7 @@ The free text choice permits use of other local text/coded text value sets, as r
 				["at0096"] = <
 					text = <"Variant finding detail">
 					description = <"Details of a single variant finding.">
-					comment = <"It is recommended to use the openEHR-EHR-CLUSTER.genomic_variant_result.v1 archetype as the main container for detailed variant information, possibly making use of other structured variant archetypes or as an attached file in a recognised standard format such as the GA4GH VRS format.">
+					comment = <"It is recommended to use the openEHR-EHR-CLUSTER.genomic_variant_result.v1 archetype as the main container for detailed variant information, possibly making use of other structured variant archetypes or as an attached file in a recognised standard format, such as the GA4GH VRS format.">
 				>
 				["at0097"] = <
 					text = <"Genomic region studied">
@@ -289,7 +289,7 @@ Item name: 'rs3918290'.">
 				["at0105"] = <
 					text = <"Allele covered">
 					description = <"The haplotype description of an allele covered by the test.">
-					comment = <"In pharmacogenetic test results, allele coverage is commonly described as a list of alleles, usually as 'star alleles'. 
+					comment = <"In pharmacogenetic test results, allele coverage is commonly described as a list of alleles, usually as 'star alleles'.
 For example: '*3'.">
 				>
 			>
