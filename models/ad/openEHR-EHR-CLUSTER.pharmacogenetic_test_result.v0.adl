@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"49b30dc131407e87c86c0147ec62c467">
+		["MD5-CAM-1.0.1"] = <"5131b631630dd5d3d363d960dba29388">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -134,7 +134,6 @@ definition
 	}
 
 ontology
-	terminologies_available = <"SNOMED-CT","LOINC">
 	term_definitions = <
 		["en"] = <
 			items = <
@@ -159,11 +158,7 @@ For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 				["at0052"] = <
 					text = <"Phenotype">
 					description = <"The estimated pharmacological impact of the identified genotype.">
-					comment = <"The coded text values are based on CPIC phenotype recommendations (see: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/) with a small set of additional Aminoglycoside terms that are in part of CPIC guidance but have not yet been mapped to SNOMED or LOINC (see: https://files.cpicpgx.org/data/guideline/publication/aminoglycosides/2021/34032273.pdf).
-
-It is recognised that this valueset may need extension in the future, or to allow local variation.
-
-The free text choice permits use of other local text/coded text value sets, as required.
+					comment = <"Phenotype values should be based on CPIC recommendations (see: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/).
 
 The free text choice permits use of other local text/coded text value sets, as required.">
 				>
