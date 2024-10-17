@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"360d5f629083b76b909a271b32124faf">
+		["MD5-CAM-1.0.1"] = <"49b30dc131407e87c86c0147ec62c467">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -69,27 +69,8 @@ definition
 					DV_TEXT matches {*}
 				}
 			}
-			ELEMENT[at0052] occurrences matches {0..1} matches {    -- Phenotype
+			ELEMENT[at0052] occurrences matches {0..*} matches {    -- Phenotype
 				value matches {
-					DV_CODED_TEXT matches {
-						defining_code matches {
-							[local::
-							at0053,    -- Normal metaboliser
-							at0054,    -- Rapid metaboliser
-							at0055,    -- Ultrarapid metaboliser
-							at0056,    -- Intermediate metaboliser
-							at0057,    -- Poor metaboliser
-							at0087,    -- Increased function
-							at0088,    -- Decreased function
-							at0089,    -- Normal function
-							at0090,    -- Poor function
-							at0091,    -- Negative
-							at0092,    -- Positive
-							at0093,    -- Normal risk of aminoglycoside-induced hearing loss
-							at0094,    -- Increased risk of aminoglycoside-induced hearing loss
-							at0095]    -- Uncertain risk of aminoglycoside-induced hearing loss
-						}
-					}
 					DV_TEXT matches {*}
 				}
 			}
@@ -186,26 +167,6 @@ The free text choice permits use of other local text/coded text value sets, as r
 
 The free text choice permits use of other local text/coded text value sets, as required.">
 				>
-				["at0053"] = <
-					text = <"Normal metaboliser">
-					description = <"The metaboliser status is normal.">
-				>
-				["at0054"] = <
-					text = <"Rapid metaboliser">
-					description = <"The metaboliser status is rapid.">
-				>
-				["at0055"] = <
-					text = <"Ultrarapid metaboliser">
-					description = <"The metaboliser status is ultrarapid.">
-				>
-				["at0056"] = <
-					text = <"Intermediate metaboliser">
-					description = <"The metaboliser status is intermediate.">
-				>
-				["at0057"] = <
-					text = <"Poor metaboliser">
-					description = <"The metaboliser status is poor.">
-				>
 				["at0080"] = <
 					text = <"Overall activity score">
 					description = <"The overall activity score for this test result, derived from the total of each allele activity value.">
@@ -224,42 +185,6 @@ The free text choice permits use of other local text/coded text value sets, as r
 					text = <"Allele haplotype">
 					description = <"The allele haplotype descriptor associated with the activity value.">
 					comment = <"For example: '*36'.">
-				>
-				["at0087"] = <
-					text = <"Increased function">
-					description = <"Functional activity is increased.">
-				>
-				["at0088"] = <
-					text = <"Decreased function">
-					description = <"Functional activity is decreased.">
-				>
-				["at0089"] = <
-					text = <"Normal function">
-					description = <"Functional activity is normal.">
-				>
-				["at0090"] = <
-					text = <"Poor function">
-					description = <"Functional activity is poor.">
-				>
-				["at0091"] = <
-					text = <"Negative">
-					description = <"Negative test for risk alleles.">
-				>
-				["at0092"] = <
-					text = <"Positive">
-					description = <"Positive test for risk alleles.">
-				>
-				["at0093"] = <
-					text = <"Normal risk of aminoglycoside-induced hearing loss">
-					description = <"Normal risk of aminoglycoside-induced hearing loss.">
-				>
-				["at0094"] = <
-					text = <"Increased risk of aminoglycoside-induced hearing loss">
-					description = <"Increased risk of aminoglycoside-induced hearing loss.">
-				>
-				["at0095"] = <
-					text = <"Uncertain risk of aminoglycoside-induced hearing loss">
-					description = <"Uncertain risk of aminoglycoside-induced hearing loss.">
 				>
 				["at0096"] = <
 					text = <"Variant finding detail">
@@ -292,38 +217,6 @@ Item name: 'rs3918290'.">
 					comment = <"In pharmacogenetic test results, allele coverage is commonly described as a list of alleles, usually as 'star alleles'.
 For example: '*3'.">
 				>
-			>
-		>
-	>
-	term_binding = <
-		["SNOMED-CT"] = <
-			items = <
-				["at0053"] = <[SNOMED-CT::3351000181105]>
-				["at0054"] = <[SNOMED-CT::3341000181107]>
-				["at0055"] = <[SNOMED-CT::3331000181100]>
-				["at0056"] = <[SNOMED-CT::3361000181108]>
-				["at0057"] = <[SNOMED-CT::3371000181103]>
-				["at0087"] = <[SNOMED-CT::3381000181101]>
-				["at0088"] = <[SNOMED-CT::3401000181101]>
-				["at0089"] = <[SNOMED-CT::3391000181104]>
-				["at0090"] = <[SNOMED-CT::3451000181100]>
-				["at0091"] = <[SNOMED-CT::260385009]>
-				["at0092"] = <[SNOMED-CT::10828004]>
-			>
-		>
-		["LOINC"] = <
-			items = <
-				["at0053"] = <[LOINC::LA25391-6]>
-				["at0054"] = <[LOINC::LA25390-8]>
-				["at0055"] = <[LOINC::LA10315-2]>
-				["at0056"] = <[LOINC::LA10317-8]>
-				["at0057"] = <[LOINC::LA9657-3]>
-				["at0087"] = <[LOINC::LA25392-4]>
-				["at0088"] = <[LOINC::LA25395-7]>
-				["at0089"] = <[LOINC::LA25393-2]>
-				["at0090"] = <[LOINC::LA25394-0]>
-				["at0091"] = <[LOINC::LA6577-6]>
-				["at0092"] = <[LOINC::LA6576-8]>
 			>
 		>
 	>
