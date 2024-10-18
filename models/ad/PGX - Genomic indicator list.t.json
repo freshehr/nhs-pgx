@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "0.1.0",
+      "sem_ver" : "1.0.0",
       "PARENT:MD5-CAM-1.0.1" : "005501C1FA493A4838F5F1121F2870EC",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "358676aef154f1994c305881596dab4c"
+      "MD5-CAM-1.0.1" : "843ab5e17d0afec82ed1a8ffcf9fd81d"
     },
     "details" : {
       "de" : {
@@ -361,7 +361,20 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "6389c8549ab08a587b7176c209ad51ce"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "keywords" : [ ],
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-EVALUATION.genomic_indicator.v0",
     "differential" : true,
@@ -433,9 +446,26 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "75b1f8f0fe490f47ef0b192499338307"
+        "PARENT:MD5-CAM-1.0.1" : "ff175bfa581f248a8da1b15f9e2cefd5"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.",
+          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype" ],
+          "use" : "Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.\n\nThis archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype, to be consistent with the existing approach to laboratory modelling.",
+          "misuse" : "Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.\n\nNot to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v0",
     "differential" : true,
@@ -451,6 +481,13 @@
         "@type" : "C_ATTRIBUTE",
         "rmAttributeName" : "items",
         "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "CLUSTER",
+          "occurrences" : "0..0",
+          "nodeId" : "at0084.1",
+          "attributes" : [ ],
+          "attributeTuples" : [ ]
+        }, {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "CLUSTER",
           "nodeId" : "at0097",
