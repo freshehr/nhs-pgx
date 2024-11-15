@@ -50,7 +50,7 @@ Roosan D, Hwang A, Law AV, Chok J, Roosan MR. The inclusion of health data stand
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR International">
 		["custodian_namespace"] = <"uk.org.clinicalmodels">
-		["MD5-CAM-1.0.1"] = <"ff175bfa581f248a8da1b15f9e2cefd5">
+		["MD5-CAM-1.0.1"] = <"4c360d9affc06fbae5f635226620c2c1">
 		["build_uid"] = <"9b8f4de3-aeab-4a6d-895b-81db6934534c">
 		["ip_acknowledgements"] = <"This artefact includes content from SNOMED Clinical Terms® (SNOMED CT®) which is copyrighted material of the International Health Terminology Standards Development Organisation (IHTSDO). Where an implementation of this artefact makes use of SNOMED CT content, the implementer must have the appropriate SNOMED CT Affiliate license - for more information contact https://www.snomed.org/snomed-ct/get-snomed or info@snomed.org.">
 		["revision"] = <"0.0.1-alpha">
@@ -158,7 +158,7 @@ For example: 'http://www.genenames.org::CYP2C9 | CYP2C9 |'.">
 				["at0052"] = <
 					text = <"Phenotype">
 					description = <"The estimated pharmacological impact of the identified genotype.">
-					comment = <"Phenotype values should be based on the CPIC recommendations (see: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/).
+					comment = <"Phenotype values should be based on the CPIC recommendations (see: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5253119/), preferably using the recommended SNOMED CT or LOINC terms.
 
 The free text choice with multiple occurrences permits use of local text/coded text value sets that can be split into different categories (e.g. functional status, metabolising speed, transporter function), as required.">
 				>
