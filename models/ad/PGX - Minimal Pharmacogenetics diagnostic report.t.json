@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.8",
+      "sem_ver" : "1.0.0-beta.1",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "5eb89424e5f4358f7aba4321c3421d01",
+      "MD5-CAM-1.0.1" : "699e44e75c24219d645303145f3ed3ba",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -1185,7 +1185,8 @@
           }
         },
         "es" : { },
-        "ca" : { }
+        "ca" : { },
+        "zh-cn" : { }
       }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.laboratory_test_analyte.v1",
@@ -1323,11 +1324,11 @@
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..1",
-          "nodeId" : "at0014.2",
+          "occurrences" : "0..*",
+          "nodeId" : "at0014.1",
           "attributes" : [ ],
           "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v0",
+          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v1",
           "referenceType" : "archetypeOverlay"
         } ]
       } ],
@@ -2600,239 +2601,6 @@
       },
       "otherDetails" : { }
     } ]
-  }, {
-    "@type" : "TEMPLATE_OVERLAY",
-    "uid" : "23c0e755-25e5-4a5d-bb70-6420b60ba1a7",
-    "description" : {
-      "@type" : "RESOURCE_DESCRIPTION",
-      "originalAuthor" : { },
-      "otherContributors" : [ ],
-      "ipAcknowledgements" : { },
-      "references" : { },
-      "conversionDetails" : { },
-      "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "4c360d9affc06fbae5f635226620c2c1"
-      },
-      "details" : {
-        "en" : {
-          "@type" : "RESOURCE_DESCRIPTION_ITEM",
-          "language" : {
-            "terminologyId" : {
-              "value" : "ISO_639-1"
-            },
-            "codeString" : "en"
-          },
-          "purpose" : "To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.",
-          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype" ],
-          "use" : "Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.\n\nThis archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype to be consistent with the existing approach to laboratory modelling.",
-          "misuse" : "Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.\n\nNot to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.",
-          "copyright" : "© openEHR Foundation",
-          "originalResourceUri" : { },
-          "otherDetails" : { }
-        }
-      }
-    },
-    "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v0",
-    "differential" : true,
-    "archetypeId" : {
-      "@type" : "ARCHETYPE_HRID",
-      "value" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v0"
-    },
-    "definition" : {
-      "@type" : "C_COMPLEX_OBJECT",
-      "rmTypeName" : "CLUSTER",
-      "nodeId" : "at0000.1",
-      "attributes" : [ {
-        "@type" : "C_ATTRIBUTE",
-        "rmAttributeName" : "items",
-        "children" : [ {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "nodeId" : "at0052.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_CODED_TEXT",
-              "occurrences" : "1..1",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "defining_code",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "rmTypeName" : "TERMINOLOGY_CODE",
-                  "occurrences" : "0..1",
-                  "terminologyId" : {
-                    "value" : "CPIC-Phenotypes"
-                  },
-                  "constraint" : [ ],
-                  "selectedTerminologies" : [ "CPIC-Phenotypes" ],
-                  "includedExternalTerminologyCodes" : [ {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "1",
-                    "value" : "Normal metaboliser"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "2",
-                    "value" : "Rapid metaboliser"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "3",
-                    "value" : "Ultrarapid metaboliser"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "4",
-                    "value" : "Intermediate metaboliser"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "5",
-                    "value" : "Poor metaboliser"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "6",
-                    "value" : "Increased function"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "7",
-                    "value" : "Decreased function"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "8",
-                    "value" : "Normal function"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "9",
-                    "value" : "Poor function"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "10",
-                    "value" : "Negative"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "11",
-                    "value" : "Positive"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "12",
-                    "value" : "Increased risk of aminoglycoside-induced hearing loss"
-                  }, {
-                    "terminologyId" : "CPIC-Phenotypes",
-                    "code" : "13",
-                    "value" : "Uncertain risk of aminoglycoside-induced hearing loss"
-                  } ]
-                } ]
-              } ],
-              "attributeTuples" : [ ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..0",
-          "nodeId" : "at0084.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "ELEMENT",
-          "occurrences" : "0..0",
-          "nodeId" : "at0080.1",
-          "attributes" : [ {
-            "@type" : "C_ATTRIBUTE",
-            "rmAttributeName" : "value",
-            "children" : [ {
-              "@type" : "C_COMPLEX_OBJECT",
-              "rmTypeName" : "DV_QUANTITY",
-              "attributes" : [ {
-                "@type" : "C_ATTRIBUTE",
-                "rmAttributeName" : "property",
-                "children" : [ {
-                  "@type" : "C_TERMINOLOGY_CODE",
-                  "occurrences" : "0..1",
-                  "terminologyId" : {
-                    "value" : "openehr"
-                  },
-                  "constraint" : [ "380" ]
-                } ]
-              } ],
-              "attributeTuples" : [ {
-                "@type" : "C_ATTRIBUTE_TUPLE",
-                "members" : [ {
-                  "@type" : "C_ATTRIBUTE",
-                  "rmAttributeName" : "units",
-                  "children" : [ ]
-                }, {
-                  "@type" : "C_ATTRIBUTE",
-                  "rmAttributeName" : "magnitude",
-                  "children" : [ ]
-                } ],
-                "tuples" : [ {
-                  "@type" : "C_PRIMITIVE_TUPLE",
-                  "members" : [ {
-                    "@type" : "C_STRING",
-                    "rmTypeName" : "STRING",
-                    "constraint" : [ "1" ]
-                  }, {
-                    "@type" : "C_REAL",
-                    "rmTypeName" : "REAL",
-                    "constraint" : [ {
-                      "lower" : 0.0,
-                      "upper" : 10.0,
-                      "lowerIncluded" : true,
-                      "upperIncluded" : true,
-                      "lowerUnbounded" : false,
-                      "upperUnbounded" : false
-                    } ]
-                  } ]
-                } ]
-              } ]
-            } ]
-          } ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_COMPLEX_OBJECT",
-          "rmTypeName" : "CLUSTER",
-          "nodeId" : "at0097.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ]
-        }, {
-          "@type" : "C_ARCHETYPE_ROOT",
-          "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..*",
-          "nodeId" : "at0096.1",
-          "attributes" : [ ],
-          "attributeTuples" : [ ],
-          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-genomic_variant_result-001.v1",
-          "referenceType" : "archetypeOverlay"
-        } ]
-      } ],
-      "attributeTuples" : [ ]
-    },
-    "terminology" : {
-      "@type" : "ARCHETYPE_TERMINOLOGY",
-      "conceptCode" : "at0000",
-      "termDefinitions" : {
-        "en" : { }
-      },
-      "termBindings" : { },
-      "terminologyExtracts" : { },
-      "valueSets" : { }
-    },
-    "adlVersion" : "1.4",
-    "buildUid" : "9b8f4de3-aeab-4a6d-895b-81db6934534c",
-    "rmName" : "openehr",
-    "rmRelease" : "1.1.0",
-    "generated" : true,
-    "otherMetaData" : { },
-    "originalLanguage" : {
-      "terminologyId" : {
-        "value" : "ISO_639-1"
-      },
-      "codeString" : "en"
-    },
-    "translations" : [ ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
     "uid" : "cea087b8-f97f-4099-b06d-6c88b8c1ee8d",
@@ -5004,6 +4772,160 @@
       },
       "otherDetails" : { }
     } ]
+  }, {
+    "@type" : "TEMPLATE_OVERLAY",
+    "uid" : "5970471c-c147-4bc9-8c82-d6c97b624927",
+    "description" : {
+      "@type" : "RESOURCE_DESCRIPTION",
+      "originalAuthor" : { },
+      "otherContributors" : [ ],
+      "ipAcknowledgements" : { },
+      "references" : { },
+      "conversionDetails" : { },
+      "otherDetails" : {
+        "PARENT:MD5-CAM-1.0.1" : "C5C54D6C18EA15982BFF698F9C5A4006"
+      },
+      "details" : { }
+    },
+    "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v1",
+    "differential" : true,
+    "archetypeId" : {
+      "@type" : "ARCHETYPE_HRID",
+      "value" : "openEHR-EHR-CLUSTER.ovl-pharmacogenetic_test_result-001.v1"
+    },
+    "definition" : {
+      "@type" : "C_COMPLEX_OBJECT",
+      "rmTypeName" : "CLUSTER",
+      "nodeId" : "at0000.1",
+      "attributes" : [ {
+        "@type" : "C_ATTRIBUTE",
+        "rmAttributeName" : "items",
+        "children" : [ {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0052.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_CODED_TEXT",
+              "occurrences" : "1..1",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "defining_code",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "rmTypeName" : "TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "pgx-metaboliser-status"
+                  },
+                  "constraint" : [ ],
+                  "selectedTerminologies" : [ "pgx-metaboliser-status" ],
+                  "limitToList" : false,
+                  "includedExternalTerminologyCodes" : [ {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "1",
+                    "value" : "Normal metaboliser"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "2",
+                    "value" : "Rapid metaboliser"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "3",
+                    "value" : "Ultrarapid metaboliser"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "4",
+                    "value" : "Intermediate metaboliser"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "5",
+                    "value" : "Poor metaboliser"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "6",
+                    "value" : "Increased function"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "7",
+                    "value" : "Decreased function"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "8",
+                    "value" : "Normal function"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "9",
+                    "value" : "Poor function"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "10",
+                    "value" : "Negative"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "11",
+                    "value" : "Positive"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "12",
+                    "value" : "Increased risk of aminoglycoside-induced hearing loss"
+                  }, {
+                    "terminologyId" : "pgx-metaboliser-status",
+                    "code" : "13",
+                    "value" : "Uncertain risk of aminoglycoside-induced hearing loss"
+                  } ]
+                } ]
+              } ],
+              "attributeTuples" : [ ]
+            } ]
+          } ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "CLUSTER",
+          "occurrences" : "0..0",
+          "nodeId" : "at0084.1",
+          "attributes" : [ ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_ARCHETYPE_ROOT",
+          "rmTypeName" : "CLUSTER",
+          "occurrences" : "0..*",
+          "nodeId" : "at0096.1",
+          "attributes" : [ ],
+          "attributeTuples" : [ ],
+          "archetypeRef" : "openEHR-EHR-CLUSTER.ovl-genomic_variant_result-001.v1",
+          "referenceType" : "archetypeOverlay"
+        } ]
+      } ],
+      "attributeTuples" : [ ]
+    },
+    "terminology" : {
+      "@type" : "ARCHETYPE_TERMINOLOGY",
+      "conceptCode" : "at0000",
+      "termDefinitions" : {
+        "en" : { }
+      },
+      "termBindings" : { },
+      "terminologyExtracts" : { },
+      "valueSets" : { }
+    },
+    "adlVersion" : "1.4",
+    "buildUid" : "4ad8a8fe-1be7-4d6c-985a-dc03a0bd8471",
+    "rmName" : "openehr",
+    "rmRelease" : "1.1.0",
+    "generated" : true,
+    "otherMetaData" : { },
+    "originalLanguage" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "en"
+    },
+    "translations" : [ ]
   } ],
   "originalLanguage" : {
     "terminologyId" : {
