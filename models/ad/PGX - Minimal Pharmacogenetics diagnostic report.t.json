@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-beta.1",
+      "sem_ver" : "1.0.0",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "699e44e75c24219d645303145f3ed3ba",
+      "MD5-CAM-1.0.1" : "e14b8573680b1e8e0a0dbe4dae2926c1",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -4785,7 +4785,24 @@
       "otherDetails" : {
         "PARENT:MD5-CAM-1.0.1" : "C5C54D6C18EA15982BFF698F9C5A4006"
       },
-      "details" : { }
+      "details" : {
+        "en" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "en"
+          },
+          "purpose" : "To record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.",
+          "keywords" : [ "pharmacogenetics, laboratory, enzyme, medication, pgx, CPIC, genomics, pharmacogenomics, genotype" ],
+          "use" : "Use to record findings from pharmacogenetic testing of a single gene, used to predict how an individual may respond to specific medications.\r\n\r\nThis archetype has been designed so that one or more instances of this archetype may be nested within the 'Analyte result detail' SLOT in the CLUSTER.laboratory_test_analyte archetype, carried inside the 'Test result' SLOT in the OBSERVATION.laboratory_test_result archetype, to be consistent with the existing approach to laboratory modelling.",
+          "misuse" : "Not to be used to record information about specific genomic variants. Use one or more of the Genomics variant family of archetypes for this purpose.\r\n\r\nNot to be used to record therapeutic recommendations that are the conclusions or interpretations based on each Pharmacogenetic test result.",
+          "copyright" : "© openEHR Foundation",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
+        }
+      }
     },
     "parentArchetypeId" : "openEHR-EHR-CLUSTER.pharmacogenetic_test_result.v1",
     "differential" : true,
@@ -4819,62 +4836,62 @@
                   "rmTypeName" : "TERMINOLOGY_CODE",
                   "occurrences" : "0..1",
                   "terminologyId" : {
-                    "value" : "pgx-metaboliser-status"
+                    "value" : "SNOMED-CT"
                   },
                   "constraint" : [ ],
-                  "selectedTerminologies" : [ "pgx-metaboliser-status" ],
+                  "selectedTerminologies" : [ "SNOMED-CT" ],
                   "limitToList" : false,
                   "includedExternalTerminologyCodes" : [ {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "1",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3351000181105",
                     "value" : "Normal metaboliser"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "2",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3341000181107",
                     "value" : "Rapid metaboliser"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "3",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3331000181100",
                     "value" : "Ultrarapid metaboliser"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "4",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3361000181108",
                     "value" : "Intermediate metaboliser"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "5",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3371000181103",
                     "value" : "Poor metaboliser"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "6",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3381000181101",
                     "value" : "Increased function"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "7",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3401000181101",
                     "value" : "Decreased function"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "8",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3391000181104",
                     "value" : "Normal function"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "9",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "3451000181100",
                     "value" : "Poor function"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "10",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "260385009",
                     "value" : "Negative"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "11",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "10828004",
                     "value" : "Positive"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "12",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "TBD1",
                     "value" : "Increased risk of aminoglycoside-induced hearing loss"
                   }, {
-                    "terminologyId" : "pgx-metaboliser-status",
-                    "code" : "13",
+                    "terminologyId" : "SNOMED-CT",
+                    "code" : "TBD2",
                     "value" : "Uncertain risk of aminoglycoside-induced hearing loss"
                   } ]
                 } ]
@@ -4889,6 +4906,62 @@
           "occurrences" : "0..0",
           "nodeId" : "at0084.1",
           "attributes" : [ ],
+          "attributeTuples" : [ ]
+        }, {
+          "@type" : "C_COMPLEX_OBJECT",
+          "rmTypeName" : "ELEMENT",
+          "nodeId" : "at0080.1",
+          "attributes" : [ {
+            "@type" : "C_ATTRIBUTE",
+            "rmAttributeName" : "value",
+            "children" : [ {
+              "@type" : "C_COMPLEX_OBJECT",
+              "rmTypeName" : "DV_QUANTITY",
+              "attributes" : [ {
+                "@type" : "C_ATTRIBUTE",
+                "rmAttributeName" : "property",
+                "children" : [ {
+                  "@type" : "C_TERMINOLOGY_CODE",
+                  "occurrences" : "0..1",
+                  "terminologyId" : {
+                    "value" : "openehr"
+                  },
+                  "constraint" : [ "380" ]
+                } ]
+              } ],
+              "attributeTuples" : [ {
+                "@type" : "C_ATTRIBUTE_TUPLE",
+                "members" : [ {
+                  "@type" : "C_ATTRIBUTE",
+                  "rmAttributeName" : "units",
+                  "children" : [ ]
+                }, {
+                  "@type" : "C_ATTRIBUTE",
+                  "rmAttributeName" : "magnitude",
+                  "children" : [ ]
+                } ],
+                "tuples" : [ {
+                  "@type" : "C_PRIMITIVE_TUPLE",
+                  "members" : [ {
+                    "@type" : "C_STRING",
+                    "rmTypeName" : "STRING",
+                    "constraint" : [ "1" ]
+                  }, {
+                    "@type" : "C_REAL",
+                    "rmTypeName" : "REAL",
+                    "constraint" : [ {
+                      "lower" : 0.0,
+                      "upper" : 10.0,
+                      "lowerIncluded" : true,
+                      "upperIncluded" : true,
+                      "lowerUnbounded" : false,
+                      "upperUnbounded" : false
+                    } ]
+                  } ]
+                } ]
+              } ]
+            } ]
+          } ],
           "attributeTuples" : [ ]
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
