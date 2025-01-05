@@ -11,17 +11,17 @@
     },
     "otherContributors" : [ ],
     "lifecycleState" : {
-      "codeString" : "in_development"
+      "codeString" : "release_candidate"
     },
     "ipAcknowledgements" : { },
     "references" : { },
     "conversionDetails" : { },
     "otherDetails" : {
       "licence" : "",
-      "custodian_organisation" : "",
-      "original_namespace" : "",
+      "custodian_organisation" : "org.openehr",
+      "original_namespace" : "org.openehr",
       "original_publisher" : "",
-      "custodian_namespace" : "",
+      "custodian_namespace" : "org.openehr",
       "sem_ver" : "1.0.0-rc.1",
       "build_uid" : "",
       "MD5-CAM-1.0.1" : "dbaf0df246e614affac7513f987897d5",
@@ -120,7 +120,9 @@
           },
           "codeString" : "en"
         },
-        "keywords" : [ ],
+        "purpose" : "An example of a template to handle the results of a laboratory Pharmacogenetic Diagnostic report.",
+        "keywords" : [ "pgx, pharmacogenetics, pharmacogenomics, precision, laboratory" ],
+        "copyright" : "",
         "originalResourceUri" : { },
         "otherDetails" : { }
       },
@@ -678,7 +680,7 @@
     "valueSets" : { }
   },
   "adlVersion" : "1.4",
-  "buildUid" : "e59733fe-625f-3f27-8797-b26c7fc53c5d",
+  "buildUid" : "79f25952-e4ae-3421-a478-9f3122046668",
   "rmName" : "openehr",
   "rmRelease" : "1.1.0",
   "generated" : true,
