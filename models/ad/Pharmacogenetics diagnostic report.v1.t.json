@@ -24,7 +24,7 @@
       "custodian_namespace" : "org.openehr",
       "sem_ver" : "1.0.0-rc.1",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "3eb532b765c998cd96e72a59a7a21105",
+      "MD5-CAM-1.0.1" : "c66eb08daaa657d8a5f2256b0d1823b5",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -3769,6 +3769,7 @@
         "children" : [ {
           "@type" : "C_COMPLEX_OBJECT",
           "rmTypeName" : "ELEMENT",
+          "occurrences" : "0..1",
           "nodeId" : "at0052.1",
           "attributes" : [ {
             "@type" : "C_ATTRIBUTE",
@@ -3789,7 +3790,6 @@
                   },
                   "constraint" : [ ],
                   "selectedTerminologies" : [ "http://snomed.info/sct" ],
-                  "limitToList" : false,
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "http://snomed.info/sct",
                     "code" : "3351000181105",
