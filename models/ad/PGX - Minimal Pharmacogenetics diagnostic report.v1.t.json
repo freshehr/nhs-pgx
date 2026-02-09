@@ -22,9 +22,9 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.1",
+      "sem_ver" : "1.0.0-alpha.2",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "e88360a4076c05a9bbb6b1c6cccff26b",
+      "MD5-CAM-1.0.1" : "b107b34fc0e3ba6ebc519a181684a905",
       "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
     },
     "details" : {
@@ -290,6 +290,13 @@
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "*Document to communicate information to others about the result of a test or assessment.(en)"
+        },
+        "at0006" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0006",
+          "text" : "*Extension(en)",
+          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
+          "comment" : "* e.g. Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)"
         }
       },
       "nb" : {
@@ -304,6 +311,13 @@
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Dokument for å formidle informasjon til andre om svaret på en prøve eller undersøkelse."
+        },
+        "at0006" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0006",
+          "text" : "Tilleggsinformasjon",
+          "description" : "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
+          "comment" : "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI."
         }
       },
       "pt-br" : {
@@ -342,6 +356,13 @@
           "code" : "at0005.0.1",
           "text" : "Estado",
           "description" : "O estado de todo o relatório. Nota: este não é o estado de qualquer dos componentes do relatório."
+        },
+        "at0006" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0006",
+          "text" : "Extensão",
+          "description" : "Informação adicional requerida para capturar o contexto local ou para alinhar a outros modelos de referência/formalismos.",
+          "comment" : "Por exemplo: requisitos de informações locais ou metadados para alinhar com equivalentes do FHIR or CIMI."
         }
       },
       "de" : {
@@ -418,9 +439,9 @@
         "at0006" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
-          "text" : "*Extension (en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms. (en)",
-          "comment" : "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)"
+          "text" : "Laajennus",
+          "description" : "Tarvitaan lisätietoja paikallisen tilanteen mallintamiseksi tai yhdenmukaistamiseksi muiden vertailumallien / muodollisuuksien kanssa. \n",
+          "comment" : "Esimerkiksi: paikalliset tietovaatimukset tai ylimääräiset metatiedot FHIR- tai CIMI-vastaavien mukaisiksi."
         },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
@@ -469,9 +490,9 @@
         "at0006" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
-          "text" : "*Extension (en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms. (en)",
-          "comment" : "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)"
+          "text" : "Estensione",
+          "description" : "Informazioni aggiuntive necessarie per catturare il contesto locale o per allinearsi con altri modelli/formalismi di riferimento.",
+          "comment" : "Per esempio: requisiti informativi locali o metadati aggiuntivi per allinearsi con gli equivalenti FHIR o CIMI."
         },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
@@ -520,9 +541,9 @@
         "at0006" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
-          "text" : "*Extension (en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms. (en)",
-          "comment" : "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)"
+          "text" : "Uitbreiding",
+          "description" : "Extra informatie nodig om de context te beschrijven of te voldoen aan andere modellen of formalismen.",
+          "comment" : "Bijvoorbeeld: lokale informatievereisten of aanvullende metadata om overeen te komen met FHIR- of CIMI-equivalenten."
         },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
@@ -571,9 +592,9 @@
         "at0006" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
-          "text" : "*Extension (en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms. (en)",
-          "comment" : "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)"
+          "text" : "Tilläggsinformation",
+          "description" : "Plats för tilläggsinformation som krävs för lokala anpassningar eller anpassning till andra referensmodeller eller formella krav.",
+          "comment" : "Exempelvis lokala informationskrav eller metadata för anpassning till FHIR- eller CIMI-motsvarigheter."
         },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
@@ -622,9 +643,9 @@
         "at0006" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0006",
-          "text" : "*Extension (en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms. (en)",
-          "comment" : "*For example: local information requirements or additional metadata to align with FHIR or CIMI equivalents. (en)"
+          "text" : "扩展",
+          "description" : "用于捕获本地的上下文或与其他参考模型/形式保持一致所需的其他信息。",
+          "comment" : "比如：本地的信息需求或是为了与FHIR或CIMI保持一致的其他元数据。"
         },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
@@ -1006,7 +1027,8 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "LOINC",
                     "code" : "51971-0",
-                    "value" : "Gene product metabolic activity interpretation"
+                    "value" : "Gene product metabolic activity interpretation",
+                    "translations" : { }
                   } ]
                 } ]
               } ],
@@ -3417,55 +3439,94 @@
                   "includedExternalTerminologyCodes" : [ {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3351000181105",
-                    "value" : "Normal metaboliser"
+                    "value" : "Normal metaboliser",
+                    "translations" : {
+                      "en" : "Normal metaboliser"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3341000181107",
-                    "value" : "Rapid metaboliser"
+                    "value" : "Rapid metaboliser",
+                    "translations" : {
+                      "en" : "Rapid metaboliser"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3331000181100",
-                    "value" : "Ultrarapid metaboliser"
+                    "value" : "Ultrarapid metaboliser",
+                    "translations" : {
+                      "en" : "Ultrarapid metaboliser"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3361000181108",
-                    "value" : "Intermediate metaboliser"
+                    "value" : "Intermediate metaboliser",
+                    "translations" : {
+                      "en" : "Intermediate metaboliser"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3371000181103",
-                    "value" : "Poor metaboliser"
+                    "value" : "Poor metaboliser",
+                    "translations" : {
+                      "en" : "Poor metaboliser"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3381000181101",
-                    "value" : "Increased function"
+                    "value" : "Increased function",
+                    "translations" : {
+                      "en" : "Increased function"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3401000181101",
-                    "value" : "Decreased function"
+                    "value" : "Decreased function",
+                    "translations" : {
+                      "en" : "Decreased function"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3391000181104",
-                    "value" : "Normal function"
+                    "value" : "Normal function",
+                    "translations" : {
+                      "en" : "Normal function"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "3451000181100",
-                    "value" : "Poor function"
+                    "value" : "Poor function",
+                    "translations" : {
+                      "en" : "Poor function"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "260385009",
-                    "value" : "Negative"
+                    "value" : "Negative",
+                    "translations" : {
+                      "en" : "Negative"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "10828004",
-                    "value" : "Positive"
+                    "value" : "Positive",
+                    "translations" : {
+                      "en" : "Positive"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "TBD1",
-                    "value" : "Increased risk of aminoglycoside-induced hearing loss"
+                    "value" : "Increased risk of aminoglycoside-induced hearing loss",
+                    "translations" : {
+                      "en" : "Increased risk of aminoglycoside-induced hearing loss"
+                    }
                   }, {
                     "terminologyId" : "SNOMED-CT",
                     "code" : "TBD2",
-                    "value" : "Uncertain risk of aminoglycoside-induced hearing loss"
+                    "value" : "Uncertain risk of aminoglycoside-induced hearing loss",
+                    "translations" : {
+                      "en" : "Uncertain risk of aminoglycoside-induced hearing loss"
+                    }
                   } ]
                 } ]
               } ],
