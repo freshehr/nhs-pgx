@@ -22,10 +22,10 @@
       "original_namespace" : "",
       "original_publisher" : "",
       "custodian_namespace" : "",
-      "sem_ver" : "1.0.0-alpha.2",
+      "sem_ver" : "1.0.0-alpha.3",
       "build_uid" : "",
-      "MD5-CAM-1.0.1" : "b107b34fc0e3ba6ebc519a181684a905",
-      "PARENT:MD5-CAM-1.0.1" : "f2fe8e53dd98c332600d50803687e27a"
+      "MD5-CAM-1.0.1" : "17e4b1a5e0fad2fbee390d3895b2a438",
+      "PARENT:MD5-CAM-1.0.1" : "E6D7C2B61BD261C40AFF4E8D445F9FC6"
     },
     "details" : {
       "de" : {
@@ -183,6 +183,50 @@
         "keywords" : [ ],
         "originalResourceUri" : { },
         "otherDetails" : { }
+      },
+      "zh-cn" : {
+        "@type" : "RESOURCE_DESCRIPTION_ITEM",
+        "language" : {
+          "terminologyId" : {
+            "value" : "ISO_639-1"
+          },
+          "codeString" : "zh-cn"
+        },
+        "purpose" : "通用的容器类原始型，用于携带需要与他方共享的信息。",
+        "keywords" : [ "报告", "报告单" ],
+        "use" : "当不存在适用于具体报表类型的专用原始型时，作为通用的原始型，用于携带需要与他方共享的信息。\r\n\r\n常见的用例包括：记录对信息请求的响应、检测（检验/检查）结果、已经执行的活动或者已经发生的事件。\r\n\r\n在此故意对其总的章节/内容（Sections/Content）构成要素不加约束。这样，在模板当中，就可以利用任何适合相应临床目的的章节型（SECTION）或条目型（ENTRY）原始型来对其加以填充。",
+        "originalResourceUri" : { },
+        "otherDetails" : { }
+      },
+      "es" : {
+        "@type" : "RESOURCE_DESCRIPTION_ITEM",
+        "language" : {
+          "terminologyId" : {
+            "value" : "ISO_639-1"
+          },
+          "codeString" : "es"
+        },
+        "purpose" : "Arquetipo contenedor genérico para contener información sobre el resultado de una prueba o evaluación.",
+        "keywords" : [ "informe", "prueba", "resultado", "diagnóstico" ],
+        "use" : "Se utiliza como arquetipo genérico para contener información sobre el resultado de una prueba o evaluación independiente, o de un grupo de resultados relacionados.\r\n\r\nSe prevé que cada arquetipo COMPOSITION.report-result contendrá al menos un arquetipo OBSERVATION que contendrá los resultados de la prueba, pero dependiendo de la complejidad de la prueba o evaluación también se pueden incluir otros arquetipos para proporcionar el contexto clínico completo.\r\n\r\nLos casos de uso más comunes son:\r\n- uno o varios resultados de pruebas de patología/laboratorio relacionados con muestras;\r\n- uno o varios resultados de pruebas de diagnóstico por imagen relacionados con el tiempo;\r\n- un resultado de ECG; o\r\n- una evaluación auditiva mediante audiograma.\r\n\r\nEl componente Secciones se ha dejado deliberadamente sin restricciones para maximizar la reutilización de este arquetipo.",
+        "misuse" : "No debe utilizarse para informes que no estén relacionados con el resultado de una prueba o evaluación. Utilícese el COMPOSITION.report genérico o COMPOSITIONs con fines específicos, según proceda.\r\n\r\nNo debe utilizarse para los resultados de pruebas o evaluaciones que se registran como parte de una nota de consulta, por ejemplo la escala de coma de Glasgow en el contexto de una consulta de urgencia; para ello, utilice el arquetipo OBSERVATION.glasgow_coma_scale como un componente dentro de COMPOSITION.encouter.",
+        "originalResourceUri" : { },
+        "otherDetails" : { }
+      },
+      "ca" : {
+        "@type" : "RESOURCE_DESCRIPTION_ITEM",
+        "language" : {
+          "terminologyId" : {
+            "value" : "ISO_639-1"
+          },
+          "codeString" : "ca"
+        },
+        "purpose" : "Arquetip contenidor genèric per transmetre informació sobre el resultat d'una prova o avaluació.",
+        "keywords" : [ "informe", "prova", "resultat", "diagnòstic" ],
+        "use" : "Utilitzar com a arquetip genèric per transmetre informació sobre el resultat d'una prova o d'avaluació o d'un grup de resultats relacionats.\r\n\r\nEs preveu que cada arquetip COMPOSITION.report-result contindrà almenys un arquetip de tipus OBSERVATION que contindrà els resultats de la prova, però depenent de la complexitat de la prova o avaluació també es poden incloure altres arquetips per proporcionar el context clínic complet.\r\n\r\nEls casos d'ús més comuns són els següents:\r\n- un o diversos resultats de proves de patologia/laboratori relacionats amb mostres;\r\n- un o diversos resultats de proves de diagnòstic per imatge relacionats amb el temps;\r\n- un resultat d'ECG; o\r\n- una avaluació auditiva mitjançant audiograma.\r\n\r\nEl component Seccions s'ha deixat sense restriccions deliberadament per maximitzar la reutilització d'aquest arquetip.",
+        "misuse" : "No s'ha d'utilitzar per a informes que no estiguin relacionats amb els resultats d'una prova o avaluació. Utilitzar el COMPOSITION.report genèric o COMPOSITIONs amb fins específics, segons escaigui.\r\n\r\nNo s'ha d'utilitzar per als resultats de proves o avaluacions que es registren com a part d'una nota de consulta, per exemple, l'escala de coma de Glasgow en el context d'una consulta d'urgències - utilitzeu l'arquetip OBSERVATION.glasgow_coma_scale com a component dins de COMPOSITION.encouter.",
+        "originalResourceUri" : { },
+        "otherDetails" : { }
       }
     }
   },
@@ -290,123 +334,30 @@
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "*Document to communicate information to others about the result of a test or assessment.(en)"
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "*Extension(en)",
-          "description" : "*Additional information required to capture local context or to align with other reference models/formalisms.(en)",
-          "comment" : "* e.g. Local hospital departmental infomation or additional metadata to align with FHIR or CIMI equivalents.(en)"
         }
       },
       "nb" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapport",
-          "description" : "Dokument som brukes for å kommunisere informasjon til andre, ofte som svar på en forespørsel."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Dokument for å formidle informasjon til andre om svaret på en prøve eller undersøkelse."
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "Tilleggsinformasjon",
-          "description" : "Ytterligere informasjon som trengs for å kunne registrere lokalt definert innhold eller for å tilpasse til andre referansemodeller/formalismer.",
-          "comment" : "For eksempel lokale informasjonsbehov eller ytterligere metadata for å kunne tilpasse til tilsvarende konsepter i FHIR eller CIMI."
         }
       },
       "pt-br" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Relatório",
-          "description" : "Documento para comunicar informações a outros, comumente em resposta a uma solicitação de terceiros."
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "Identificador do relatório",
-          "description" : "Informação de identificação sobre o relatório."
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "Estado",
-          "description" : "O estado de todo o relatório. Nota: este não é o estado de qualquer dos componentes do relatório."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Documento para comunicar informações sobre o resultado de um teste ou avaliação."
-        },
-        "at0002.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "Identificador do relatório",
-          "description" : "Informação de identificação sobre o relatório."
-        },
-        "at0005.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "Estado",
-          "description" : "O estado de todo o relatório. Nota: este não é o estado de qualquer dos componentes do relatório."
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "Extensão",
-          "description" : "Informação adicional requerida para capturar o contexto local ou para alinhar a outros modelos de referência/formalismos.",
-          "comment" : "Por exemplo: requisitos de informações locais ou metadados para alinhar com equivalentes do FHIR or CIMI."
         }
       },
       "de" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Bericht",
-          "description" : "Ein Dokument zur Übermittlung von Informationen an andere, meist als Antwort auf eine Anfrage."
-        },
-        "at0001" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0001",
-          "text" : "Tree",
-          "description" : "@ internal @"
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "Bericht ID",
-          "description" : "Identifizierungsmerkmal des Berichts."
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "Status",
-          "description" : "Der Status des gesamten Berichts. Hinweis: Dies ist nicht der Status einer Berichtskomponente."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Das Dokument wird verwendet, um Informationen über das Ergebnis eines Tests oder einer Bewertung zu übermitteln."
-        },
-        "at0002.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "Bericht ID",
-          "description" : "Identifizierungsmerkmal des Berichts."
-        },
-        "at0005.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "Status",
-          "description" : "Der Status des gesamten Berichts. Hinweis: Dies ist nicht der Status einer Berichtskomponente."
         }
       },
       "ko" : {
@@ -418,171 +369,30 @@
         }
       },
       "fi" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Raportti",
-          "description" : "Asiakirja tiedon välittämiseksi muille, vastauksena yleensä toisen osapuolen pyyntöön."
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "Raportti ID",
-          "description" : "Raportin tunnistetiedot"
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "Status",
-          "description" : "Koko raportin tila. Huomaa: Tämä ei ole minkään raporttiosien tila."
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "Laajennus",
-          "description" : "Tarvitaan lisätietoja paikallisen tilanteen mallintamiseksi tai yhdenmukaistamiseksi muiden vertailumallien / muodollisuuksien kanssa. \n",
-          "comment" : "Esimerkiksi: paikalliset tietovaatimukset tai ylimääräiset metatiedot FHIR- tai CIMI-vastaavien mukaisiksi."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Asiakirja tiedon välittämiseksi muille, vastauksena yleensä toisen osapuolen pyyntöön."
-        },
-        "at0000.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Raportti",
-          "description" : "Asiakirja tiedon välittämiseksi muille, vastauksena yleensä toisen osapuolen pyyntöön."
-        },
-        "at0002.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "Raportti ID",
-          "description" : "Raportin tunnistetiedot"
-        },
-        "at0005.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "Status",
-          "description" : "Koko raportin tila. Huomaa: Tämä ei ole minkään raporttiosien tila."
         }
       },
       "it" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapporto",
-          "description" : "Documento per comunicare informazioni ad altri, comunemente in risposta ad una richiesta di un altro soggetto."
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "ID del rapporto",
-          "description" : "Informazioni di identificazione del rapporto"
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "Stato",
-          "description" : "Lo stato dell'intero rapporto. Nota: Questo non è lo stato di alcuna delle componenti del rapporto."
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "Estensione",
-          "description" : "Informazioni aggiuntive necessarie per catturare il contesto locale o per allinearsi con altri modelli/formalismi di riferimento.",
-          "comment" : "Per esempio: requisiti informativi locali o metadati aggiuntivi per allinearsi con gli equivalenti FHIR o CIMI."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Documento per comunicare informazioni ad altri, comunemente in risposta ad una richiesta di un altro soggetto."
-        },
-        "at0000.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapporto",
-          "description" : "Documento per comunicare informazioni ad altri, comunemente in risposta ad una richiesta di un altro soggetto."
-        },
-        "at0002.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "ID del rapporto",
-          "description" : "Informazioni di identificazione del rapporto"
-        },
-        "at0005.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "Stato",
-          "description" : "Lo stato dell'intero rapporto. Nota: Questo non è lo stato di alcuna delle componenti del rapporto."
         }
       },
       "nl" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapportage",
-          "description" : "Document om informatie met anderen te communiceren, vaak op verzoek van een andere partij."
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "Rapportage ID",
-          "description" : "Identificerende informatie over deze rapportage."
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "Status",
-          "description" : "De status van de rapportage. Let op, dit is niet de status van een van de onderdelen van de rapportage."
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "Uitbreiding",
-          "description" : "Extra informatie nodig om de context te beschrijven of te voldoen aan andere modellen of formalismen.",
-          "comment" : "Bijvoorbeeld: lokale informatievereisten of aanvullende metadata om overeen te komen met FHIR- of CIMI-equivalenten."
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Document om informatie met anderen te communiceren, vaak op verzoek van een andere partij."
-        },
-        "at0000.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapportage",
-          "description" : "Document om informatie met anderen te communiceren, vaak op verzoek van een andere partij."
-        },
-        "at0002.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "Rapportage ID",
-          "description" : "Identificerende informatie over deze rapportage."
-        },
-        "at0005.0.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "Status",
-          "description" : "De status van de rapportage. Let op, dit is niet de status van een van de onderdelen van de rapportage."
         }
       },
       "sv" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapport",
-          "description" : "Dokument för att förmedla information till andra, vanligen som svar på en begäran från en annan part."
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "Rapport-id",
-          "description" : "Information som identifierar rapporten.\n"
-        },
         "at0005" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0005",
@@ -602,12 +412,6 @@
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "Dokument för att förmedla information till andra, vanligen som svar på en begäran från en annan part."
         },
-        "at0000.1" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "Rapport",
-          "description" : "Dokument för att förmedla information till andra, vanligen som svar på en begäran från en annan part."
-        },
         "at0002.0.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0002.0.1",
@@ -622,54 +426,52 @@
         }
       },
       "zh" : {
-        "at0000" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0000",
-          "text" : "报告",
-          "description" : "用于交流信息的文件，通常是为了响应某一方的请求"
-        },
-        "at0002" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002",
-          "text" : "报告ID",
-          "description" : "关于这份报告的标识信息。"
-        },
-        "at0005" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005",
-          "text" : "状态",
-          "description" : "整份报告的状态。注意：这不是指报告的任何一个组成部分的状态"
-        },
-        "at0006" : {
-          "@type" : "ARCHETYPE_TERM",
-          "code" : "at0006",
-          "text" : "扩展",
-          "description" : "用于捕获本地的上下文或与其他参考模型/形式保持一致所需的其他信息。",
-          "comment" : "比如：本地的信息需求或是为了与FHIR或CIMI保持一致的其他元数据。"
-        },
         "at0000.1.1" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000.1.1",
           "text" : "PGX - Pharmacogenetics diagnostic report",
           "description" : "用于交流信息的文件，通常是为了响应某一方的请求"
-        },
-        "at0000.1" : {
+        }
+      },
+      "ca" : { },
+      "zh-cn" : { },
+      "es" : {
+        "at0000" : {
           "@type" : "ARCHETYPE_TERM",
           "code" : "at0000",
-          "text" : "报告",
-          "description" : "用于交流信息的文件，通常是为了响应某一方的请求"
+          "text" : "Informe",
+          "description" : "Documento para comunicar información con otros, generalmente en respuesta a una solicitud de otra parte."
+        },
+        "at0002" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0002",
+          "text" : "Identificación del informe",
+          "description" : "Información identificativa sobre el informe."
+        },
+        "at0005" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0005",
+          "text" : "Estado",
+          "description" : "Estado del informe completo. Nota: Este no es el estado de cualquiera de los componentes del informe."
+        },
+        "at0006" : {
+          "@type" : "ARCHETYPE_TERM",
+          "code" : "at0006",
+          "text" : "Extensión",
+          "description" : "Información adicional requerida para capturar contexto local o alinearse con algún modelo de referencia o formalismo.",
+          "comment" : "Por ejemplo: requerimientos de información local o metadatos adicionales para alinearse con equivalentes FHIR o CIMI."
         },
         "at0002.0.1" : {
           "@type" : "ARCHETYPE_TERM",
-          "code" : "at0002.0.1",
-          "text" : "报告ID",
-          "description" : "关于这份报告的标识信息。"
+          "code" : "at0002",
+          "text" : "Identificación del informe",
+          "description" : "Información identificativa sobre el informe."
         },
         "at0005.0.1" : {
           "@type" : "ARCHETYPE_TERM",
-          "code" : "at0005.0.1",
-          "text" : "状态",
-          "description" : "整份报告的状态。注意：这不是指报告的任何一个组成部分的状态"
+          "code" : "at0005",
+          "text" : "Estado",
+          "description" : "Estado del informe completo. Nota: Este no es el estado de cualquiera de los componentes del informe."
         }
       }
     },
@@ -695,7 +497,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "81F6C7D9E6F6BD129786FA973FD930FF"
+        "PARENT:MD5-CAM-1.0.1" : "1F7B2B9BE0461871F3D46CDAFF5B5C42"
       },
       "details" : {
         "de" : {
@@ -1028,7 +830,9 @@
                     "terminologyId" : "LOINC",
                     "code" : "51971-0",
                     "value" : "Gene product metabolic activity interpretation",
-                    "translations" : { }
+                    "translations" : {
+                      "en" : "Gene product metabolic activity interpretation"
+                    }
                   } ]
                 } ]
               } ],
@@ -1329,7 +1133,7 @@
         "original_publisher" : "openEHR Foundation",
         "custodian_namespace" : "org.openehr",
         "MD5-CAM-1.0.1" : "1e3bea3a50e73205ba0d6be71921b41c",
-        "PARENT:MD5-CAM-1.0.1" : "AB458098681E9505986ADFCEC7FEC742",
+        "PARENT:MD5-CAM-1.0.1" : "BBF73E0FED520D54F220CBFE141E0A5A",
         "sem_ver" : "1.0.0-alpha.1",
         "build_uid" : ""
       },
@@ -1471,6 +1275,21 @@
           "misuse" : "No s'ha d'utilitzar per registrar una autòpsia o informe forense, encara que les proves d'algunes mostres que es prenen en aquestes situacions es poden representar utilitzant aquest arquetip. En aquests casos, caldrà arquetips addicionals o especialitzats per representar les dades.\r\n\r\nAquest arquetip és adequat per a la representació de resultats generals de proves de laboratori, però no pretén abastar informes sinòptics complets. En aquests casos, caldrà arquetips especialitzats addicionals per representar les dades.",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        },
+        "fi" : {
+          "@type" : "RESOURCE_DESCRIPTION_ITEM",
+          "language" : {
+            "terminologyId" : {
+              "value" : "ISO_639-1"
+            },
+            "codeString" : "fi"
+          },
+          "purpose" : "*To record the result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual.(en)",
+          "keywords" : [ "*lab(en)", "*pathology(en)", "*biochemistry(en)", "*haematology(en)", "*microbiology(en)", "*immunology(en)", "*laboratory(en)", "*anatomical(en)", "*chemical(en)", "*clinical(en)", "*immunopathology(en)", "*cytology(en)", "*histopathology(en)", "*test(en)", "*biopsy(en)", "*specimen(en)", "*forensic(en)", "*genetic(en)", "*laboratory medicine(en)", "*results(en)", "*analysis(en)" ],
+          "use" : "*Use to record the result, including findings and the laboratory's interpretation, of an investigation performed on specimens collected from an individual or related to that individual. This is typically done in a laboratory, but may be done in other environments such as at the point of care.\r\n\r\nThis archetype is intended to cover the result of a single ordered investigation where the specimen(s) are collected as a single procedure, and may include multiple analyte results or other components. Examples of this could include 'Full blood count', which would yield a separate analyte result for the count of each type of blood cell, or 'kidney biopsy non-neoplastic', which would yield findings from microscopy, immunohistochemistry and electron microscopy.\r\n\r\nThis archetype has been designed to be a framework that will usually be extended with CLUSTER archetypes to enable appropriate recording of specific laboratory test result patterns. This includes, but is not limited to, tests for biochemistry, haematology, immunology and transfusion services etc and specific patterns for the unique requirements for microbiology and anatomical pathology. If the ordered tests or investigations do not commonly belong together in a named group or panel, each test result would normally be represented using separate instances of this archetype. There is, however, considerable variation in actual reporting/messaging practice and this archetype/related archetypes are designed to handle such variation.\r\n\r\nThis archetype supports multiple approaches to recording of specimen, reflecting current practice which varies enormously. A Laboratory test result has a high degree of alignment to an HL7 FHIR Diagnostic Report resource.\r\n\r\nIt is anticipated that one or more instances of this archetype, or archetype family, will be sent back to a requesting clinician within a laboratory report document comprising COMPOSITION.report_result archetype, or similar, and other relevant ENTRY archetypes.\r\n\r\nThe recording of confounding factors may be inconsistent, often depending on the analysing laboratory and on clinical information sent by the requester. In the State section of the archetype there is a simple 'Confounding factors' data element that is optional and can be repeated as one way to record a variety of simple factors that need to be made explicit as they may influence interpretation of the results. If the confounding factors are more complex, it may be appropriate to create a local/shared CLUSTER archetype that can be nested in the 'Confounding factors details' SLOT. \r\nNote 1: Known or required pre-conditions, such as 'fasting' or 'Day 1 of menstrual cycle', should be reported in the 'Sampling conditions' data element in the CLUSTER.specimen archetype, nested within this OBSERVATION archetype.\r\nNote 2: Known issues with specimen collection or handling, such as 'sample haemolysed' or 'prolonged use of tourniquet' should be reported within 'Specimen quality' in the CLUSTER.specimen archetype, nested within this OBSERVATION archetype.\r\n\r\nWhere 'reflex tests' are performed by the laboratory, these may be handled as per US/FHIR guidance (see https://www.hl7.org/fhir/2015may/uslabreport-guide.html) or other local policy. For example, one of the following ...\r\n1. Record the reflex test results additional 'Test findings' within the same 'openEHR-EHR-OBSERVATION.laboratory_test_result'\r\n2. Record the reflex test results as 'Test findings' within a new 'openEHR-EHR-OBSERVATION.laboratory_test_result' but refer to the original lab test request via 'Test request details'.\r\n3. Record the reflex test results as 'Test findings' within a new 'openEHR-EHR-OBSERVATION.laboratory_test_result' but reference a new lab test request as well as the original lab test request via 'Test request details'.(en)",
+          "misuse" : "*Not to be used to record an Autopsy or a Forensic report, although tests on some specimens that are taken in such situations may be represented using this archetype. For these, additional or specialised archetypes will be required to represent the data.\r\n\r\nThis archetype is suitable for representation of general laboratory test results, but not intended to cover full synoptic reports. For these, additional specialising archetypes are required to represent the data.(en)",
+          "originalResourceUri" : { },
+          "otherDetails" : { }
         }
       }
     },
@@ -1607,6 +1426,7 @@
                     }, {
                       "@type" : "C_COMPLEX_OBJECT",
                       "rmTypeName" : "ELEMENT",
+                      "occurrences" : "0..0",
                       "nodeId" : "at0057.1",
                       "attributes" : [ ],
                       "attributeTuples" : [ ]
@@ -1636,7 +1456,7 @@
                     }, {
                       "@type" : "C_ARCHETYPE_ROOT",
                       "rmTypeName" : "CLUSTER",
-                      "occurrences" : "0..1",
+                      "occurrences" : "0..0",
                       "nodeId" : "at0065.1",
                       "attributes" : [ ],
                       "attributeTuples" : [ ],
@@ -1879,7 +1699,8 @@
           }
         },
         "es" : { },
-        "ca" : { }
+        "ca" : { },
+        "fi" : { }
       },
       "termBindings" : { },
       "terminologyExtracts" : { },
@@ -2005,6 +1826,22 @@
         "email" : "juliodesosa@catsalut.cat"
       },
       "otherDetails" : { }
+    }, {
+      "@type" : "TRANSLATION_DETAILS",
+      "language" : {
+        "terminologyId" : {
+          "value" : "ISO_639-1"
+        },
+        "codeString" : "fi"
+      },
+      "author" : {
+        "name" : "Riikka Lahtela",
+        "organisation" : "Istekki",
+        "email" : "riikka.lahtela@istekki.fi"
+      },
+      "otherDetails" : {
+        "other_contributors" : "Henri Huttunen, UNA Oy, Finland; Heidi Koikkalainen, FreshEHR"
+      }
     } ]
   }, {
     "@type" : "TEMPLATE_OVERLAY",
@@ -2625,7 +2462,7 @@
       "references" : { },
       "conversionDetails" : { },
       "otherDetails" : {
-        "PARENT:MD5-CAM-1.0.1" : "8D6BEB38EDABF7F358821E8EA5B84DB9"
+        "PARENT:MD5-CAM-1.0.1" : "8BA808D426A0B37C7CF80876149FF609"
       },
       "details" : {
         "de" : {
@@ -3544,7 +3381,7 @@
         }, {
           "@type" : "C_ARCHETYPE_ROOT",
           "rmTypeName" : "CLUSTER",
-          "occurrences" : "0..*",
+          "occurrences" : "0..0",
           "nodeId" : "at0096.1",
           "attributes" : [ ],
           "attributeTuples" : [ ],
@@ -3704,5 +3541,49 @@
     },
     "author" : { },
     "otherDetails" : { }
+  }, {
+    "@type" : "TRANSLATION_DETAILS",
+    "language" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "zh-cn"
+    },
+    "author" : {
+      "name" : "Lin Zhang",
+      "organisation" : "Freelancer",
+      "email" : "linforest@163.com"
+    },
+    "otherDetails" : { }
+  }, {
+    "@type" : "TRANSLATION_DETAILS",
+    "language" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "es"
+    },
+    "author" : {
+      "name" : "Clara Calleja Vega",
+      "organisation" : "CatSalut. Servei Català de la Salut.",
+      "email" : "ccalleja@catsalut.cat"
+    },
+    "otherDetails" : { }
+  }, {
+    "@type" : "TRANSLATION_DETAILS",
+    "language" : {
+      "terminologyId" : {
+        "value" : "ISO_639-1"
+      },
+      "codeString" : "ca"
+    },
+    "author" : {
+      "name" : "Clara Calleja Vega",
+      "organisation" : "CatSalut. Servei Català de la Salut.",
+      "email" : "ccalleja@catsalut.cat"
+    },
+    "otherDetails" : {
+      "other_contributors" : "TRADCREA"
+    }
   } ]
 }
